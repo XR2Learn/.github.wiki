@@ -43,7 +43,7 @@ In case you don't remember your password, you can select the appropriate option 
 ![image](https://github.com/XR2Learn/.github/assets/39601536/ccf11775-a0c0-4ff0-9da7-14d38714322a)<br>
 *Figure 8 Forgot Password Page*
 
-![image](https://github.com/XR2Learn/.github/assets/39601536/6bbdcecb-65b0-4425-a753-db5c1960d41b)
+![image](https://github.com/XR2Learn/.github/assets/39601536/6bbdcecb-65b0-4425-a753-db5c1960d41b)<br>
 *Figure 9 Specified username for password recovery*
 
 
