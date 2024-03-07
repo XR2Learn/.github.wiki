@@ -9,7 +9,7 @@ Over the next sections you can find guides about the basic operations of the mar
 
 ### Prerequisites
 The marketplace is enabled by blockchain functionalities. To be able to use its features in the full extent, a web3 wallet is required.
-Find information about how to install a configure a web3 wallet in the [relevant wiki page]().
+Find information about how to install a configure a web3 wallet in the [relevant wiki page](https://github.com/XR2Learn/.github/wiki/Web3-wallet-%E2%80%90-How%E2%80%90to).
 
 ## Navigating the marketplace
 
