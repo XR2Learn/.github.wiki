@@ -8,6 +8,8 @@ XR2Learn is offering a marketplace for users to exchange their content and creat
 Over the next sections you can find guides about the basic operations of the marketplace, such as the creation of a new item.
 
 ### Prerequisites
+The marketplace is enabled by blockchain functionalities. To be able to use its features in the full extent, a web3 wallet is required.
+Find information about how to install a configure a web3 wallet in the [relevant wiki page]().
 
 ## Navigating the marketplace
 
