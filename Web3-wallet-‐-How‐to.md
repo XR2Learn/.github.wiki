@@ -71,6 +71,19 @@ This network is pre-configured by MetaMask, so you should be able to use it dire
 
 ### Getting funds
 
+In this step you will be able to get testnet funds that are required to perform operations such as the NFT creation and buying. 
+To get started you will need to copy your account address from MetaMask (i.e. your public key). Open your Metamask wallet and copy your address as depicted in figure 9. <br><br>
+![image](https://github.com/XR2Learn/.github/assets/39601536/40db0efe-af4c-44e3-a89a-c7b0d663b76f)<br>
+*Figure 9 MetaMask Account Address*<br><br>
+ In the table below you will find a list of sites to get access to testnet assets. Visiting these sites you can paste your account address and request to get funds. Usually these services allow you to make requests once per day. However, the amount you get should be sufficient to interact within the XR2Learn Marketplace.<br><br>
+
+| Mumbai                                         | Sepolia                                          |
+|------------------------------------------------|--------------------------------------------------|
+| https://www.alchemy.com/faucets/polygon-mumbai | https://www.alchemy.com/faucets/ethereum-sepolia |
+| https://faucet.polygon.technology/             | https://sepolia-faucet.pk910.de/                 |
+| https://faucet.quicknode.com/polygon/mumbai    | https://www.infura.io/faucet/sepolia             |
+
+*Table 2 Testnet Faucets*
 
 
 
