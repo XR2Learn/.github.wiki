@@ -52,7 +52,7 @@ Fill the information according to the table below: <br>
 |  Field | Value   |
 |---|---|
 | **Network name**  | Mumbai   |
-| **New RPC URL**  |  https://rpc-mumbai.maticvigil.com/ |
+| **New RPC URL**  |  https://polygon-mumbai-pokt.nodies.app |
 | **Chain ID**   | 80001  |
 | **Currency symbol**  | MATIC  |
 | **Block explorer URL** | https://mumbai.polygonscan.com/ | <br>
