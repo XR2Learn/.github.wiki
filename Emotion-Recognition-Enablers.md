@@ -29,6 +29,9 @@ The Training domain covers all enablers associated with Deep Learning model trai
 
 All enablers are implemented using industry-standard Deep Learning frameworks ([PyTorch](https://pytorch.org/), [PyTorch Lightning](https://lightning.ai/docs/pytorch/stable/)) that support accelerated computing on GPUs. It is worth mentioning that all the enables are delivered as standalone units for each modality via modern containerization tools ([Docker](https://www.docker.com/)). Such a modular architecture has been proposed to facilitate and encourage open-source developers to propose and implement novel emotion recognition enablers that could be easily integrated into the proposed framework.
 
+![Training](https://github.com/XR2Learn/.github/assets/309744/2bbc4eb9-1409-4702-b704-eb19c2cfaef5)
+
+
 ## Inference Tools 
 The Inference domain is a set of components a user will need to exploit and evaluate emotion representations and classifiers implemented within the Training domain. Most importantly, the Inference domain implements Enabler 5 by providing a fusion functionality to combine models for a flexible number of modalities previously trained in the Training domain. Moreover, additional model evaluation and emotion classification components are proposed to assess the ER models effortlessly.
 
