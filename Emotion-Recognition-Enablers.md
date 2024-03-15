@@ -21,7 +21,7 @@ In the proposed architecture, four domains have been implemented to cover the ER
 1. [Training Tools](#Training-Tools)
 2. [Inference Tools](#Inference-Tools) 
 3. [Personalization Tool](#Personalization-Tool)
-4. [Command Line Interface (CLI)](#Command-Line-Interface-(CLI))
+4. [Command Line Interface (CLI)](#Command-Line-Interface)
 
 ## Training Tools 
 
@@ -37,6 +37,6 @@ The Personalization Tool exploits the outputs of Training and Inference tools to
 
 The Personalization Tool exploits the Publisher/Subscriber messaging protocol implemented using [Redis](https://redis.io/docs/interact/pubsub/) to provide asynchronous, real-time communication between the Personalization Tool, Inference domain and an XR educational software implemented using Unity. 
 
-## Command Line Interface (CLI)
+## Command Line Interface
 
 Command-line interface (CLI) is an automated interface that facilitates access to the enablers’ functionalities. It allows users to quickly and easily access the enablers’ use cases. CLI includes simplified installation and commands, pre-configured scripts for common use cases, and benchmarks to evaluate the end-to-end workings of the whole pipeline, working as an integration test for the system. 
