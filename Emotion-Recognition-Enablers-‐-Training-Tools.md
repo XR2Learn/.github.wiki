@@ -1,1 +1,0 @@
-# Emotion Recognition Enablers > Training Tools
