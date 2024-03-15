@@ -18,7 +18,10 @@ Whereas each enabler clearly defines a separate functionality to be implemented,
 A modularized software engineering architecture approach was utilized to deploy enablers to foster scalability, flexibility, and dynamic network topology. Different components can be deployed in separate machines, allowing for a heterogeneous and dynamic deployment of the components. This is essential to provide the necessary computation resources for each component. For instance, deep learning training components need heavy computational resources. With the proposed enabler’s architecture, these heavy components can be deployed in a more robust computational machine. On the other hand, other components that do not require as many resources can be deployed in other machines and they can all communicate with each other. 
 
 In the proposed architecture, four domains have been implemented to cover the ER enablers' functionalities:
-1. [Training Tools]()
+1. [Training Tools](#Training-Tools)
 2. [Inference Tools]() 
 3. [Personalization Tool]()
 4. [Command Line Interface (CLI)]()
+
+## Training Tools 
+
