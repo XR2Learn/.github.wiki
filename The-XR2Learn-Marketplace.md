@@ -33,7 +33,7 @@ To remove items from the wishlist, press the heart again. <br><br>
 
 To buy an item, please ensure first that your web3 wallet is connected from the relevant button in the menu bar. <br><br>
 ![image](https://github.com/XR2Learn/.github/assets/39601536/967e8cb0-e421-492e-b9c7-5b7b2deb232a)<br>
-If you don't have a web3 wallet you can find instructions on how to create and configure it [here](). <br>
+If you don't have a web3 wallet you can find instructions on how to create and configure it [here](https://github.com/XR2Learn/.github/wiki/Web3-wallet-%E2%80%90-How%E2%80%90to). <br>
 
 Press the cart button on the bottom left corner of an item, or inside an item's page. MetaMask will pop-up prompting you to confirm the transaction. 
 Having bought the item you can visit the item's page and unlock special content as well as get access to the source of the content. <br><br>
