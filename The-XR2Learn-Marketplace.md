@@ -31,6 +31,42 @@ To remove items from the wishlist, press the heart again. <br><br>
 
 ## Buying an item
 
+To buy an item, please ensure first that your web3 wallet is connected from the relevant button in the menu bar. <br><br>
+![image](https://github.com/XR2Learn/.github/assets/39601536/967e8cb0-e421-492e-b9c7-5b7b2deb232a)<br>
+If you don't have a web3 wallet you can find instructions on how to create and configure it [here](). <br>
+
+Press the cart button on the bottom left corner of an item, or inside an item's page. MetaMask will pop-up prompting you to confirm the transaction. 
+Having bought the item you can visit the item's page and unlock special content as well as get access to the source of the content. <br><br>
+![image](https://github.com/XR2Learn/.github/assets/39601536/c471410e-b110-4861-88cd-12b970bd30e9)
+
 ## Creating an item
 
+To create a new item, from the marketplace page, press the "plus" button the bottom right corner of the page.  ![image](https://github.com/XR2Learn/.github/assets/39601536/f37c2d18-cd75-4bb3-85a3-4a9d9af9559d) <br>
+A new window will pop-up prompting you to fill information step-by-step and create the item.
+
+1. **Define the content:** For the first step you will need to add your content on the platform. Start by selecting the type of content you wish to upload from the supported types. Then depending on the type of the item you will be prompted to either upload it or add a link to it, and optionally add an image that will be displayed on the marketplace to represent the item. You can find more information on the supported items on the table below:
+
+| Type     | Supported formats                              |
+|----------|------------------------------------------------|
+| software | .zip, .dmg or URL                              |
+| 3D model | obj, .fbx, .stl, .geb, .stp, .getf, .zip, .rar |
+| dataset  | .csv, .json, .zip                              |
+| text     | .docx, .pdf, .txt                              |
+| MOOC     | URL to relevant skillsmove.eu page             | 
+
+![image](https://github.com/XR2Learn/.github/assets/39601536/e9d1c6ec-9d17-4b85-aef9-ecc5d9a9b482) <br>
+ 
+2. **Distribution:** Afterwards your prompted to select the method of distribution. Either free or as an NFT by selecting the appropriate checkbox.  If you select "free" then skip directly to step 4. If you choose NFT then you will prompted to select as well the blockchain network to distribute your content (this action requires a connected Web3 wallet). The supported networks are Ethereum and Polygon. <br> <br>
+![image](https://github.com/XR2Learn/.github/assets/39601536/2b994880-c1d6-4384-849f-9615a18669bd) <br> 
+![image](https://github.com/XR2Learn/.github/assets/39601536/5d9f9f50-e564-44f6-b57e-0f87f85e7571) <br>
+
+3. **NFT details:** For this step you will be required to insert the details of your NFT. Specifically. the title, the price in either ETHER or MATIC, the license from the predefined list of license, and the supply which means the number of copies you want to create. <br> <br>
+![image](https://github.com/XR2Learn/.github/assets/39601536/90dc9ee0-fb4a-4f47-afce-e50efb0b2b5b) <br>
+
+4. **Marketplace listing details:** In this last step you will be asked to provide information that will be displayed on the marketplace and can be used as the branding materials to advertise your content. You can also select to add "unlockable content" by selecting the appropriate checkbox. This content you add as text will then be accessed only by the owners of your NFT and can be used to give extra value to your content. For example the unlockable content could be a coupon that buyers could used to redeem something special.  Filling the information of this step and pressing the create item button, if your item is free then it will be automatically created on the marketplace, if it is an NFT then MetaMask will pop-up asking you to confirm the creation of the NFT. <br>
+
+![image](https://github.com/XR2Learn/.github/assets/39601536/83e8667a-9f97-4621-8ad2-9ef58bad081e)
+
 ## Configuring the portfolio
+
+Visit the portfolio tab from the menu bar. Underneath the default avatar picture is an edit button that opens up a form to update your information and optionally add new one.  Specifically you can edit your first and last name, add a photo, a bio and link to a personal page (e.g. Linkedin profile).
