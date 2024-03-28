@@ -21,6 +21,14 @@ The marketplace offers as well:
 
 ## Adding to wishlist
 
+To add items on the wishlist, simply press the heart button at the top right corner of an item.<br><br>
+![image](https://github.com/XR2Learn/.github/assets/39601536/49bf3c6d-6662-42c5-b196-658c5a250fb0)<br>
+You will be able to find your saved items on the wishlist tab from the menu bar. <br><br>
+![image](https://github.com/XR2Learn/.github/assets/39601536/3be5b0b8-4eee-45ad-8f15-7d2310792b3f)<br>
+To remove items from the wishlist, press the heart again. <br><br>
+![image](https://github.com/XR2Learn/.github/assets/39601536/1077b82a-4b0d-409a-80d9-182da1370818)<br>
+
+
 ## Buying an item
 
 ## Creating an item
