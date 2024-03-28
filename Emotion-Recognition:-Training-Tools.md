@@ -7,7 +7,7 @@ The components are also separated by modalities, e.g., audio and bio measurement
 deployed using Docker to ensure easy-to-use components, reproducible development and deployment environments, and
 consistent results. Thus, the Training tools support cross-platform use, i.e., Windows, Linux and macOS.
 
-- **Pre-processing**: Pre-process raw data into an organized time window of data and labels to be used by the other
+- [**Pre-processing**](#pre-processing): Pre-process raw data into an organized time window of data and labels to be used by the other
   components.
 - **Handcrafted Features Extraction**: Extracts features derived from the raw data type’s properties instead of using
   Machine Learning for feature extraction.
@@ -16,3 +16,59 @@ consistent results. Thus, the Training tools support cross-platform use, i.e., W
 - **Supervised Learning Training (fine-tuning)**: Trains a classification model (Enabler 4) utilizing labels.
 
 Pre-trained encoder and fine-tuned emotion classification models are also available.
+
+A `configuration.json` file is required to provide the components with the necessary specifications for running. An example `example.configuration.json` file is provided and can be copied and changed by the user.
+
+## Pre-processing
+Component to pre-process raw data into an organized time window of data and labels to be used by the other components.
+
+- **Input**: Raw files from a dataset.  
+
+Dataset Input files should be in the folder `/datasets/<DATASET_NAME>`, organized in different folders for each person in the dataset.
+For example, for the RAVDESS dataset, the folder structure should be:
+
+```
+.
+└── datasets/
+    └── RAVDESS/
+        ├── Actor_01/
+        │   ├── 03-01-01-01-01-01-01.wav
+        │   └── (...)
+        ├── Actor_02
+        ├── (...)
+        └── Actor_24
+```
+- **Output**: CSV files (`train.csv`, `val.csv`, and `test.csv`) and .npy files with numerical representation of each raw data input file. 
+
+Produced outputs are saved according to the following directory structure: 
+
+```
+.
+└── outputs/
+    └── <dataset>/
+        └── <modality>/
+            ├── <process-configuration>/
+            │   └── <numerical-representation-file>.npy
+            ├── test.csv
+            ├── train.csv
+            └── val.csv
+```
+
+### Pre-processing configuration
+
+```json
+
+  "dataset_config": {
+    "dataset_name": "RAVDESS",
+    "number_of_labels": 8
+  },
+
+  "pre_processing_config": {
+    "process": "standardize",
+    "create_splits": true,
+    "target_sr": 16000,
+    "padding": true,
+    "max_length": 5
+  },
+
+```
