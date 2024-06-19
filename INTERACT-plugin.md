@@ -2,6 +2,14 @@
 
 [INTERACT](https://www.ls-group.fr/interact) is a Unity plugin for industrials who want to create human-centric simulations in virtual reality.
 
+The main features are summarized as follows:
+ - **Embedded physics engine**: handling multi-body dynamics, collision detection, friction, and kinematics, providing realistic behavior for objects in a 3D environment.
+ - **Advanced collision detection**: This feature allows accurate and efficient detection of collisions between objects, even when dealing with complex models. 
+ - **Cables**: The software can simulate cables and flexible beams using finite element analysis, providing realistic representations of these elements in the 3D environment.
+ - **Natural hand interactions**: This feature allows users to manipulate 3D objects directly with their hands, providing a more natural and intuitive way to interact with the virtual environment whether using VR controllers or hand-tracking systems.
+ - **Scenarization**: This module is designed for assembly training, which allows creating and editing complex assembly scenarios. This module supports gamifying scenes and creating a pedagogical scenario through a node-based graphical interface.
+
+
 Some of its use cases are:
  - **Review**: Review CAD and point cloud in virtual reality. Visualize your digital twin at 1:1 scale using virtual reality. Navigate, measure and spot design issues earlier.
  - **Simulate**: Reproduce the physical behavior of your processes interactively. Ensure parts fitting, cables routing, and tool accessibility. 
