@@ -1,4 +1,4 @@
-# Beacon Application 3
+# Industry Safety App
 
 ### Table of Contents
 
