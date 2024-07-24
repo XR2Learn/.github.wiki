@@ -1,8 +1,12 @@
-# Emotion Recognition Tools
+# Personalization Enablers
 
-The emotion recognition (ER) tools proposed in the XR2Learn ecosystem aim to personalize education scenarios in XR by enabling adaptive learning components that dynamically adjust to users based on their proficiency level, affective state (emotions), and challenge level of an educational scenario. 
+Target audience: software developers
 
-The emotion recognition tools are organized into four main domains based on their functionalities. The figure below illustrates a high-level diagram of the proposed components. All the components within the different domains are cross-platform applications that can be hosted on a local or remote machine. 
+----
+
+_Personalization Enablers_ proposed in the XR2Learn ecosystem aim to personalize education scenarios in XR by enabling adaptive learning components that dynamically adjust to users based on their proficiency level, affective state (emotions), and challenge level of an educational scenario. 
+
+_Personalization Enablers_ are organized into four main domains based on their functionalities. The figure below illustrates a high-level diagram of the proposed components. All the components within the different domains are cross-platform applications that can be hosted on a local or remote machine. 
 
 ![Enablers_Architecture](https://github.com/XR2Learn/.github/assets/309744/29af3f39-4379-4635-ba9e-da3a19c3f1a9)
 
