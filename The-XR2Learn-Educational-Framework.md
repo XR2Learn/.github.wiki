@@ -26,4 +26,3 @@ There is the need for the development of a **hybrid ID model** [3] that combines
 [4] ASSURE Model  
 [5] TPACK Framework
 
-Let me know if you need any adjustments!
