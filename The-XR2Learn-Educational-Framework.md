@@ -115,6 +115,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 - **Technological Pedagogical Knowledge (TPK):** Assess how technology influenced teaching methods and whether it improved student engagement and participation.
 - **Technological Content Knowledge (TCK):** Determine whether the technology helped clarify and transform the learning of complex content.
 
+![Picture1](https://github.com/user-attachments/assets/ab4cc6a0-bb70-43de-b40c-6ede68149a22)
 
 ---
 
