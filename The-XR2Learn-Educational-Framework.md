@@ -1,6 +1,4 @@
-Here is the text converted to GitHub Wiki Markdown format:
-
-# Proposed Educational Framework and Proposed Stages (Instructional Design)
+# Proposed Educational Framework and proposed stages (Instructional Design)
 
 ## Description
 
@@ -10,9 +8,7 @@ An **Educational Framework** is a structured approach or system that provides gu
 More specifically, there is a difference between **Educational Framework** and **Instructional Design**. An Educational Framework is a structured guide that outlines the objectives, standards, and best practices for teaching and learning. It helps in shaping curricula, assessing student outcomes, and ensuring consistency across educational institutions.
 
 ### Instructional Design (ID)
-**Instructional Design (ID)** is the process of creating educational experiences in a systematic way to make learning more efficient and effective. It involves analyzing learners' (or users') needs, defining learning goals, and developing instructional materials and activities to meet those goals.
-
-ID is a systematic process based on educational theories and principles that help create effective learning experiences. According to the literature, ID includes the careful analysis of students' needs, the design and development of appropriate instructional materials, and the implementation and evaluation of these materials to achieve specific learning outcomes.
+**Instructional Design (ID)** is the process of creating educational experiences in a systematic way to make learning more efficient and effective. It involves analyzing learners' (or users') needs, defining learning goals, and developing instructional materials and activities to meet those goals. ID is a systematic process based on educational theories and principles that help create effective learning experiences. According to the literature, ID includes the careful analysis of students' needs, the design and development of appropriate instructional materials, and the implementation and evaluation of these materials to achieve specific learning outcomes.
 
 The **ADDIE model** (Analysis, Design, Development, Implementation, and Evaluation) is one of the most recognized ID frameworks [1]. It helps educators in general, and instructional designers in particular, in generating courses/solutions according to the needs of their learners/users.
 
