@@ -17,6 +17,26 @@ When it comes to (immersive) technology, the importance of instructional design 
 
 There is the need for the development of a **hybrid ID model** [3] that combines the **ASSURE model** [4] and the **TPACK framework** (Technological Pedagogical Content Knowledge Framework) [5].
 
+Here is the text converted to GitHub Wiki Markdown format:
+
+# The ASSURE Model
+
+**ASSURE** stands for:  
+- **A** - Analyze learners  
+- **S** - State standards and objectives  
+- **S** - Select media and material  
+- **U** - Utilize media and materials  
+- **R** - Require learner participation  
+- **E** - Evaluate and revise  
+
+The model is explained step by step in the following paragraph. (See figure 1)
+
+As part of the **XR2LEARN project**, to address the unique challenges that mixed realities introduce as a tool or medium in the educational process, and to exploit the possibilities such as the immersion it offers, we propose an extended version of the ASSURE model. This version is integrated with the **TPACK** framework: a model designed to help educators effectively integrate technology into their teaching.
+
+---
+
+Let me know if you need any further modifications!
+
 ---
 
 ### References
