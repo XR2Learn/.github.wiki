@@ -19,6 +19,8 @@ There is the need for the development of a **hybrid ID model** [3] that combines
 
 Here is the text converted to GitHub Wiki Markdown format:
 
+
+
 # The ASSURE Model
 
 **ASSURE** stands for:  
