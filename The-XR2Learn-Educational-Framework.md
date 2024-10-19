@@ -35,9 +35,6 @@ As part of the **XR2LEARN project**, to address the unique challenges that mixed
 
 ---
 
-Let me know if you need any further modifications!
-
----
 
 ### References
 [1] ADDIE Model  
