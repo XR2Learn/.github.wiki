@@ -55,6 +55,66 @@ These knowledge areas intersect to form several combinations, each critical for 
 
 When these three knowledge areas fully integrate, they form the comprehensive **TPACK framework**, which supports educators in designing and delivering content using appropriate technologies and pedagogical strategies.
 
+Here is the text converted to GitHub Wiki Markdown format:
+
+# The XR2Learn-ID Framework
+
+The integration of the **TPACK** framework into each step of the **ASSURE** model when Virtual Reality (VR) immersive/mixed technology is used involves considering **Technological Knowledge (TK)**, **Pedagogical Knowledge (PK)**, and **Content Knowledge (CK)** strategically.
+
+## Steps of the XR2Learn-ID Framework
+
+### A - Analyze Learners
+The first step of the XR2Learn-ID model involves a detailed analysis of learners. This analysis includes examining student demographics such as their age and educational level, assessing their prior knowledge, technological proficiency, and determining their learning styles (visual, auditory, etc.). In addition, students are assessed on their access to and comfort in using VR equipment. This ensures that the Instructional Design (ID) is appropriate for their needs, facilitating an effective and engaging learning experience.
+
+- **Demographics:** Age, education level, VR experience.
+- **Prior Knowledge:** Subject matter knowledge, technological proficiency.
+- **Learning Styles:** Preferences for visual, auditory, kinaesthetic learning.
+- **Technological Readiness:** Access to VR equipment, comfort with VR technology.
+
+**Objective:** Conduct a thorough learner analysis that includes both traditional factors (learner background, prior knowledge, preferences) and their interaction with immersive technology.
+
+**TPACK Lens:**
+- **Technological Knowledge (TK):** Understand how learners interact with VR or other immersive technologies. Assess their familiarity and skill level with these technologies.
+- **Pedagogical Knowledge (PK):** Explore how immersive experiences can deepen engagement with content and promote learning strategies.
+- **Content Knowledge (CK):** Analyze how the content can be best delivered through VR to ensure relevance and alignment with learning goals.
+
+### S - State Standards and Objectives
+**Objective:** Establish clear learning objectives that integrate technology, pedagogy, and content, ensuring the seamless inclusion of immersive technologies like VR.
+
+**TPACK Lens:**
+- **Pedagogical Content Knowledge (PCK):** Define how specific content will be taught using immersive technology to make it more accessible and engaging.
+- **Technological Pedagogical Knowledge (TPK):** Set objectives that ensure technology enriches the pedagogical strategies. For example, how VR can simulate real-world environments for experiential learning.
+- **Technological Content Knowledge (TCK):** Ensure that the technology chosen enhances the subject matter, making abstract concepts more tangible through immersion.
+
+### S - Select Media and Materials
+**Objective:** Choose media and materials (tools and content) that align with learning objectives while leveraging technology's full potential, particularly for immersive experiences.
+
+**TPACK Lens:**
+- **Technological Knowledge (TK):** Select appropriate VR software or tools that support the content and are easy for learners to use.
+- **Technological Pedagogical Knowledge (TPK):** Ensure that chosen technology fosters active learning strategies, such as interactive simulations or virtual field trips that promote deeper understanding.
+
+### U - Utilize Media and Materials
+**Objective:** Implement the selected technology and resources effectively, ensuring that they are fully integrated into the learning process.
+
+**TPACK Lens:**
+- **Technological Content Knowledge (TCK):** Ensure that immersive technology effectively communicates content, such as using VR to visualize complex systems or historical events.
+- **Technological Pedagogical Knowledge (TPK):** Align technology use with pedagogical strategies—such as facilitating collaborative learning in virtual environments or providing interactive problem-solving tasks in simulations.
+
+### R - Require Learner Participation
+**Objective:** Engage learners through active participation, ensuring that technology facilitates meaningful interaction with content and peers.
+
+**TPACK Lens:**
+- **Technological Pedagogical Knowledge (TPK):** Design activities that require learners to engage deeply with the technology and content. For example, students could explore a VR environment to solve real-world problems, enhancing their understanding of the content.
+- **Pedagogical Content Knowledge (PCK):** Ensure that activities involving VR or immersive technology align with learning strategies that encourage higher-order thinking, collaboration, and engagement with the subject matter.
+
+### E - Evaluate and Revise
+**Objective:** Assess both learner outcomes and the effectiveness of the technology integration. Use this evaluation to revise and improve instructional design.
+
+**TPACK Lens:**
+- **Technological Knowledge (TK):** Evaluate how well the chosen technology supported learning objectives and whether it enhanced learners’ understanding of the content.
+- **Technological Pedagogical Knowledge (TPK):** Assess how technology influenced teaching methods and whether it improved student engagement and participation.
+- **Technological Content Knowledge (TCK):** Determine whether the technology helped clarify and transform the learning of complex content.
+
 
 ---
 
