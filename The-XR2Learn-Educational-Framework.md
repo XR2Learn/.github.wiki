@@ -35,6 +35,30 @@ The model is explained step by step in the following paragraph. (See figure 1)
 
 As part of the **XR2LEARN project**, to address the unique challenges that mixed realities introduce as a tool or medium in the educational process, and to exploit the possibilities such as the immersion it offers, we propose an extended version of the ASSURE model. This version is integrated with the **TPACK** framework: a model designed to help educators effectively integrate technology into their teaching.
 
+Here is the text converted to GitHub Wiki Markdown format:
+
+# TPACK Framework in Each Step
+
+**TPACK** is a framework designed to help educators integrate technology effectively into their teaching. Developed by [5], TPACK builds on the concept of **Pedagogical Content Knowledge (PCK)** [6] by adding **Technological Knowledge (TK)** into the mix.
+
+The TPACK framework encompasses three primary types of knowledge:
+
+- **Technological Knowledge (TK):** Understand the capabilities and limitations of VR technology and how it can enhance learning.
+- **Pedagogical Knowledge (PK):** Apply instructional strategies that incorporate the immersive capabilities of VR to promote deeper understanding and engagement.
+- **Content Knowledge (CK):** Ensure that the VR content is relevant and enhances the learning objectives.
+
+These knowledge areas intersect to form several combinations, each critical for effective technology integration:
+
+- **Pedagogical Content Knowledge (PCK):** Know how to teach specific content effectively.
+- **Technological Content Knowledge (TCK):** Understand how technology can influence and transform content.
+- **Technological Pedagogical Knowledge (TPK):** Recognize how teaching and learning can change when using particular technologies.
+
+When these three knowledge areas fully integrate, they form the comprehensive **TPACK framework**, which supports educators in designing and delivering content using appropriate technologies and pedagogical strategies.
+
+---
+
+Let me know if any additional adjustments are needed!
+
 ---
 
 
