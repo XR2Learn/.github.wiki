@@ -26,7 +26,7 @@ There is the need for the development of a **hybrid ID model** [3] that combines
 # The ASSURE Model
 
 **ASSURE** stands for:  
-* **A** - Analyze learners  
+- **A** - Analyze learners  
 - **S** - State standards and objectives  
 - **S** - Select media and material  
 - **U** - Utilize media and materials  
