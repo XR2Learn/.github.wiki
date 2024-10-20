@@ -81,7 +81,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 - **Content Knowledge (CK):** Analyze how the content can be best delivered through VR to ensure relevance and alignment with learning goals.
 
 
-**```S - State Standards and Objectives``` **<br>
+**```S - State Standards and Objectives```**<br>
 **Objective:** Establish clear learning objectives that integrate technology, pedagogy, and content, ensuring the seamless inclusion of immersive technologies like VR.
 
 **TPACK Lens:**
