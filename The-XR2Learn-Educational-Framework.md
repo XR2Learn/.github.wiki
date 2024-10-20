@@ -3,15 +3,11 @@
 ## Description
 
 ### What is an Educational Framework?
-1️⃣ Step 1: Initialize the project.
+➊ Item 1  
+➋ Item 2  
+➌ Item 3  
+➍ Item 4
 
-2️⃣ Step 2: Install dependencies.
-
-3️⃣ Step 3: Run the project.
-
-4️⃣ Step 4: Test the project.
-
-5️⃣ Step 5: Deploy to production.
 
 An **Educational Framework** is a structured approach or system that provides guidelines to organize and support processes or activities in various fields, in our case education. Having a framework helps to standardize practices and ensures coherence in achieving specific goals.  
 
