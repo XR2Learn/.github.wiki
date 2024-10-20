@@ -37,8 +37,8 @@ The model is explained step by step in the following paragraph. (See figure 1)
 
 As part of the **XR2LEARN project**, to address the unique challenges that mixed realities introduce as a tool or medium in the educational process, and to exploit the possibilities such as the immersion it offers, we propose an extended version of the ASSURE model. This version is integrated with the **TPACK** framework: a model designed to help educators effectively integrate technology into their teaching.
 
-Here is the text converted to GitHub Wiki Markdown format:
 
+<br><br>
 # TPACK Framework in Each Step
 
 **TPACK** is a framework designed to help educators integrate technology effectively into their teaching. Developed by [5], TPACK builds on the concept of **Pedagogical Content Knowledge (PCK)** [6] by adding **Technological Knowledge (TK)** into the mix.
@@ -57,7 +57,7 @@ These knowledge areas intersect to form several combinations, each critical for 
 
 When these three knowledge areas fully integrate, they form the comprehensive **TPACK framework**, which supports educators in designing and delivering content using appropriate technologies and pedagogical strategies.
 
-Here is the text converted to GitHub Wiki Markdown format:
+
 
 # The XR2Learn-ID Framework
 
