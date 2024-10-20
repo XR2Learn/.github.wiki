@@ -7,7 +7,7 @@
 An **Educational Framework** is a structured approach or system that provides guidelines to organize and support processes or activities in various fields, in our case education. Having a framework helps to standardize practices and ensures coherence in achieving specific goals.  
 
 More specifically, there is a difference between **Educational Framework** and **Instructional Design**. An Educational Framework is a structured guide that outlines the objectives, standards, and best practices for teaching and learning. It helps in shaping curricula, assessing student outcomes, and ensuring consistency across educational institutions.
-<br>
+
 
 ### Instructional Design (ID)
 
@@ -15,7 +15,7 @@ More specifically, there is a difference between **Educational Framework** and *
 
 
 The **ADDIE model** (Analysis, Design, Development, Implementation, and Evaluation) is one of the most recognized ID frameworks [1]. It helps educators in general, and instructional designers in particular, in generating courses/solutions according to the needs of their learners/users.</p>
-<br>
+
 ### The Role of Technology in Instructional Design
 
 <p style=" text-align: justify;">When it comes to (immersive) technology, the importance of instructional design becomes even more significant because it helps to ensure that technology is not only seen and used as a mere means, but as a tool to enhance the learning experience. Up to now, literature is lacking an established and validated instructional design method that values technology as just described [2].</p>
