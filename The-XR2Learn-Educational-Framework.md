@@ -3,7 +3,8 @@
 ## Description
 
 ### What is an Educational Framework?
-An **Educational Framework** is a structured approach or system that provides guidelines to organize and support processes or activities in various fields, in our case education. Having a framework helps to standardize practices and ensures coherence in achieving specific goals. 
+<p style=" text-align: justify;">
+An **Educational Framework** is a structured approach or system that provides guidelines to organize and support processes or activities in various fields, in our case education. Having a framework helps to standardize practices and ensures coherence in achieving specific goals. </p>
 
 More specifically, there is a difference between **Educational Framework** and **Instructional Design**. An Educational Framework is a structured guide that outlines the objectives, standards, and best practices for teaching and learning. It helps in shaping curricula, assessing student outcomes, and ensuring consistency across educational institutions.
 
@@ -116,8 +117,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 - **Technological Content Knowledge (TCK):** Determine whether the technology helped clarify and transform the learning of complex content.
 
 
-## Section with Blue Text
-<p style=" text-align: justify;">This section has blue text for emphasis.</p>
+
 
 
 
