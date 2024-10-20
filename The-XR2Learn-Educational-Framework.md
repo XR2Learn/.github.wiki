@@ -3,12 +3,6 @@
 ## Description
 
 ### What is an Educational Framework?
-➊ Item 1  
-➋ Item 2  
-➌ Item 3  
-➍ Item 4
-
-
 An **Educational Framework** is a structured approach or system that provides guidelines to organize and support processes or activities in various fields, in our case education. Having a framework helps to standardize practices and ensures coherence in achieving specific goals.  
 
 More specifically, there is a difference between **Educational Framework** and **Instructional Design**. An Educational Framework is a structured guide that outlines the objectives, standards, and best practices for teaching and learning. It helps in shaping curricula, assessing student outcomes, and ensuring consistency across educational institutions.
@@ -70,7 +64,7 @@ The integration of the **TPACK** framework into each step of the **ASSURE** mode
 
 ### Steps of the XR2Learn-ID Framework
 
-**```A - Analyze Learners```**<br>
+**```➊ A - Analyze Learners```**<br>
 The first step of the XR2Learn-ID model involves a detailed analysis of learners. This analysis includes examining student demographics such as their age and educational level, assessing their prior knowledge, technological proficiency, and determining their learning styles (visual, auditory, etc.). In addition, students are assessed on their access to and comfort in using VR equipment. This ensures that the Instructional Design (ID) is appropriate for their needs, facilitating an effective and engaging learning experience.
 
 - **Demographics:** Age, education level, VR experience.
