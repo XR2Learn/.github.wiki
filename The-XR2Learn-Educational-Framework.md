@@ -142,7 +142,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 - VR simulation software focused on cellular biology (e.g., Google Expeditions, The Body VR)  
 - Interactive whiteboard or screen to guide the class  
 
----
+
 
 ## ```1. Analyze Learners (A – Analysis)```
 
@@ -156,7 +156,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 - **Pedagogical Knowledge (PK):** Active learning and experiential strategies will help students explore complex processes.  
 - **Content Knowledge (CK):** Understanding the stages of photosynthesis, the function of chloroplasts, and chemical reactions involved.
 
----
+
 
 ## ```2. State Standards and Objectives (S – Design)```
 
@@ -168,7 +168,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 - **Technological Pedagogical Knowledge (TPK):** Use VR to manipulate and visualize a 3D model of the chloroplast.  
 - **Technological Content Knowledge (TCK):** Use VR to visualize molecular interactions that are otherwise invisible.
 
----
+
 
 ## ```3. Select Media and Materials (S – Development)```
 
@@ -183,7 +183,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 **TPACK Consideration:**  
 - The VR simulation aligns with the biology content, providing an immersive experience for deeper engagement.
 
----
+
 
 ## ```4. Utilize Media and Materials (U – Implementation)```
 
@@ -199,7 +199,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 - **TPK:** VR simulation integrates into the teaching strategy, making learning interactive.  
 - **TCK:** Simulation shows molecular interactions in photosynthesis.
 
----
+
 
 ## ```5. Require Learner Participation (R – Implementation)```
 
@@ -212,7 +212,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 **TPACK Consideration:**  
 - **TPK:** Ensures that learners engage with content in an immersive, active way, using technology to solve problems.
 
----
+
 
 ## ```6. Evaluate and Revise (E – Evaluation)```
 
