@@ -89,6 +89,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 - **Technological Pedagogical Knowledge (TPK):** Set objectives that ensure technology enriches the pedagogical strategies. For example, how VR can simulate real-world environments for experiential learning.
 - **Technological Content Knowledge (TCK):** Ensure that the technology chosen enhances the subject matter, making abstract concepts more tangible through immersion.
 <br>
+
 **```S - Select Media and Materials```**<br>
 **Objective:** Choose media and materials (tools and content) that align with learning objectives while leveraging technology's full potential, particularly for immersive experiences.
 
