@@ -228,18 +228,26 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 - **TPK:** Determine if the VR experience improved teaching methods and student engagement.  
 - **TCK:** Assess if VR helped students visualize and understand photosynthesis better than traditional methods.
 
-
-
-
-
-
 ---
 
 
 ### References
-[1] ADDIE Model  
-[2] Lack of Validated Instructional Design Methods  
-[3] Hybrid ID Model  
-[4] ASSURE Model  
-[5] TPACK Framework
+
+
+# References
+
+1. Molenda, M. (2003). "In search of the elusive ADDIE model," *Performance Improvement*, 42(5), 34–36. [https://doi.org/10.1002/pfi.4930420508](https://doi.org/10.1002/pfi.4930420508).
+
+2. Castelhano, M., Morgado, L., & Pedrosa, D. (2023). "Instructional Design Models for Immersive Virtual Reality - A Systematic Literature Review."
+
+3. Fragkaki, M., Hatzligeroydis, I., Palkova, Z., & Kovas, K. (2019). "Instructional Design in Virtual Reality Environments: The case of Palestinian HEIs," in *2019 10th International Conference on Information, Intelligence, Systems and Applications (IISA)*, IEEE, Patras, Greece, pp. 1–4. [https://doi.org/10.1109/IISA.2019.8900765](https://doi.org/10.1109/IISA.2019.8900765).
+
+4. Heinich, R., Molenda, M., Russel, J. D., & Smaldino, S. E. (1996). *Instructional Media and Technologies for Learning* (5th ed.). Hillsdale, NJ: Prentice-Hall.
+
+5. Mishra, P., & Koehler, M. J. (2006). "Technological Pedagogical Content Knowledge: A Framework for Teacher Knowledge," *Teachers College Record: The Voice of Scholarship in Education*, 108(6), 1017–1054. [https://doi.org/10.1111/j.1467-9620.2006.00684.x](https://doi.org/10.1111/j.1467-9620.2006.00684.x).
+
+6. Shulman, L. S. (1986). "Those Who Understand: Knowledge Growth in Teaching," *Educational Researcher*, 15(2), 4–14. [https://doi.org/10.3102/0013189X015002004](https://doi.org/10.3102/0013189X015002004).
+
+---
+
 
