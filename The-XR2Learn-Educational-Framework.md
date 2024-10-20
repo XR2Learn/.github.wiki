@@ -105,6 +105,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 - **Technological Content Knowledge (TCK):** Ensure that immersive technology effectively communicates content, such as using VR to visualize complex systems or historical events.
 - **Technological Pedagogical Knowledge (TPK):** Align technology use with pedagogical strategies—such as facilitating collaborative learning in virtual environments or providing interactive problem-solving tasks in simulations.
 <br>
+
 **```R - Require Learner Participation```**<br>
 **Objective:** Engage learners through active participation, ensuring that technology facilitates meaningful interaction with content and peers.
 
@@ -158,7 +159,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 - **Technological Knowledge (TK):** Students need guidance on using VR headsets and navigating the software.  
 - **Pedagogical Knowledge (PK):** Active learning and experiential strategies will help students explore complex processes.  
 - **Content Knowledge (CK):** Understanding the stages of photosynthesis, the function of chloroplasts, and chemical reactions involved.
-
+<br>
 
 
 **```2. State Standards and Objectives (S – Design)```**<br>
@@ -170,7 +171,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 - **Pedagogical Content Knowledge (PCK):** Demonstrate understanding of photosynthesis by explaining how light, water, and carbon dioxide contribute to the process.  
 - **Technological Pedagogical Knowledge (TPK):** Use VR to manipulate and visualize a 3D model of the chloroplast.  
 - **Technological Content Knowledge (TCK):** Use VR to visualize molecular interactions that are otherwise invisible.
-
+<br>
 
 
 **```3. Select Media and Materials (S – Development)```**<br>
@@ -185,7 +186,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 
 **TPACK Consideration:**  
 - The VR simulation aligns with the biology content, providing an immersive experience for deeper engagement.
-
+<br>
 
 
 **```4. Utilize Media and Materials (U – Implementation)```**<br>
@@ -201,7 +202,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 - **TK:** VR headsets enhance tactile learning.  
 - **TPK:** VR simulation integrates into the teaching strategy, making learning interactive.  
 - **TCK:** Simulation shows molecular interactions in photosynthesis.
-
+<br>
 
 
 **```5. Require Learner Participation (R – Implementation)```**<br>
@@ -214,7 +215,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 
 **TPACK Consideration:**  
 - **TPK:** Ensures that learners engage with content in an immersive, active way, using technology to solve problems.
-
+<br>
 
 
 **```6. Evaluate and Revise (E – Evaluation)```**<br>
