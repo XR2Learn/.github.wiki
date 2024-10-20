@@ -79,7 +79,8 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 - **Technological Knowledge (TK):** Understand how learners interact with VR or other immersive technologies. Assess their familiarity and skill level with these technologies.
 - **Pedagogical Knowledge (PK):** Explore how immersive experiences can deepen engagement with content and promote learning strategies.
 - **Content Knowledge (CK):** Analyze how the content can be best delivered through VR to ensure relevance and alignment with learning goals.
-<br>
+
+
 ### S - State Standards and Objectives
 **Objective:** Establish clear learning objectives that integrate technology, pedagogy, and content, ensuring the seamless inclusion of immersive technologies like VR.
 
