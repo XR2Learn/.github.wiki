@@ -97,6 +97,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 - **Technological Knowledge (TK):** Select appropriate VR software or tools that support the content and are easy for learners to use.
 - **Technological Pedagogical Knowledge (TPK):** Ensure that chosen technology fosters active learning strategies, such as interactive simulations or virtual field trips that promote deeper understanding.
 <br>
+
 **```U - Utilize Media and Materials```**<br>
 **Objective:** Implement the selected technology and resources effectively, ensuring that they are fully integrated into the learning process.
 
@@ -111,6 +112,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 - **Technological Pedagogical Knowledge (TPK):** Design activities that require learners to engage deeply with the technology and content. For example, students could explore a VR environment to solve real-world problems, enhancing their understanding of the content.
 - **Pedagogical Content Knowledge (PCK):** Ensure that activities involving VR or immersive technology align with learning strategies that encourage higher-order thinking, collaboration, and engagement with the subject matter.
 <br>
+
 **```E - Evaluate and Revise```**<br>
 **Objective:** Assess both learner outcomes and the effectiveness of the technology integration. Use this evaluation to revise and improve instructional design.
 
