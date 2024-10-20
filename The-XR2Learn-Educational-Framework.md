@@ -231,9 +231,6 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 ---
 
 
-### References
-
-
 # References
 
 1. Molenda, M. (2003). "In search of the elusive ADDIE model," *Performance Improvement*, 42(5), 34–36. [https://doi.org/10.1002/pfi.4930420508](https://doi.org/10.1002/pfi.4930420508).
@@ -248,6 +245,5 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 
 6. Shulman, L. S. (1986). "Those Who Understand: Knowledge Growth in Teaching," *Educational Researcher*, 15(2), 4–14. [https://doi.org/10.3102/0013189X015002004](https://doi.org/10.3102/0013189X015002004).
 
----
 
 
