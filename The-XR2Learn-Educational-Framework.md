@@ -21,6 +21,10 @@ The **ADDIE model** (Analysis, Design, Development, Implementation, and Evaluati
 <p style=" text-align: justify;">When it comes to (immersive) technology, the importance of instructional design becomes even more significant because it helps to ensure that technology is not only seen and used as a mere means, but as a tool to enhance the learning experience. Up to now, literature is lacking an established and validated instructional design method that values technology as just described [2].</p>
 
 There is the need for the development of a **hybrid ID model** [3] that combines the **ASSURE model** [4] and the **TPACK framework** (Technological Pedagogical Content Knowledge Framework) [5].
+1. First item
+    - Sub-item A
+    - Sub-item B
+2. Second item
 
 <br><br>
 # The ASSURE Model
