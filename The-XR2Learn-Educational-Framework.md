@@ -63,7 +63,7 @@ When these three knowledge areas fully integrate, they form the comprehensive **
 
 The integration of the **TPACK** framework into each step of the **ASSURE** model when Virtual Reality (VR) immersive/mixed technology is used involves considering **Technological Knowledge (TK)**, **Pedagogical Knowledge (PK)**, and **Content Knowledge (CK)** strategically.
 
-## Steps of the XR2Learn-ID Framework
+### Steps of the XR2Learn-ID Framework
 
 **```A - Analyze Learners```**<br>
 The first step of the XR2Learn-ID model involves a detailed analysis of learners. This analysis includes examining student demographics such as their age and educational level, assessing their prior knowledge, technological proficiency, and determining their learning styles (visual, auditory, etc.). In addition, students are assessed on their access to and comfort in using VR equipment. This ensures that the Instructional Design (ID) is appropriate for their needs, facilitating an effective and engaging learning experience.
@@ -79,7 +79,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 - **Technological Knowledge (TK):** Understand how learners interact with VR or other immersive technologies. Assess their familiarity and skill level with these technologies.
 - **Pedagogical Knowledge (PK):** Explore how immersive experiences can deepen engagement with content and promote learning strategies.
 - **Content Knowledge (CK):** Analyze how the content can be best delivered through VR to ensure relevance and alignment with learning goals.
-
+<br>
 
 **```S - State Standards and Objectives```**<br>
 **Objective:** Establish clear learning objectives that integrate technology, pedagogy, and content, ensuring the seamless inclusion of immersive technologies like VR.
