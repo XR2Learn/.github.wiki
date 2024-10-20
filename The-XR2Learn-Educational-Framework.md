@@ -3,11 +3,9 @@
 ## Description
 
 ### What is an Educational Framework?
-# Example with Different Font Sizes
+<span style="font-size: 20px;">This is text with a font size of 20px.</span>
+<p style="font-size: 24px;">This paragraph has a font size of 24px.</p>
 
-<span style="font-size: 16px;">This is smaller text (16px).</span>
-
-<span style="font-size: 24px;">This is larger text (24px).</span>
 
 An **Educational Framework** is a structured approach or system that provides guidelines to organize and support processes or activities in various fields, in our case education. Having a framework helps to standardize practices and ensures coherence in achieving specific goals.  
 
