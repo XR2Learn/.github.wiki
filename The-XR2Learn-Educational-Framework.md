@@ -121,9 +121,9 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 
 
 
+<br><br>
 
-
-# 1.1.1 Example of a Lesson Using the XR2Learn-ID Framework
+# Example of a Lesson Using the XR2Learn-ID Framework
 
 Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework, designed for a high school science lesson on **Photosynthesis** using Virtual Reality (VR) as a central tool. This lesson applies immersive technology to enhance student understanding of complex biological processes. By leveraging VR, the lesson transforms a traditionally abstract concept into a tangible, interactive learning experience. Using the TASSURE-PACK framework, the lesson ensures that technology is not just a tool but an integral part of the learning process.
 
@@ -144,7 +144,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 
 ---
 
-## 1. Analyze Learners (A – Analysis)
+## ```1. Analyze Learners (A – Analysis)```
 
 **Learner Profile:**  
 - Most students are familiar with basic biology concepts but may struggle to visualize abstract cellular processes.  
@@ -158,7 +158,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 
 ---
 
-## 2. State Standards and Objectives (S – Design)
+## ```2. State Standards and Objectives (S – Design)```
 
 **Standards:**  
 - Aligns with **Next Generation Science Standards (NGSS)**: HS-LS1-5.
@@ -170,7 +170,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 
 ---
 
-## 3. Select Media and Materials (S – Development)
+## ```3. Select Media and Materials (S – Development)```
 
 **Media:**  
 - VR simulation of chloroplasts to observe photosynthesis in action.  
@@ -185,7 +185,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 
 ---
 
-## 4. Utilize Media and Materials (U – Implementation)
+## ```4. Utilize Media and Materials (U – Implementation)```
 
 **Instructional Flow:**  
 - **Introduction (10 minutes):** Review photosynthesis stages, focusing on light reactions and the Calvin cycle.  
@@ -201,7 +201,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 
 ---
 
-## 5. Require Learner Participation (R – Implementation)
+## ```5. Require Learner Participation (R – Implementation)```
 
 **Active Participation:**  
 - Each student engages with the VR simulation and participates in a group challenge.
@@ -214,7 +214,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 
 ---
 
-## 6. Evaluate and Revise (E – Evaluation)
+## ```6. Evaluate and Revise (E – Evaluation)```
 
 **Evaluation Method:**  
 - **Formative Assessment:** Monitor engagement during the VR experience and ask reflective questions.  
