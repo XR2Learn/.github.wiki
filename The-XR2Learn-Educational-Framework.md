@@ -23,7 +23,7 @@ The **ADDIE model** (Analysis, Design, Development, Implementation, and Evaluati
 There is the need for the development of a **hybrid ID model** [3] that combines the **ASSURE model** [4] and the **TPACK framework** (Technological Pedagogical Content Knowledge Framework) [5].
 
 <br><br>
-# The ASSURE Model
+## The ASSURE Model
 
 **ASSURE** stands for:  
 - **A** - Analyze learners  
@@ -39,7 +39,7 @@ As part of the **XR2LEARN project**, to address the unique challenges that mixed
 
 
 <br><br>
-# TPACK Framework in Each Step
+## TPACK Framework in Each Step
 
 **TPACK** is a framework designed to help educators integrate technology effectively into their teaching. Developed by [5], TPACK builds on the concept of **Pedagogical Content Knowledge (PCK)** [6] by adding **Technological Knowledge (TK)** into the mix.
 
@@ -59,7 +59,7 @@ When these three knowledge areas fully integrate, they form the comprehensive **
 
 <br><br>
 
-# The XR2Learn-ID Framework
+## The XR2Learn-ID Framework
 
 The integration of the **TPACK** framework into each step of the **ASSURE** model when Virtual Reality (VR) immersive/mixed technology is used involves considering **Technological Knowledge (TK)**, **Pedagogical Knowledge (PK)**, and **Content Knowledge (CK)** strategically.
 
@@ -123,11 +123,11 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 
 <br><br>
 
-# Example of a Lesson Using the XR2Learn-ID Framework
+## Example of a Lesson Using the XR2Learn-ID Framework
 
 Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework, designed for a high school science lesson on **Photosynthesis** using Virtual Reality (VR) as a central tool. This lesson applies immersive technology to enhance student understanding of complex biological processes. By leveraging VR, the lesson transforms a traditionally abstract concept into a tangible, interactive learning experience. Using the TASSURE-PACK framework, the lesson ensures that technology is not just a tool but an integral part of the learning process.
 
-## Lesson Title: Understanding Photosynthesis through Virtual Reality  
+### Lesson Title: Understanding Photosynthesis through Virtual Reality  
 **Subject:** Biology  
 **Grade Level:** High School (Grades 9-10)  
 **Duration:** 60 minutes  
@@ -231,7 +231,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 ---
 
 
-# References
+## References
 
 1. Molenda, M. (2003). "In search of the elusive ADDIE model," *Performance Improvement*, 42(5), 34–36. [https://doi.org/10.1002/pfi.4930420508](https://doi.org/10.1002/pfi.4930420508).
 
