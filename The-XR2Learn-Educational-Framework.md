@@ -65,7 +65,7 @@ The integration of the **TPACK** framework into each step of the **ASSURE** mode
 
 ## Steps of the XR2Learn-ID Framework
 
-<h3>A - Analyze Learners</h3>
+### ```A - Analyze Learners</h3>```
 The first step of the XR2Learn-ID model involves a detailed analysis of learners. This analysis includes examining student demographics such as their age and educational level, assessing their prior knowledge, technological proficiency, and determining their learning styles (visual, auditory, etc.). In addition, students are assessed on their access to and comfort in using VR equipment. This ensures that the Instructional Design (ID) is appropriate for their needs, facilitating an effective and engaging learning experience.
 
 - **Demographics:** Age, education level, VR experience.
@@ -132,12 +132,12 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 **Grade Level:** High School (Grades 9-10)  
 **Duration:** 60 minutes  
 
-### Learning Objectives:
+**Learning Objectives:**
 - Explain the process of photosynthesis, identifying key stages such as light absorption, water splitting, and sugar production.
 - Use VR technology to visualize and explore the internal structure of a chloroplast and how energy conversion occurs during photosynthesis.
 - Collaborate in a challenge-based activity that tests understanding of photosynthesis using an immersive simulation.
 
-### Technology Used:
+**Technology Used:**
 - Virtual Reality (VR) headsets.  
 - VR simulation software focused on cellular biology (e.g., Google Expeditions, The Body VR).  
 - Interactive whiteboard or screen to guide the class.  
