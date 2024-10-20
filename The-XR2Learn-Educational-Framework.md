@@ -57,7 +57,7 @@ These knowledge areas intersect to form several combinations, each critical for 
 
 When these three knowledge areas fully integrate, they form the comprehensive **TPACK framework**, which supports educators in designing and delivering content using appropriate technologies and pedagogical strategies.
 
-
+<br><br>
 
 # The XR2Learn-ID Framework
 
