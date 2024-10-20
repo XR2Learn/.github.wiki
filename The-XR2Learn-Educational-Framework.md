@@ -65,7 +65,7 @@ The integration of the **TPACK** framework into each step of the **ASSURE** mode
 
 ## Steps of the XR2Learn-ID Framework
 
-``` ### A - Analyze Learners``` 
+### ```A - Analyze Learners``` 
 The first step of the XR2Learn-ID model involves a detailed analysis of learners. This analysis includes examining student demographics such as their age and educational level, assessing their prior knowledge, technological proficiency, and determining their learning styles (visual, auditory, etc.). In addition, students are assessed on their access to and comfort in using VR equipment. This ensures that the Instructional Design (ID) is appropriate for their needs, facilitating an effective and engaging learning experience.
 
 - **Demographics:** Age, education level, VR experience.
