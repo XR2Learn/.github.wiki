@@ -145,7 +145,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 - Virtual Reality (VR) headsets.  
 - VR simulation software focused on cellular biology (e.g., Google Expeditions, The Body VR).  
 - Interactive whiteboard or screen to guide the class.  
-
+<br>
 
 
 **```1. Analyze Learners (A – Analysis)```**<br>
