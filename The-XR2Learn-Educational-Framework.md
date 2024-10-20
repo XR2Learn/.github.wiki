@@ -1,4 +1,4 @@
-# Proposed Educational Framework and proposed stages (Instructional Design)
+# Proposed Instructional Design Model (The XR2Learn-ID model)
 
 ## Description
 
