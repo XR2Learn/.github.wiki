@@ -124,7 +124,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 - **Technological Content Knowledge (TCK):** Determine whether the technology helped clarify and transform the learning of complex content.
 
 ![GetAttachmentThumbnail](https://github.com/user-attachments/assets/6dba1332-83de-43a3-b3ee-fc0604c6b53c)
-_Figure 1: XR2Learn-ID model _
+_Figure 1: XR2Learn-ID model_
 
 <br><br>
 
