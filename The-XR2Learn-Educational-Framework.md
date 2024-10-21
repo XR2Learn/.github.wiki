@@ -234,9 +234,9 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 - **TPK:** Determine if the VR experience improved teaching methods and student engagement.  
 - **TCK:** Assess if VR helped students visualize and understand photosynthesis better than traditional methods.
 
+---
 
-
-
+Here you can download a template of the lesson plan for XR2Learn-ID model: 
 [LESSON PLAN.pdf](https://github.com/user-attachments/files/17461694/LESSON.PLAN.pdf)
 
 
