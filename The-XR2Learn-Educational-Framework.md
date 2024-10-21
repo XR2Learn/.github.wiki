@@ -1,5 +1,7 @@
 # Proposed Instructional Design Model (The XR2Learn-ID model)
 
+![GetAttachmentThumbnail](https://github.com/user-attachments/assets/6dba1332-83de-43a3-b3ee-fc0604c6b53c)
+
 ## Description
 
 ### What is an Educational Framework?
@@ -230,6 +232,12 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 - **TK:** Evaluate the effectiveness of the VR tool in supporting learning goals.  
 - **TPK:** Determine if the VR experience improved teaching methods and student engagement.  
 - **TCK:** Assess if VR helped students visualize and understand photosynthesis better than traditional methods.
+
+
+
+
+[LESSON PLAN.pdf](https://github.com/user-attachments/files/17461694/LESSON.PLAN.pdf)
+
 
 ---
 
