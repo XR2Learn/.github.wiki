@@ -125,7 +125,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 
 ![GetAttachmentThumbnail](https://github.com/user-attachments/assets/6dba1332-83de-43a3-b3ee-fc0604c6b53c)
 
-_# Figure 1: XR2Learn-ID model_
+_Figure 1: XR2Learn-ID model_
 
 <br><br>
 
