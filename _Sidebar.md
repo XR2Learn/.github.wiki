@@ -12,7 +12,7 @@
   * [Multimodal Synchronization](#)*
 * Beacon Applications
   * [Industry Safety](https://github.com/XR2Learn/.github/wiki/Industry-Safety-Beacon-Application)
-* [Educational Framework](#)*
+* [Educational Framework](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Educational-Framework)
 * Guides and How-to
   * [Using GitHub Issues](https://github.com/XR2Learn/.github/wiki/How-to-Use-GitHub-Issues)
   * [Web3 wallet](https://github.com/XR2Learn/.github/wiki/Web3-wallet-%E2%80%90-How%E2%80%90to)
