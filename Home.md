@@ -11,20 +11,24 @@ For more information about the platform's goals, vision, and broader context, pl
 This wiki provides practical, step-by-step guides on how to use the key features of **XR2Learn** to create, collaborate, and innovate in the field of XR education. Here's a list of available resources:
 
 - [The XR2Learn Platform](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Platform)
-    - [Setting up your account and logging in](https://github.com/XR2Learn/.github/wiki/Authenticating-with-XR2Learn)
-    - [Content Catalogue](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Content-Catalogue)
+    - [Authenticating with XR2Learn](https://github.com/XR2Learn/.github/wiki/Authenticating-with-XR2Learn)
     - [Marketplace](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Marketplace)
-        - [Web3 Wallet](https://github.com/XR2Learn/.github/wiki/Web3-wallet-%E2%80%90-How%E2%80%90to)
-- [Educational Framework](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Educational-Framework)
+    - [Content Catalogue](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Content-Catalogue)
+    - [Community Forum](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Community-Forum)
 <!-- -->
 ### Enablers
+- [INTERACT plugin](https://github.com/XR2Learn/.github/wiki/INTERACT-plugin)
 - [Personalization Enablers](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers)
     - [Training Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools)
 <!-- -->
 ### Beacon Applications
-- [INTERACT plugin](https://github.com/XR2Learn/.github/wiki/INTERACT-plugin)
 - [Industry Safety](https://github.com/XR2Learn/.github/wiki/Industry-Safety-Beacon-Application)
-
+<!-- -->
+- [Educational Framework](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Educational-Framework)
+<!-- -->
+### Guides
+ - [GitHub Issues](https://github.com/XR2Learn/.github/wiki/How-to-Use-GitHub-Issues)
+ - [Web3 Wallet](https://github.com/XR2Learn/.github/wiki/Web3-wallet-%E2%80%90-How%E2%80%90to)
 ---
 
 ## Getting Help and Support
