@@ -15,20 +15,30 @@ This wiki provides practical, step-by-step guides on how to use the key features
     - [Marketplace](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Marketplace)
     - [Content Catalogue](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Content-Catalogue)
     - [Community Forum](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Community-Forum)
+
 <!-- -->
+
 ### Enablers
 - [INTERACT plugin](https://github.com/XR2Learn/.github/wiki/INTERACT-plugin)
 - [Personalization Enablers](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers)
     - [Training Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools)
+
 <!-- -->
+
 ### Beacon Applications
+
 - [Industry Safety](https://github.com/XR2Learn/.github/wiki/Industry-Safety-Beacon-Application)
+
 <!-- -->
-- [Educational Framework](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Educational-Framework)
+
+#### [Educational Framework](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Educational-Framework)
+
 <!-- -->
+
 ### Guides
  - [GitHub Issues](https://github.com/XR2Learn/.github/wiki/How-to-Use-GitHub-Issues)
  - [Web3 Wallet](https://github.com/XR2Learn/.github/wiki/Web3-wallet-%E2%80%90-How%E2%80%90to)
+
 ---
 
 ## Getting Help and Support
