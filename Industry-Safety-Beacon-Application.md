@@ -1,4 +1,4 @@
-# Industry Safety App
+# Industry Safety Application
 
 ### Table of Contents
 
