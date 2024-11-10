@@ -19,9 +19,9 @@ The **ADDIE model** (Analysis, Design, Development, Implementation, and Evaluati
 
 ### The Role of Technology in Instructional Design
 
-<p style=" text-align: justify;">When it comes to (immersive) technology, the importance of instructional design becomes even more significant because it helps to ensure that technology is not only seen and used as a mere means, but as a tool to enhance the learning experience. Up to now, literature is lacking an established and validated instructional design method that values technology as just described [2].</p>
+<p style=" text-align: justify;">When it comes to (immersive) technology, the importance of instructional design becomes even more significant because it helps to ensure that technology is not only seen and used as a mere means, but as a tool to enhance the learning experience. Up to now, literature is lacking an established and validated instructional design method that values technology as just described [2]. Hence, legacy models like ADDIE need to be appropriately redesigned to address the new dimensions in ID introduced by technological innovations that can be exploited in the context of technology-assisted learning.</p>
 
-There is the need for the development of a **hybrid ID model** [3] that combines the **ASSURE model** [4] and the **TPACK framework** (Technological Pedagogical Content Knowledge Framework) [5].
+Identifying the need for the development of a **hybrid ID model** [3] and following a systematic literature review (analyzed in more detail in the extended version of the XR2Learn Educational Framework ), the XR2Learn consortium proposes an approach that combines the **ASSURE model** [4] and the **TPACK framework** (Technological Pedagogical Content Knowledge Framework) [5], as described below.
 
 <br><br>
 ## The ASSURE Model
