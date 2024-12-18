@@ -22,7 +22,7 @@ This wiki provides practical, step-by-step guides on how to use the key features
 - [INTERACT plugin](https://github.com/XR2Learn/.github/wiki/INTERACT-plugin)
 - [Personalization Enablers](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers)
     - [Training Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools)
-    - [Inference Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools)
+    - [Inference Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Inference-Tools)
     - [Personalization Tool](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools)
     - [Personalization Dashboard](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools)
     - [Command-Line Interface](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools)
