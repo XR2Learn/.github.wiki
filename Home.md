@@ -27,6 +27,7 @@ This wiki provides practical, step-by-step guides on how to use the key features
     - [Personalization Dashboard](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools)
     - [Command-Line Interface](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools)
     - [Personalization Integration Template](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools)
+    - [Personalization Components Template](https://github.com/XR2Learn/.github/wiki/Personalization-Components-Template)
 
 <!-- -->
 
