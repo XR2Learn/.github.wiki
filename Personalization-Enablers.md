@@ -22,15 +22,6 @@ In the proposed architecture, four domains have been implemented to cover the ER
 
 The Training domain covers all enablers associated with Deep Learning model training. Specifically, under the context of the Training domain, Enabler 2 was implemented to provide tools for pre-processing, handcrafted feature extraction, and learning emotion representations using self-supervised learning techniques. The emotion representations are lower-dimensional descriptive features extracted from data in an automated manner by optimized Neural Networks. Moreover, Enabler 3 is delivered as a set of tools to be used to extract features (pre-trained or handcrafted) from raw data. Finally, pre-trained models can later be used to build emotion classifiers given annotated data with emotions as required by Enabler 4. 
 
-All enablers are implemented using industry-standard Deep Learning frameworks ([PyTorch](https://pytorch.org/), [PyTorch Lightning](https://lightning.ai/docs/pytorch/stable/)) that support accelerated computing on GPUs. It is worth mentioning that all the enables are delivered as standalone units for each modality via modern containerization tools ([Docker](https://www.docker.com/)). Such a modular architecture has been proposed to facilitate and encourage open-source developers to propose and implement novel emotion recognition enablers that could be easily integrated into the proposed framework.
-
-![Training](https://github.com/XR2Learn/.github/assets/309744/2bbc4eb9-1409-4702-b704-eb19c2cfaef5)
-
-
-## Inference Tools 
-The Inference domain is a set of components a user will need to exploit and evaluate emotion representations and classifiers implemented within the Training domain. Most importantly, the Inference domain implements Enabler 5 by providing a fusion functionality to combine models for a flexible number of modalities previously trained in the Training domain. Moreover, additional model evaluation and emotion classification components are proposed to assess the ER models effortlessly.
-
-![Inference](https://github.com/XR2Learn/.github/assets/309744/7fc1c737-5b59-43c1-bdac-4a4a61cbfe4d)
 
 ## Personalization Tool 
 The Personalization Tool exploits the outputs of Training and Inference tools to provide personalization of XR scenarios to the users interacting with them. Utilizing the user’s predicted emotions as the output of the Training and Inference domain, together with contextual information, e.g., a user and activity difficulty (challenge) levels, the personalization tool provides personalized suggestions on the recommended activity level for the user in educational XR applications.
