@@ -11,6 +11,10 @@ The components are also separated by modalities, e.g., audio and bio measurement
 deployed using Docker to ensure easy-to-use components, reproducible development and deployment environments, and
 consistent results. Thus, the Training tools support cross-platform use, i.e., Windows, Linux and macOS.
 
+All enablers are implemented using industry-standard Deep Learning frameworks ([PyTorch](https://pytorch.org/), [PyTorch Lightning](https://lightning.ai/docs/pytorch/stable/)) that support accelerated computing on GPUs. It is worth mentioning that all the enables are delivered as standalone units for each modality via modern containerization tools ([Docker](https://www.docker.com/)). Such a modular architecture has been proposed to facilitate and encourage open-source developers to propose and implement novel emotion recognition enablers that could be easily integrated into the proposed framework.
+
+![Training](https://github.com/XR2Learn/.github/assets/309744/2bbc4eb9-1409-4702-b704-eb19c2cfaef5)
+
 - [**Pre-processing**](#pre-processing): Pre-process raw data into an organized time window of data and labels to be used by the other
   components.
 - **Handcrafted Features Extraction**: Extracts features derived from the raw data type’s properties instead of using
