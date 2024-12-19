@@ -16,5 +16,6 @@
 * __Guides and How-to__
   * [Using GitHub Issues](https://github.com/XR2Learn/.github/wiki/How-to-Use-GitHub-Issues)
   * [Web3 wallet](https://github.com/XR2Learn/.github/wiki/Web3-wallet-%E2%80%90-How%E2%80%90to)
+* [Unlocking Value through NFTs](https://github.com/XR2Learn/.github/wiki/Unlocking-Value-in-Extended-Reality:-How-NFTs-Revolutionise-the-XR2Learn-Ecosystem)
 
 _\* work in progress_
