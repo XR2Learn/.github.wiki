@@ -1,5 +1,3 @@
-# Personalization Enablers
-
 Target audience: software developers
 
 ----
