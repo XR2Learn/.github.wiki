@@ -4,7 +4,12 @@ Target audience: software developers
 
 ----
 
-_Personalization Enablers_ proposed in the XR2Learn ecosystem aim to personalize education scenarios in XR by enabling adaptive learning components that dynamically adjust to users based on their proficiency level, affective state (emotions), and challenge level of an educational scenario. 
+_Personalization Enablers_ proposed in the XR2Learn ecosystem aim to provide tools for personalizing education scenarios in XR by enabling adaptive learning components that dynamically adjust to users based on their proficiency level, affective state (emotions), and challenge level of an educational scenario. 
+
+## Personalization Enablers Architecture
+The Personalization Enablers architecture is designed to isolate components and dependencies and enable the independent deployment of each modality, such as audio and bio-measurements. Below is a diagram with the key features of Personalization Enablers Architecture. 
+
+
 
 _Personalization Enablers_ are organized into four main domains based on their functionalities. The figure below illustrates a high-level diagram of the proposed components. All the components within the different domains are cross-platform applications that can be hosted on a local or remote machine. 
 
