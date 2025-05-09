@@ -7,10 +7,10 @@
   * [Community Forum](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Community-Forum)
 * __Enablers__
   * [INTERACT Plugin](https://github.com/XR2Learn/.github/wiki/INTERACT-plugin)
-  * [Personalization Enablers](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers)
-     * [Training Tools](https://github.com/XR2Learn/.github/wiki/Training-Tools)
+  * [Personalization Enablers](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers)*
+     * [Training Tools](https://github.com/XR2Learn/.github/wiki/Training-Tools)*
      * [Inference Tools](https://github.com/XR2Learn/.github/wiki/Inference-Tools)*
-       * [Multimodal Synchronization](#)*
+       * [Multimodal Synchronization](https://github.com/XR2Learn/.github/wiki/Multimodal-Synchronization)*
      * [Personalization Tool](https://github.com/XR2Learn/.github/wiki/Personalization-Tool)*
      * [Command Line Interface (CLI)](https://github.com/XR2Learn/.github/wiki/CLI)*
      * [Dashboard](https://github.com/XR2Learn/.github/wiki/Dashboard)*
