@@ -14,6 +14,10 @@
      * [Personalization Tool](https://github.com/XR2Learn/.github/wiki/Personalization-Tool)*
      * [Command Line Interface (CLI)](https://github.com/XR2Learn/.github/wiki/CLI)*
      * [Dashboard](https://github.com/XR2Learn/.github/wiki/Dashboard)*
+     * [Personalization Components Template](https://github.com/XR2Learn/.github/wiki/Personalization-Components-Template)*
+     * [Personalization Integration Template](https://github.com/XR2Learn/.github/wiki/Personalization-Integration-Template)*
+
+
   
 * __Beacon Applications__
   * [Industry Safety](https://github.com/XR2Learn/.github/wiki/Industry-Safety-Beacon-Application)
