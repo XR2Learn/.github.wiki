@@ -1,5 +1,3 @@
-# Personalization Components Template
-
 Target audience: software developers
 
 -----
