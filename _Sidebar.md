@@ -8,14 +8,20 @@
 * __Enablers__
   * [INTERACT Plugin](https://github.com/XR2Learn/.github/wiki/INTERACT-plugin)
   * [Personalization Enablers](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers)
-  * [Demo Magic XRoom + Personalization Enablers](#)*
-  * [Multimodal Synchronization](#)*
+     * [Training Tools](https://github.com/XR2Learn/.github/wiki/Training-Tools)
+     * [Inference Tools](https://github.com/XR2Learn/.github/wiki/Inference-Tools)*
+       * [Multimodal Synchronization](#)*
+     * [Personalization Tool](https://github.com/XR2Learn/.github/wiki/Personalization-Tool)*
+     * [Command Line Interface (CLI)](https://github.com/XR2Learn/.github/wiki/CLI)*
+     * [Dashboard](https://github.com/XR2Learn/.github/wiki/Dashboard)*
+  
 * __Beacon Applications__
   * [Industry Safety](https://github.com/XR2Learn/.github/wiki/Industry-Safety-Beacon-Application)
 * __[Educational Framework](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Educational-Framework)__
 * __Guides and How-to__
   * [Using GitHub Issues](https://github.com/XR2Learn/.github/wiki/How-to-Use-GitHub-Issues)
   * [Web3 wallet](https://github.com/XR2Learn/.github/wiki/Web3-wallet-%E2%80%90-How%E2%80%90to)
+  * [Demo Magic XRoom + Personalization Enablers](#)*
 * [Unlocking Value through NFTs](https://github.com/XR2Learn/.github/wiki/Unlocking-Value-in-Extended-Reality:-How-NFTs-Revolutionise-the-XR2Learn-Ecosystem)
 
 _\* work in progress_
