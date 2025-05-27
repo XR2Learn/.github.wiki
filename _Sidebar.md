@@ -5,6 +5,7 @@
   * [Marketplace](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Marketplace)
   * [Content Catalogue](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Content-Catalogue)
   * [Community Forum](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Community-Forum)
+  * [Learning Graph Tool](https://github.com/XR2Learn/.github/wiki/The-Learning-Graph-Tool)
 * __Enablers__
   * [INTERACT Plugin](https://github.com/XR2Learn/.github/wiki/INTERACT-plugin)
   * [Personalization Enablers](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers)*
