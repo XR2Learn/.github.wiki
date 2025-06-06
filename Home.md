@@ -22,11 +22,11 @@ This wiki provides practical, step-by-step guides on how to use the key features
 ### Enablers
 - [INTERACT plugin](https://github.com/XR2Learn/.github/wiki/INTERACT-plugin)
 - [Personalization Enablers](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers)
-    - [Training Tools](https://github.com/XR2Learn/.github/wiki/Training-Tools)
-    - [Inference Tools](https://github.com/XR2Learn/.github/wiki/Inference-Tools)
+    - [Training Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools)
+    - [Inference Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Inference-Tools)
     - [Personalization Tool](https://github.com/XR2Learn/.github/wiki/Personalization-Tool)
     - [Personalization Dashboard](https://github.com/XR2Learn/.github/wiki/Dashboard)
-    - [Command-Line Interface](https://github.com/XR2Learn/.github/wiki/CLI)
+    - [Command-Line Interface](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Command-Line-Interface-(CLI))
     - [Personalization Components Template](https://github.com/XR2Learn/.github/wiki/Personalization-Components-Template)
     - [Personalization Integration Template](https://github.com/XR2Learn/.github/wiki/Personalization-Integration-Template)
 
