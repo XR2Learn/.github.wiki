@@ -13,7 +13,7 @@
      * [Inference Tools](https://github.com/XR2Learn/.github/wiki/Inference-Tools)*
        * [Multimodal Synchronization](https://github.com/XR2Learn/.github/wiki/Multimodal-Synchronization)*
      * [Personalization Tool](https://github.com/XR2Learn/.github/wiki/Personalization-Tool)*
-     * [Command Line Interface (CLI)](https://github.com/XR2Learn/.github/wiki/CLI)*
+     * [Command Line Interface (CLI)](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Command-Line-Interface-(CLI))*
      * [Dashboard](https://github.com/XR2Learn/.github/wiki/Dashboard)*
      * [Personalization Components Template](https://github.com/XR2Learn/.github/wiki/Personalization-Components-Template)*
      * [Personalization Integration Template](https://github.com/XR2Learn/.github/wiki/Personalization-Integration-Template)*
