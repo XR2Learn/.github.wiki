@@ -13,7 +13,8 @@ consistent results. Thus, the Training tools support cross-platform use, i.e., W
 
 All enablers are implemented using industry-standard Deep Learning frameworks ([PyTorch](https://pytorch.org/), [PyTorch Lightning](https://lightning.ai/docs/pytorch/stable/)) that support accelerated computing on GPUs. It is worth mentioning that all the enables are delivered as standalone units for each modality via modern containerization tools ([Docker](https://www.docker.com/)). Such a modular architecture has been selected to facilitate and encourage open-source developers to propose and implement novel emotion recognition enablers that could be easily integrated into the proposed framework.
 
-![Training](https://github.com/XR2Learn/.github/assets/309744/2bbc4eb9-1409-4702-b704-eb19c2cfaef5)
+<img src="https://raw.githubusercontent.com/XR2Learn/Personalization-Enablers-CLI/refs/heads/master/images/training_tools_updated.png" alt="Testing" width="1200">
+
 
 - [**Pre-processing**](#pre-processing): Pre-process raw data into an organized time window of data and labels to be used by the other
   components.
@@ -25,14 +26,22 @@ All enablers are implemented using industry-standard Deep Learning frameworks ([
 
 Pre-trained encoder and fine-tuned emotion classification models are also available.
 
-A `configuration.json` file is required to provide the components with the necessary specifications for running. An example `example.configuration.json` file is provided and can be copied and changed by the user.
+A `configuration.json` file [Configuration File](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Configuration-File) is required to provide the components with the necessary specifications for running. An example `example.configuration.json` file is provided and can be copied and changed by the user. Alternatevely, [CLI](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Command-Line-Interface-(CLI)) comes with a `configuration.json` already in place for an easy to use setup. 
+
+## Modalities
+Personalization Enablers: Training Tools include by deafault three different modalities. 
+
+* **Audio (speech)**: Using the data format of an **open-source dataset (RAVDESS)**. All the five Training Tools components have an implementation for the audio ([RAVDESS](https://www.kaggle.com/datasets/uwrfkaggler/ravdess-emotional-speech-audio)) modality.
+* **Bio measurements**: Using the data format of [Magic XRoom](https://github.com/XR2Learn/magic-xroom), which include bio-signals data recorded using a Shimmer devide. For this modalities the following components have been implemented: pre-processing, self-supervised traning and supervised training. The other two modalities were not necessary for the current modality. 
+* **Boday Tracking**: Using the data format of [Magic XRoom](https://github.com/XR2Learn/magic-xroom), which include positional data recorded using VR headset and controlers. For this modalities the following components have been implemented: pre-processing, self-supervised traning and supervised training. The other two modalities were not necessary for the current modality. 
 
 ## Pre-processing
 Component to pre-process raw data into an organized time window of data and labels to be used by the other components.
 
-- **Input**: Raw files from a dataset.  
+### Input: Raw files from a dataset.  
 
 Dataset Input files should be in the folder `/datasets/<DATASET_NAME>`, organized in different folders for each person in the dataset.
+
 For example, for the RAVDESS dataset, the folder structure should be:
 
 ```
@@ -46,7 +55,25 @@ For example, for the RAVDESS dataset, the folder structure should be:
         ├── (...)
         └── Actor_24
 ```
-- **Output**: CSV files (`train.csv`, `val.csv`, and `test.csv`) and .npy files with numerical representation of each raw data input file. 
+**Note**: For the audio modality, the Training Tools automatically downloads the RAVDESS dataset into the correct folder structure if `RAVDESS` folder is not found inside the `datasets` folder.
+
+An additional example, for the Magic XRoom dataset, the folder structure should be:
+
+```
+.
+└── datasets/
+    └── XRoom/
+        ├── P1/
+        │   ├── data_collection_638409268837520607_PROGRESS_EVENT_.csv
+        │   ├── data_collection_638409268837520607_SHIMMER_.csv
+        │   ├── data_collection_638409268837520607_VR_.csv
+        │   └── (...)
+        ├── P2
+        ├── (...)
+        └── P3
+```
+
+### Output: CSV files (`train.csv`, `val.csv`, and `test.csv`) and .npy files with numerical representation of each raw data input file. 
 
 Produced outputs are saved according to the following directory structure: 
 
@@ -62,21 +89,23 @@ Produced outputs are saved according to the following directory structure:
             └── val.csv
 ```
 
-### Pre-processing configuration
+### Modalities Notes
 
-```json
 
-  "dataset_config": {
-    "dataset_name": "RAVDESS",
-    "number_of_labels": 8
-  },
+## Handcrafted Features Extraction
 
-  "pre_processing_config": {
-    "process": "standardize",
-    "create_splits": true,
-    "target_sr": 16000,
-    "padding": true,
-    "max_length": 5
-  },
+### Inputs:
 
-```
+### Outputs:
+
+## Self-Supervised Learning (SSL) Training
+
+### Inputs:
+
+### Outputs:
+
+## Supervised Learning Training
+
+### Inputs:
+
+### Outputs:
