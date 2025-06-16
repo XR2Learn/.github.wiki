@@ -95,15 +95,14 @@ Example of output directory structure for the audio modality (RAVDESS dataset).
 ```
 .
 └── outputs/
-    └── <dataset>/
-        └── RAVIDESS/
-            ├── audio/
-                ├── standardize/
-                │   └── <numerical-representation-file>.npy
-                ├── └── (...)
-                ├── test.csv
-                ├── train.csv
-                └── val.csv
+    └── RAVIDESS/
+        ├── audio/
+            ├── standardize/
+            │   └── <numerical-representation-file>.npy
+            ├── └── (...)
+            ├── test.csv
+            ├── train.csv
+            └── val.csv
 ```
 
 Example of output directory structure for the bio-measurements modality (XRoom dataset).
@@ -111,16 +110,15 @@ Example of output directory structure for the bio-measurements modality (XRoom d
 ```
 .
 └── outputs/
-    └── <dataset>/
-        └── XRoom/
-            ├── shimmer/
-                ├── standardize/
-                │   └── <numerical-representation-file>.npy
-                ├── └── (...)
-                ├── test.csv
-                ├── train.csv
-                └── val.csv
-                └── stats_biomeasurements.csv
+    └── XRoom/
+        ├── shimmer/
+            ├── standardize/
+            │   └── <numerical-representation-file>.npy
+            ├── └── (...)
+            ├── test.csv
+            ├── train.csv
+            └── val.csv
+            └── stats_biomeasurements.csv
 ```
 
 ### Modalities Notes
@@ -137,18 +135,17 @@ Example of output directory structure for the audio modality (RAVDESS dataset) u
 ```
 .
 └── outputs/
-    └── <dataset>/
-        └── RAVIDESS/
-            ├── audio/
-                ├── eGeMAPs/
-                │   └── <numerical-representation-file>.npy
-                ├── └── (...)
-                ├── standardize/
-                │   └── <numerical-representation-file>.npy
-                ├── └── (...)
-                ├── test.csv
-                ├── train.csv
-                └── val.csv
+    └── RAVIDESS/
+        ├── audio/
+            ├── eGeMAPs/
+            │   └── <numerical-representation-file>.npy
+            ├── └── (...)
+            ├── standardize/
+            │   └── <numerical-representation-file>.npy
+            ├── └── (...)
+            ├── test.csv
+            ├── train.csv
+            └── val.csv
 ```
 
 **Note**: Please note that all components will save their outputs to the ``/output`` directory within a subfolder with the approprieted name. 
@@ -165,3 +162,22 @@ Depending on the feature type used, e.g., eGEMAPs or standardize, defined in the
 ### Inputs:
 
 ### Outputs:
+
+
+Example of output directory structure for the bio-measurements modality (XRoom dataset).
+
+
+```
+.
+└── outputs/
+    └── <dataset>/
+    └── XRoom/
+        ├── shimmer/
+            ├── standardize/
+            │   └── <numerical-representation-file>.npy
+            ├── └── (...)
+            ├── test.csv
+            ├── train.csv
+            └── val.csv
+            └── stats_biomeasurements.csv
+```
