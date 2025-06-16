@@ -128,13 +128,35 @@ Example of output directory structure for the bio-measurements modality (XRoom d
 
 ## Handcrafted Features Extraction
 
-### Inputs:
+### Inputs: Dataset raw files (inside folder ``dataset``) and CSV files (`train.csv`, `val.csv`, and `test.csv`)
 
-### Outputs:
+### Outputs: .npy files with numerical representation of each handcrafted feature type, separated into different folders.
+
+Example of output directory structure for the audio modality (RAVDESS dataset) using the feature eGEMAPs.
+
+```
+.
+└── outputs/
+    └── <dataset>/
+        └── RAVIDESS/
+            ├── audio/
+                ├── eGeMAPs/
+                │   └── <numerical-representation-file>.npy
+                ├── └── (...)
+                ├── standardize/
+                │   └── <numerical-representation-file>.npy
+                ├── └── (...)
+                ├── test.csv
+                ├── train.csv
+                └── val.csv
+```
+
+**Note**: Please note that all components will save their outputs to the ``/output`` directory within a subfolder with the approprieted name. 
 
 ## Self-Supervised Learning (SSL) Training
 
-### Inputs:
+### Inputs: Preprocessed files (.npy files) and CSV files (`train.csv`, `val.csv`, and `test.csv`)
+Depending on the feature type used, e.g., eGEMAPs or standardize, defined in the ``configuration.json`` file, this component will use the appropriate input from the ``output`` folder.
 
 ### Outputs:
 
