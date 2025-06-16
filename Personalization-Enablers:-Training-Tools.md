@@ -181,9 +181,10 @@ Example of output directory structure for the audio modality (RAVDESS dataset).
 
 ## Supervised Learning Training
 
-### Inputs:
+### Inputs:  Preprocessed files (.npy files) and CSV files (`train.csv`, `val.csv`, and `test.csv`). 
+Depending on the feature type used, e.g., eGEMAPs or standardize, defined in the ``configuration.json`` file, this component will use the appropriate input from the ``output`` folder. Also, depending on what is defined in the ``configuration.json`` file, the SSL trained models can be used as input. 
 
-### Outputs:
+### Outputs: Trained model using supervised learning saved under the `outputs` directory.
 
 Example of output directory structure for the audio modality (RAVDESS dataset).
 
@@ -201,8 +202,14 @@ Example of output directory structure for the audio modality (RAVDESS dataset).
             │       └── development-model_RAVDESS_audio_standardize_CNN1D_encoder.pt
             │       └── development-model_RAVDESS_audio_standardize_CNN1Dssl_model.ckpt
             │       └── development-model_RAVDESS_audio_standardize_CNN1Dssl_model_last.ckpt
+            ├── supervised_training/
+            │   └── lightning_logs/
+            │       └── development-model_RAVDESS_audio_standardize_CNN1D_classifier.pt
+            │       └── development-model_RAVDESS_audio_standardize_CNN1D_model.ckpt
             ├── test.csv
             ├── train.csv
             └── val.csv
             └── stats_biomeasurements.csv
 ```
+
+Note that after running all the components from the Training Tools pipeline, all the produced outputs can be accessed in the `outputs` folder. 
