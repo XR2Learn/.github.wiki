@@ -23,6 +23,6 @@ In the proposed architecture, five domains have been implemented to cover the Pe
 2. [Inference Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Inference-Tools)
 3. [Personalization Tool](https://github.com/XR2Learn/.github/wiki/Personalization-Tool)
 4. [Command Line Interface (CLI)](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Command-Line-Interface-(CLI))
-5. [Personalization Dashboard](#Dashboard)
+5. [Personalization Dashboard](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Dashboard)
 
 
