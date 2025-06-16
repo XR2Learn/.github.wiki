@@ -15,6 +15,7 @@
      * [Personalization Tool](https://github.com/XR2Learn/.github/wiki/Personalization-Tool)*
      * [Command Line Interface (CLI)](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Command-Line-Interface-(CLI))*
      * [Dashboard](https://github.com/XR2Learn/.github/wiki/Dashboard)*
+     * [Configuration File](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Configuration-File)*
      * [Personalization Components Template](https://github.com/XR2Learn/.github/wiki/Personalization-Components-Template)*
      * [Personalization Integration Template](https://github.com/XR2Learn/.github/wiki/Personalization-Integration-Template)*
 
