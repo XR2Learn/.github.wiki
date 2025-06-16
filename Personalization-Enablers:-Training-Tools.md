@@ -82,15 +82,49 @@ Produced outputs are saved according to the following directory structure:
 └── outputs/
     └── <dataset>/
         └── <modality>/
-            ├── <process-configuration>/
+            ├── standardize/
             │   └── <numerical-representation-file>.npy
+            ├── └── (...)
             ├── test.csv
             ├── train.csv
             └── val.csv
 ```
 
-### Modalities Notes
+Example of output directory structure for the audio modality (RAVDESS dataset).
 
+```
+.
+└── outputs/
+    └── <dataset>/
+        └── RAVIDESS/
+            ├── audio/
+                ├── standardize/
+                │   └── <numerical-representation-file>.npy
+                ├── └── (...)
+                ├── test.csv
+                ├── train.csv
+                └── val.csv
+```
+
+Example of output directory structure for the bio-measurements modality (XRoom dataset).
+
+```
+.
+└── outputs/
+    └── <dataset>/
+        └── XRoom/
+            ├── shimmer/
+                ├── standardize/
+                │   └── <numerical-representation-file>.npy
+                ├── └── (...)
+                ├── test.csv
+                ├── train.csv
+                └── val.csv
+                └── stats_biomeasurements.csv
+```
+
+### Modalities Notes
+**Biomeasurements (shimmer) modality**: the proprocessing component also produces a CSV file with stats about the data used, including information about the participants included and the engagement states present in it. 
 
 ## Handcrafted Features Extraction
 
