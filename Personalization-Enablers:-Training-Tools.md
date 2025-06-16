@@ -5,13 +5,13 @@ Target audience: software developers
 -----
 
 Training tools include five tools, including pre-training and fine-tuning models used in XR2Learn. Each tool is a modularized component with an isolated environment and dependencies that can be used separately, in combination, or as an end-to-end system (together with
-the [Command-Line Interface – CLI](https://github.com/XR2Learn/Enablers-CLI)).
+the [Command-Line Interface – CLI](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Command-Line-Interface-(CLI))).
 
-The components are also separated by modalities, e.g., audio and bio measurements (BM) modalities. Each component is
+The components are also separated by modalities, e.g., audio (speeche) bio measurements (BM), and body tracking modalities. Each component is
 deployed using Docker to ensure easy-to-use components, reproducible development and deployment environments, and
 consistent results. Thus, the Training tools support cross-platform use, i.e., Windows, Linux and macOS.
 
-All enablers are implemented using industry-standard Deep Learning frameworks ([PyTorch](https://pytorch.org/), [PyTorch Lightning](https://lightning.ai/docs/pytorch/stable/)) that support accelerated computing on GPUs. It is worth mentioning that all the enables are delivered as standalone units for each modality via modern containerization tools ([Docker](https://www.docker.com/)). Such a modular architecture has been proposed to facilitate and encourage open-source developers to propose and implement novel emotion recognition enablers that could be easily integrated into the proposed framework.
+All enablers are implemented using industry-standard Deep Learning frameworks ([PyTorch](https://pytorch.org/), [PyTorch Lightning](https://lightning.ai/docs/pytorch/stable/)) that support accelerated computing on GPUs. It is worth mentioning that all the enables are delivered as standalone units for each modality via modern containerization tools ([Docker](https://www.docker.com/)). Such a modular architecture has been selected to facilitate and encourage open-source developers to propose and implement novel emotion recognition enablers that could be easily integrated into the proposed framework.
 
 ![Training](https://github.com/XR2Learn/.github/assets/309744/2bbc4eb9-1409-4702-b704-eb19c2cfaef5)
 
