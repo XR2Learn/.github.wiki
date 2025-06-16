@@ -155,7 +155,30 @@ Example of output directory structure for the audio modality (RAVDESS dataset) u
 ### Inputs: Preprocessed files (.npy files) and CSV files (`train.csv`, `val.csv`, and `test.csv`)
 Depending on the feature type used, e.g., eGEMAPs or standardize, defined in the ``configuration.json`` file, this component will use the appropriate input from the ``output`` folder.
 
-### Outputs:
+### Outputs: The pre-trained models using SSL saved under the `outputs` directory.
+
+Example of output directory structure for the bio-measurements modality (XRoom dataset).
+
+
+```
+.
+└── outputs/
+    └── <dataset>/
+    └── XRoom/
+        ├── shimmer/
+            ├── standardize/
+            │   └── <numerical-representation-file>.npy
+            ├── └── (...)
+            ├── ssl_training/
+            │   └── lightning_logs/
+            │       └── development-model_RAVDESS_audio_standardize_CNN1D_encoder.pt
+            │       └── development-model_RAVDESS_audio_standardize_CNN1Dssl_model.ckpt
+            │       └── development-model_RAVDESS_audio_standardize_CNN1Dssl_model_last.ckpt
+            ├── test.csv
+            ├── train.csv
+            └── val.csv
+            └── stats_biomeasurements.csv
+```
 
 ## Supervised Learning Training
 
