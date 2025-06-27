@@ -34,7 +34,7 @@ Having registered to XR2Learn and activated your account through the verificatio
 Visit the [platform](https://xr2learn-marketplace.eu) (see Figure 1)) and insert the details of the account you created before, namely either your username or your email and your password. 
 
 You should be able to login and be greeted by the platform landing page.
-![image](https://github.com/XR2Learn/.github/assets/39601536/6daa0d5d-c869-4f38-850b-ad661d66f4c9)<br>
+![image](https://github.com/user-attachments/assets/ceef19c9-21f0-49ae-af48-ab6a4512bee2)<br>
 *Figure 7 Landing Page*
 
 ### Forgot Password
