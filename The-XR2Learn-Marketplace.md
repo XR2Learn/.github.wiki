@@ -14,6 +14,8 @@ Find information about how to install and configure a Web3 wallet in the [releva
 
 ## Navigating the marketplace
 
+![Screenshot from 2025-06-27 13-55-01](https://github.com/user-attachments/assets/a4970372-a23d-4a92-b419-0a8abb940844)<br>
+
 When logged in to the [XR2learn platform](https://xr2learn-marketplace.eu/) click on the **Marketplace** tab from the menu. There you will be greeted with the **main page of the marketplace**. Here you can find tools to find any content listed on the marketplace as well as other functionalities like buying that are elaborated in the following subsections.
 
 The marketplace offers as well:
