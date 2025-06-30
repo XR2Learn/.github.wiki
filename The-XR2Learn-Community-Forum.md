@@ -26,7 +26,7 @@ On the top you can see a search bar where you can search for specific topics. On
 The XR2Learn project features a structured online forum designed to support community interaction and collaboration. The forum includes the following key sections: <be>
 
   -  **Welcome and Introduction:** A space for new members to introduce themselves and become familiar with the community.
-  - **Announcements:**Used to share information about upcoming events, webinars, and workshops in which the community will participate or present.
+  - **Announcements:** Used to share information about upcoming events, webinars, and workshops in which the community will participate or present.
   - **Networking:** Facilitates collaboration between members and across different projects, fostering cross-disciplinary engagement.
   -  **Cross Spaces:** A collaborative environment where members from various backgrounds and initiatives can connect and exchange ideas.
   - **Showcase:** Dedicated sections for projects from Open Call 1 (OC1) and Open Call 2 (OC2), highlighting their innovations and progress.
