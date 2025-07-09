@@ -21,26 +21,42 @@ When logged in to the [XR2learn platform](https://xr2learn-marketplace.eu/) clic
 The marketplace offers as well:
 - A [Wishlist]() that you can find from the main menu.
 - A [Portfolio]() where users can configure their image and branding elements. You can also get access from the main menu.
+- Α [Requests]() where users who cannot find what they are looking for in the marketplace are able to connect with people who can provide that content. 
 
 ## Adding to wishlist
 
 To add items on the wishlist, simply press the heart button at the top right corner of an item.<br><br>
-![image](https://github.com/XR2Learn/.github/assets/39601536/49bf3c6d-6662-42c5-b196-658c5a250fb0)<br>
+![image](https://github.com/user-attachments/assets/720f68b3-2ea0-4a0d-bb39-4befa7281fe3)<br>
 You will be able to find your saved items on the wishlist tab from the menu bar. <br><br>
-![image](https://github.com/XR2Learn/.github/assets/39601536/3be5b0b8-4eee-45ad-8f15-7d2310792b3f)<br>
+![image](https://github.com/user-attachments/assets/ceecd70f-314f-4b35-937b-f8922380b5fe)<br>
 To remove items from the wishlist, press the heart again. <br><br>
-![image](https://github.com/XR2Learn/.github/assets/39601536/1077b82a-4b0d-409a-80d9-182da1370818)<br>
+![image](https://github.com/user-attachments/assets/5ebcc992-59ae-4063-849c-3a6e99efd521)<br>
 
 
 ## Buying an item
 
-To buy an item, please ensure first that your web3 wallet is connected from the relevant button in the menu bar. <br><br>
-![image](https://github.com/XR2Learn/.github/assets/39601536/967e8cb0-e421-492e-b9c7-5b7b2deb232a)<br>
+To buy an item, please ensure first that your web3 wallet is connected from the relevant button in the menu bar, displayed as the MetaMask icon (a fox). <br><br>
+![image](https://github.com/user-attachments/assets/bd277385-90fe-4dfd-ad68-f7ff2e5a6b79)<br>
 If you don't have a web3 wallet you can find instructions on how to create and configure it [here](https://github.com/XR2Learn/.github/wiki/Web3-wallet-%E2%80%90-How%E2%80%90to). <br>
 
-Press the cart button on the bottom left corner of an item, or inside an item's page. MetaMask will pop-up prompting you to confirm the transaction. 
+There are two options for buying items:
+- *Buy Now*: Displayed as a button in each item on the main page and item page
+- *Add to Cart*: Displayed as a "+" button
+
+![image](https://github.com/user-attachments/assets/b877a943-d9b4-49d2-8f1b-04ca41e42d39) <br>
+
+### Buy now
+Pressing the "Buy Now" button, MetaMask will pop-up prompting you to confirm the transaction. 
 Having bought the item you can visit the item's page and unlock special content as well as get access to the source of the content. <br><br>
-![image](https://github.com/XR2Learn/.github/assets/39601536/c471410e-b110-4861-88cd-12b970bd30e9)
+
+### Add to cart
+
+You can press the "+" button to add an item to your cart. <br>
+_Notice:_<br>
+You can only add to cart items that belong to the same network. (Eg. Only Ethereum) In case you have added NFTs from one network the marketplace will disable buying items from the other network until the purchase is completed or the cart is clear. <br>
+After adding the items, open the cart through the cart button on the top right corner of the screen and press "Complete Purchase". MetaMask pop-up will open again prompting the acceptance or rejection of the transaction. <br> <br>
+![image](https://github.com/user-attachments/assets/7151edae-b602-4d6b-9839-8be87652a664) <br>
+
 
 ## Creating an item
 
