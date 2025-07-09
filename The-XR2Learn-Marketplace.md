@@ -79,16 +79,26 @@ A new window will pop-up prompting you to fill information step-by-step and crea
 ![image](https://github.com/user-attachments/assets/b8a3589d-ae84-46a5-b0c9-b347467b2ae0) <br> 
 ![image](https://github.com/user-attachments/assets/bdd35b5b-0029-422e-a723-880c518f1df0) <br><br>
 _Notice:_<br>
-In case it is your first time creating an NFT in the XR2Learn marketplace, upon choosing the blockchain network you will be requested to perform an additional transaction which implies that you allow the transfering (selling) of the NFTs you create in the XR2Learn Marketplace. This transaction is requested for security reasons. Without acceptance of this transaction you will not be able to sell your NFTs in the marketplace. *This transaction is only requested once per user (Web3 account) and per network.* <br>
+In case it is your first time creating an NFT in the XR2Learn marketplace, upon choosing the blockchain network you will be requested to perform an additional transaction which implies that you allow the transfering (selling) of the NFTs you create in the XR2Learn Marketplace. This transaction is requested for security reasons. Without acceptance of this transaction you will not be able to sell your NFTs in the marketplace. **This transaction is only requested once per user (Web3 account) and per network.** <br>
 
 
 
-3. **NFT details:** For this step you will be required to insert the details of your NFT. Specifically. the title, the price in either ETHER or MATIC, the license from the predefined list of license, and the supply which means the number of copies you want to create. <br> <br>
-![image](https://github.com/XR2Learn/.github/assets/39601536/90dc9ee0-fb4a-4f47-afce-e50efb0b2b5b) <br>
+3. **NFT details:** For this step you will be required to insert the details of your NFT. Specifically. the title, the price in either ETHER or MATIC, the license from the predefined list of license, the amount and the optional field for Royalty. The fields are explained in the table below:<br>
+
+| Field | Description                                                                                                        |
+|----------|-----------------------------------------------------------------------------------------------------------------|
+| Name | The title of the NFT                                                                                                |
+| Price | It should be >0 and defined in ETHER or MATIC depending on the network (Ethereum, Polygon)                         |
+| License | You may choose the IPR license you find most appropriate from the list. In MOOC items the license is predefined. |
+| Amount |  **1**: will create an NFT, **>=2** will create a limited edition with as many copies as the number you defined   |
+| Royalty | You can optionally define a percentage (0-99%) that will be sent to your wallet from every resale of your item.  |
+
+<br> <br>
+![image](https://github.com/user-attachments/assets/8a0d306b-c609-420a-8e10-9db614a46d95) <br>
 
 4. **Marketplace listing details:** In this last step you will be asked to provide information that will be displayed on the marketplace and can be used as the branding materials to advertise your content. You can also select to add "unlockable content" by selecting the appropriate checkbox. This content you add as text will then be accessed only by the owners of your NFT and can be used to give extra value to your content. For example the unlockable content could be a coupon that buyers could used to redeem something special.  Filling the information of this step and pressing the create item button, if your item is free then it will be automatically created on the marketplace, if it is an NFT then MetaMask will pop-up asking you to confirm the creation of the NFT. <br>
 
-![image](https://github.com/XR2Learn/.github/assets/39601536/83e8667a-9f97-4621-8ad2-9ef58bad081e)
+![image](https://github.com/user-attachments/assets/bf16f4e7-f891-410a-8385-44e3701867b8)
 
 ## Configuring the portfolio
 
