@@ -71,7 +71,7 @@ A new window will pop-up prompting you to fill information step-by-step and crea
 | 3D model | obj, .fbx, .stl, .geb, .stp, .getf, .zip, .rar |
 | dataset  | .csv, .json, .zip                              |
 | text     | .docx, .pdf, .txt                              |
-| MOOC     | URL to relevant skillsmove.eu page             | 
+| MOOC     | URL to relevant eitmanufacturingacademy.eu page             | 
 
 ![image](https://github.com/user-attachments/assets/cfa51fa0-e7cd-4cee-8538-242711e8b6c0) <br>
  
