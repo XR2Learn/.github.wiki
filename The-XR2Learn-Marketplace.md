@@ -73,7 +73,7 @@ A new window will pop-up prompting you to fill information step-by-step and crea
 | text     | .docx, .pdf, .txt                              |
 | MOOC     | URL to relevant skillsmove.eu page             | 
 
-![image](https://github.com/XR2Learn/.github/assets/39601536/e9d1c6ec-9d17-4b85-aef9-ecc5d9a9b482) <br>
+![image](https://github.com/user-attachments/assets/cfa51fa0-e7cd-4cee-8538-242711e8b6c0) <br>
  
 2. **Distribution:** Afterwards your prompted to select the method of distribution. Either free or as an NFT by selecting the appropriate checkbox.  If you select "free" then skip directly to step 4. If you choose NFT then you will prompted to select as well the blockchain network to distribute your content (this action requires a connected Web3 wallet). The supported networks are Ethereum and Polygon. <br> <br>
 ![image](https://github.com/XR2Learn/.github/assets/39601536/2b994880-c1d6-4384-849f-9615a18669bd) <br> 
