@@ -76,8 +76,12 @@ A new window will pop-up prompting you to fill information step-by-step and crea
 ![image](https://github.com/user-attachments/assets/cfa51fa0-e7cd-4cee-8538-242711e8b6c0) <br>
  
 2. **Distribution:** Afterwards your prompted to select the method of distribution. Either free or as an NFT by selecting the appropriate checkbox.  If you select "free" then skip directly to step 4. If you choose NFT then you will prompted to select as well the blockchain network to distribute your content (this action requires a connected Web3 wallet). The supported networks are Ethereum and Polygon. <br> <br>
-![image](https://github.com/XR2Learn/.github/assets/39601536/2b994880-c1d6-4384-849f-9615a18669bd) <br> 
-![image](https://github.com/XR2Learn/.github/assets/39601536/5d9f9f50-e564-44f6-b57e-0f87f85e7571) <br>
+![image](https://github.com/user-attachments/assets/b8a3589d-ae84-46a5-b0c9-b347467b2ae0) <br> 
+![image](https://github.com/user-attachments/assets/bdd35b5b-0029-422e-a723-880c518f1df0) <br><br>
+_Notice:_<br>
+In case it is your first time creating an NFT in the XR2Learn marketplace, upon choosing the blockchain network you will be requested to perform an additional transaction which implies that you allow the transfering (selling) of the NFTs you create in the XR2Learn Marketplace. This transaction is requested for security reasons. Without acceptance of this transaction you will not be able to sell your NFTs in the marketplace. *This transaction is only requested once per user (Web3 account) and per network.* <br>
+
+
 
 3. **NFT details:** For this step you will be required to insert the details of your NFT. Specifically. the title, the price in either ETHER or MATIC, the license from the predefined list of license, and the supply which means the number of copies you want to create. <br> <br>
 ![image](https://github.com/XR2Learn/.github/assets/39601536/90dc9ee0-fb4a-4f47-afce-e50efb0b2b5b) <br>
