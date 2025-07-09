@@ -60,7 +60,7 @@ After adding the items, open the cart through the cart button on the top right c
 
 ## Creating an item
 
-To create a new item, from the marketplace page, press the "plus" button the bottom right corner of the page.  ![image](https://github.com/XR2Learn/.github/assets/39601536/f37c2d18-cd75-4bb3-85a3-4a9d9af9559d) <br>
+To create a new item, from the marketplace page, press the "plus" button the bottom right corner of the page. ![image](https://github.com/user-attachments/assets/5b4eb0d2-2bf2-4d35-8aa4-6e3f9880e43d)) <br>
 A new window will pop-up prompting you to fill information step-by-step and create the item.
 
 1. **Define the content:** For the first step you will need to add your content on the platform. Start by selecting the type of content you wish to upload from the supported types. Then depending on the type of the item you will be prompted to either upload it or add a link to it, and optionally add an image that will be displayed on the marketplace to represent the item. You can find more information on the supported items on the table below:
