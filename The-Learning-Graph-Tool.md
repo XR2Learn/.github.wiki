@@ -20,3 +20,6 @@ This tool is primarily designed for:
 ## 3. How to Create a Learning Graph: A Step-by-Step Guide
 
 The tool uses a simple, three-stage wizard to guide you through the creation process.
+
+<img width="1170" alt="Screenshot 2025-07-10 at 1 14 36 PM" src="https://github.com/user-attachments/assets/150d4190-2875-4b0f-b9e2-de093cf6b8fc" />
+
