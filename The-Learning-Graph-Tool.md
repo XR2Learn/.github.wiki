@@ -2,7 +2,7 @@ Welcome to the guide for the **Learning Graph Tool**, a core feature of the XR2L
 
 ## 1. What is the Learning Graph Tool?
 
-While the **Catalogue** is our library of individual learning resources, the **Learning Graph Tool** is your curriculum builder. It allows you to move beyond finding single assets and empowers you to design complete, outcome-oriented learning paths.
+While the **Catalogue** is our **library** of individual learning resources, the **Learning Graph Tool** is your **curriculum builder**. It allows you to move beyond finding single assets and empowers you to design complete, outcome-oriented learning paths.
 
 At its core, the tool helps you visually connect three key elements:
 1.  **High-Level Topics**: The overall subject of your educational program (e.g., "Safety in Assembly Line Operations").
