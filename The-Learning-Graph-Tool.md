@@ -29,6 +29,6 @@ The tool uses a simple, three-stage wizard to guide you through the creation pro
 
 <img width="753" height="550" alt="Screenshot 2025-07-10 at 1 22 32 PM" src="https://github.com/user-attachments/assets/d7d138f5-9c74-409e-a929-fbd9d7440473" />
 
-<img width="1208" height="675" alt="Screenshot 2025-07-10 at 1 23 26 PM" src="https://github.com/user-attachments/assets/0d1ce64e-10ea-4489-a3d2-33330d42e5b3" />
+<img width="604" height="337" alt="Screenshot 2025-07-10 at 1 23 26 PM" src="https://github.com/user-attachments/assets/0d1ce64e-10ea-4489-a3d2-33330d42e5b3" />
 
 <img width="647" height="571" alt="Screenshot 2025-07-10 at 1 24 14 PM" src="https://github.com/user-attachments/assets/25f528c8-7fd4-4e64-ab8f-bba315ae697e" />
