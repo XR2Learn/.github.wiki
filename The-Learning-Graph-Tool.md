@@ -18,3 +18,5 @@ This tool is primarily designed for:
 *   **Content Creators**: Who want to see how their materials can be integrated into broader educational contexts and gain visibility.
 
 ## 3. How to Create a Learning Graph: A Step-by-Step Guide
+
+The tool uses a simple, three-stage wizard to guide you through the creation process.
