@@ -1,3 +1,12 @@
 # The Learning Graph Tool: A Guide for Educators and Instructional Designers
 
 Welcome to the guide for the **Learning Graph Tool**, a core feature of the XR2Learn platform designed to streamline the creation, discovery, and deployment of structured XR-based educational programs.
+
+## 1. What is the Learning Graph Tool?
+
+While the **Catalogue** is our library of individual learning resources, the **Learning Graph Tool** is your curriculum builder. It allows you to move beyond finding single assets and empowers you to design complete, outcome-oriented learning paths.
+
+At its core, the tool helps you visually connect three key elements:
+1.  **High-Level Topics**: The overall subject of your educational program (e.g., "Safety in Assembly Line Operations").
+2.  **Measurable Outcomes**: The specific skills or knowledge a learner should acquire (e.g., "Industrial Environments - Safety").
+3.  **Learning Materials**: The actual content from the XR2Learn Catalogue that helps achieve those outcomes (e.g., a VR simulation or an e-learning module).
