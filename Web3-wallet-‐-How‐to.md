@@ -35,53 +35,27 @@ XR2Learn supports two blockchain networks, [Ethereum](https://ethereum.org/en/wh
 In XR2Learn the choice is yours according to the needs of your project. In the following subsections you will learn how to configure Ethereum and Polygon in your new wallet. <br>
 **Note:** Within the scope of the project we don't use the mainnets of these networks but chains that behave exactly like the main networks but do not relate real costs and are used to test the functionality, these are called **testnets**. Therefore, the assets you may acquire in the following section do not hold real value, but you can use them to have access to the full extend of XR2Learn's functionalities.
 
-##### Setting Up - Polygon
-Opening MetaMask you should see your account information. By default the wallet is connected to the Ethereum Mainnet. For the next step we will configure the test network of Polygon called **Mumbai**. First, on the top left of the wallet, click to expand the list of networks, as pointed in the following figure.<br><br>
+##### Setting Up
+Opening MetaMask, you should see your account information. By default, the wallet is connected to the Ethereum Mainnet. For the next step, we will configure the test network of Polygon called **Amoy**. First, on the top left of the wallet, click to expand the list of networks, as pointed out in the following figure.<br><br>
 ![image](https://github.com/XR2Learn/.github/assets/39601536/a56a47d7-e6a1-4192-b238-e5282185a59d)<br>
 *Figure 3 Select a network*<br><br>
 Then, toggle "Show test networks" to enable it and press on the "Add network" button. <br><br>
-![image](https://github.com/XR2Learn/.github/assets/39601536/caf9fb8c-3730-40a4-aaed-526e825f97a3)<br>
-*Figure 4 Add network*<br><br>
-Go the bottom of the page and select the option to "Add a network manually". <br><br>
-![image](https://github.com/XR2Learn/.github/assets/39601536/b4dab5d9-bc89-4140-9133-b1550c4432c6)<br>
-*Figure 5 Add a network manually*<br><br>
-You should  be able to see a form requesting information about the network. <br><br>
-![image](https://github.com/XR2Learn/.github/assets/39601536/71cd941d-c52b-4dea-a96a-f483ff0bcb80)<br>
-*Figure 6 Configuration Form*<br><br>
-Fill the information according to the table below: <br>
-|  Field | Value   |
-|---|---|
-| **Network name**  | Mumbai   |
-| **New RPC URL**  |  https://polygon-mumbai-pokt.nodies.app |
-| **Chain ID**   | 80001  |
-| **Currency symbol**  | MATIC  |
-| **Block explorer URL** | https://mumbai.polygonscan.com/ | <br>
+![image](https://github.com/XR2Learn/.github/assets/39601536/caf9fb8c-3730-40a4-aaed-526e825f97a3)<br> 
 
-*Table 1 Polygon Testnet Information*<br><br>
-After filling in the information press "Save" and you should see a notification informing you that the network was added successfully. If you press the option "Switch to Mumbai" the wallet main page will display information about the assets you have in this network. <br><br>
-![image](https://github.com/XR2Learn/.github/assets/39601536/e8b9b8b8-b8ba-4154-942f-71eac825d9a1)<br>
-*Figure 7 Network Added Successfully*<br><br>
-
-##### Setting up - Ethereum
-
-To configure the Ethereum's testnet, namely **Sepolia**, expand once more the networks list from the wallet's main page as depicted in Figure 2. You should ensure that the option to show test networks is enabled, and you can scroll down to find "Sepolia" or search it in the search bar. <br><br>
-![image](https://github.com/XR2Learn/.github/assets/39601536/613e7c9f-9f46-4656-9a86-01da32aedd60)<br>
-*Figure 8 Sepolia Network*<br><br>
-This network is pre-configured by MetaMask, so you should be able to use it directly after selecting it.
+The test networks (Sepolia and Amoy) will be automatically added to your network by creating an NFT in the XR2Learn marketplace. No further configuration steps are needed at this stage. 
 
 ### Getting funds
 
-In this step you will be able to get testnet funds that are required to perform operations such as the NFT creation and buying. 
-To get started you will need to copy your account address from MetaMask (i.e. your public key). Open your Metamask wallet and copy your address as depicted in figure 9. <br><br>
+In this step, you will be able to get testnet funds that are required to perform operations such as the NFT creation and buying. 
+To get started, you will need to copy your account address from MetaMask (i.e. your public key). Open your Metamask wallet and copy your address as depicted in figure 9. <br><br>
 ![image](https://github.com/XR2Learn/.github/assets/39601536/40db0efe-af4c-44e3-a89a-c7b0d663b76f)<br>
 *Figure 9 MetaMask Account Address*<br><br>
- In the table below you will find a list of sites to get access to testnet assets. Visiting these sites you can paste your account address and request to get funds. Usually these services allow you to make requests once per day. However, the amount you get should be sufficient to interact within the XR2Learn Marketplace.<br><br>
+ In the table below you will find a list of sites to get access to testnet assets. Visiting these sites, you can paste your account address and request to get funds. Usually, these services allow you to make requests once per day. However, the amount you get should be sufficient to interact within the XR2Learn Marketplace.<br><br>
 
-| Mumbai                                         | Sepolia                                          |
-|------------------------------------------------|--------------------------------------------------|
-| https://www.alchemy.com/faucets/polygon-mumbai | https://www.alchemy.com/faucets/ethereum-sepolia |
-| https://faucet.polygon.technology/             | https://sepolia-faucet.pk910.de/                 |
-| https://faucet.quicknode.com/polygon/mumbai    | https://www.infura.io/faucet/sepolia             |
+| Amoy                                           | Sepolia                                                           |
+|------------------------------------------------|-------------------------------------------------------------------|
+| https://faucet.polygon.technology/             | https://cloud.google.com/application/web3/faucet/ethereum/sepolia |
+| https://faucet.stakepool.dev.br/amoy           | https://sepolia-faucet.pk910.de/                                  |
 
 *Table 2 Testnet Faucets*
 
