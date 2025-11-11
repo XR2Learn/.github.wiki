@@ -2,7 +2,12 @@
 
 ## Introduction
 
-Web3 refers to the new era of the internet, the decentralised web, where users are the owners of their identities. In this new era transparency and security of operations are secured through the usage of blockchain technology, a core part of Web3. To get access to the decentralised internet i.e. Web3, users need to acquire new decentralised identities. These identities consist of a pair of cryptographic keys according to the [public key encryption](https://brilliant.org/wiki/public-key-cryptography/) concepts. Users have a public key, that acts like their identity in the decentralised world. You can think of it like a web3 username. Other users can use it to send them assets. They can have access to these assets using their private key that only they know and should be kept secret at all times. In case a user "loses" their private key, access to their wallet is lost forever. <br> <br>
+Web3 refers to the new era of the internet, the decentralised web, where users are the owners of their identities. In this new era transparency and security of operations are secured through the usage of blockchain technology, a core part of Web3. To get access to the decentralised internet i.e. Web3, users need to acquire new decentralised identities. These identities consist of a pair of cryptographic keys according to the [public key encryption](https://brilliant.org/wiki/public-key-cryptography/) concepts. Figure 1 displays the idea behind public key cryptography. <br> <br>
+![IMG_0016](https://github.com/user-attachments/assets/02c57288-3102-43c9-948c-3294536fe768)<br>
+_Figure 1 - Public Key Cryptography_
+
+
+Users have a public key, that acts like their identity in the decentralised world. You can think of it like a web3 username. Other users can use it to send them assets. They can have access to these assets using their private key that only they know and should be kept secret at all times. In case a user "loses" their private key, access to their wallet is lost forever. <br> <br>
 Web3 wallets (or digital wallets) are pieces of software that hold information about the user's public and private key. This way they allow users to interact with web3 and consequently blockchain networks. Therefore, web3 wallets can give you access to your blockchain-based funds, like cryptocurrency assets, or NFTs. 
 Under the context of XR2Learn a popular and widely spread browser-based wallet is used to allow easy access to the platform's blockchain functionalities, namely MetaMask. Over the following sections you will learn how to install and configure it.
 ## MetaMask
