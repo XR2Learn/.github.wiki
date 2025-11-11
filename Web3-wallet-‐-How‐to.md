@@ -6,7 +6,7 @@
 
 Web3 refers to the new era of the internet, the decentralised web, where users are the owners of their identities. In this new era transparency and security of operations are secured through the usage of blockchain technology, a core part of Web3. To get access to the decentralised internet i.e. Web3, users need to acquire new decentralised identities. These identities consist of a pair of cryptographic keys according to the [public key encryption](https://brilliant.org/wiki/public-key-cryptography/) concepts. Figure 1 displays the idea behind public key cryptography.   
 
-![PublicKeyEncryptionConcept.jpg](https://github.com/user-attachments/assets/c9860773-e5d0-4fd9-ab37-d533300b157a)   
+![IMG_0018](https://github.com/user-attachments/assets/47694ad3-b43c-41f4-aee7-5b5d54a70b6c)   
 
 _Figure 1 - Public key cryptography concept_
 
