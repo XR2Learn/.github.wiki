@@ -79,21 +79,26 @@ The test networks (Sepolia and Amoy) will be automatically added to your network
 
 ### Getting funds
 
-In this step, you will be able to get testnet funds that are required to perform operations such as the NFT creation and buying. 
+In this step, you will be able to get testnet funds that are required to perform operations such as the NFT creation and buying.
+
+#### Step 1: Copy your wallet address
+ 
 To get started, you will need to copy your account address from MetaMask (i.e. your public key). Open your MetaMask wallet and copy your address as depicted in figure 7.       
 
 ![image](https://github.com/XR2Learn/.github/assets/39601536/40db0efe-af4c-44e3-a89a-c7b0d663b76f)     
 *Figure 7 - MetaMask account address displayed in the wallet*      
 
- In the table below you will find a list of sites to get access to testnet assets. Visiting these sites, you can paste your account address and request to get funds. Usually, these services allow you to make requests once per day. However, the amount you get should be sufficient to interact within the XR2Learn Marketplace.      
+#### Step 2: Use a testnet faucet
 
+ In Table 1 you will find a list of sites that will allow you get access to testnet assets and they are called "faucets". Visiting these sites, you can paste your account address and request to get funds. Usually, these services allow you to make requests once per day. However, the amount you get should be sufficient to interact within the XR2Learn Marketplace (_see also_: [The XR2Learn Marketplace](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Marketplace)).    
+ 
 
 | Amoy                                           | Sepolia                                                           |
 |------------------------------------------------|-------------------------------------------------------------------|
 | https://faucet.polygon.technology/             | https://cloud.google.com/application/web3/faucet/ethereum/sepolia |
 | https://faucet.stakepool.dev.br/amoy           | https://sepolia-faucet.pk910.de/                                  |
 
-*Table 2 Testnet Faucets*
+*Table 1 - Testnet faucets*
 
 
 
