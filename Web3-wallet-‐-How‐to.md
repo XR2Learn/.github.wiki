@@ -13,10 +13,19 @@ _Figure 1 - Public key cryptography concept_
 
 In Web3, users have a public key, that acts like their identity in the decentralised world. You can think of it like a Web3 username. Other users can use it to send them assets (e.g. cryptocurrency or NFTs). They can have access to these assets using their private key that only they know and should be kept secret at all times. In case a user "loses" their private key, access to their wallet is lost forever.   
 
+> [!WARNING]
+> **Security Notice**  
+>
+> Private keys must remain strictly confidential.    
+> **Do not share your private key, seed phrase, or keystore file with anyone** - including project maintainers or support personnel. The XR2Learn team will never ask for such information. Exposure of these credentials may result in permanent loss of assets or account compromise.   
+> Store private keys securely and never include them in code, configuration files, or online forms. The XR2Learn team bears no responsibility for losses arising from the mishandling or disclosure of private keys. 
+
+
 ### Web3 wallets 
 
 Web3 wallets (or digital wallets) are pieces of software that hold information about the user's public and private key. This way they allow users to interact with web3 and consequently blockchain networks. Therefore, web3 wallets can give you access to your blockchain-based funds, like cryptocurrency assets, or NFTs. 
 Under the context of XR2Learn a popular and widely spread browser-based wallet is used to allow easy access to the platform's blockchain functionalities, namely MetaMask. Over the following sections you will learn how to install and configure it.
+
 ## MetaMask
 
 ### Installation
