@@ -98,7 +98,7 @@ To get started, you will need to copy your account address from MetaMask (i.e. y
 | https://faucet.polygon.technology/             | https://cloud.google.com/application/web3/faucet/ethereum/sepolia |
 | https://faucet.stakepool.dev.br/amoy           | https://sepolia-faucet.pk910.de/                                  |
 
-*Table 1 - Testnet faucets*
+*Table 1 - Faucets for the XR2Learn testnets*
 
 
 
