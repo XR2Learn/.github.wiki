@@ -33,7 +33,7 @@ After successful installation, you should be able to see the extension on your b
 
 ![image](https://github.com/XR2Learn/.github/assets/39601536/56fd1b09-1a2a-4994-8b47-cd5d108fa820)   
 
-*Figure 2 - Metamask extension in the browser bar*   
+*Figure 2 - MetaMask extension in the browser bar*   
 
 For the next step open the extension to proceed with the account creation and the configuration.
 
@@ -43,7 +43,7 @@ Opening the extension you should be greeted by the "Let's get started page". To 
 
 ![image](https://github.com/XR2Learn/.github/assets/39601536/f1cddc9c-f6f4-4f4d-9b5b-3a2981621dc9)   
 
-*Figure 3 - Metamask "Let's get started" page*    
+*Figure 3 - MetaMask "Let's get started" page*    
 
 Afterwards you are prompted to choose the level of security you prefer for your wallet. Choosing the most secure option will add an extra step in the process but it will enable you to recover your wallet through setting up a Secret Recovery Phrase that consists of a series of random words. You should save the Secret Recovery Phrase through a method of your choosing, and after verifying it you should have successfully created your wallet.     
 
@@ -80,7 +80,7 @@ The test networks (Sepolia and Amoy) will be automatically added to your network
 ### Getting funds
 
 In this step, you will be able to get testnet funds that are required to perform operations such as the NFT creation and buying. 
-To get started, you will need to copy your account address from MetaMask (i.e. your public key). Open your Metamask wallet and copy your address as depicted in figure 7.       
+To get started, you will need to copy your account address from MetaMask (i.e. your public key). Open your MetaMask wallet and copy your address as depicted in figure 7.       
 
 ![image](https://github.com/XR2Learn/.github/assets/39601536/40db0efe-af4c-44e3-a89a-c7b0d663b76f)     
 *Figure 7 - MetaMask account address displayed in the wallet*      
