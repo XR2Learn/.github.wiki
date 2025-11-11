@@ -23,8 +23,11 @@ In Web3, users have a public key, that acts like their identity in the decentral
 
 ### Web3 wallets 
 
-Web3 wallets (or digital wallets) are pieces of software that hold information about the user's public and private key. This way they allow users to interact with web3 and consequently blockchain networks. Therefore, web3 wallets can give you access to your blockchain-based funds, like cryptocurrency assets, or NFTs. 
-Under the context of XR2Learn a popular and widely spread browser-based wallet is used to allow easy access to the platform's blockchain functionalities, namely MetaMask. Over the following sections you will learn how to install and configure it.
+Web3 wallets (or digital wallets) are pieces of software that hold information about the user's public and private key. This way they allow users to interact with web3 and consequently blockchain networks. Therefore, web3 wallets can give you access to your blockchain-based funds, like cryptocurrency assets, or NFTs.   
+
+Under the context of XR2Learn a popular and widely spread browser-based wallet is used to allow easy access to the platform's blockchain functionalities, namely MetaMask. To understand MetaMask better you may also watch the following short video: [What is MetaMask?](https://www.youtube.com/watch?v=YVgfHZMFFFQ)
+
+Over the following sections you will learn how to install and configure it.
 
 ## MetaMask
 
