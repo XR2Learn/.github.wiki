@@ -4,7 +4,8 @@ In the rapidly evolving world of Extended Reality (XR), innovation isn't just ab
 
 ## Why Blockchain? 
 
-At its core, blockchain is an immutable record of transactions within a network, where each participant has access to. Initially designed to track the exchange of value, it has since evolved to support far more, including the ability to track and manage assets. This capability unlocked with the emergence of a new term that transformed the creative landscape: NFTs. 
+At its core, blockchain is an immutable record of transactions within a network, where each participant has access to. You can think of it as a ledger where every transaction is recorded automatically, that is public and shared, so everyone has access to read the transactions but it is immutable, so once a transaction is recorded, no one can change this record. (see Figure 1)  
+Initially designed to track the exchange of value, blockchain has since evolved to support far more, including the ability to track and manage assets. This capability unlocked with the emergence of a new term that transformed the creative landscape: NFTs. 
 
 <img width="600" height="400" alt="Public Shared Ledger (1)" src="https://github.com/user-attachments/assets/e5f6c248-628b-4dca-b590-eb4c073c3b05" />
 
