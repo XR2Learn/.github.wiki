@@ -6,6 +6,13 @@ In the rapidly evolving world of Extended Reality (XR), innovation isn't just ab
 
 At its core, blockchain is an immutable record of transactions within a network, where each participant has access to. Initially designed to track the exchange of value, it has since evolved to support far more, including the ability to track and manage assets. This capability unlocked with the emergence of a new term that transformed the creative landscape: NFTs. 
 
+<img width="600" height="400" alt="Public Shared Ledger (1)" src="https://github.com/user-attachments/assets/e5f6c248-628b-4dca-b590-eb4c073c3b05" />
+
+_Figure 1 - Blockchain: A public shared ledger of transactions_   
+
+
+
+
 ## NFTs - The core of the revolution 
 
 NFTs stand for Non-Fungible-Tokens. They represent unique assets - digital and physical - that cannot be exchanged on a one-to-one basis. Unlike interchangeable assets like currency, each NFT holds distinct value. For example, an artwork is considered unique and therefore cannot be exchanged with another artwork and ensure that the parties of the transaction retain the same value.  
