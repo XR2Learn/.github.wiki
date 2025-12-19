@@ -17,11 +17,11 @@ To simplify the process, we offer the option to sign-in with your XR2Learn crede
 After successful login, you should be redirected back to the forum. 
 
 ## Discover the forum
-<img alt="image" src="https://github.com/user-attachments/assets/4987a616-0eff-4bb8-9324-ef2d6509bcc2" /><br>
+<img alt="image" src="https://github.com/user-attachments/assets/40de846e-dd61-46ed-b6a1-c667bb781883" /><br>
 *Figure 3 Forum Landing Page*<br><br>
 Landing in to the forum you can see pinned our welcome topic where you can read our community guidelines. It's important to pay attention and  respect them in order to be able to create a safe environment for everyone. <br>
 On the top you can see a search bar where you can search for specific topics. On the menu on the right under the **Categories** section you can see all the available categories where you can start new discussions or join discussions that interest you. Ιn figure 4 you can have an overview of the available categories. <br><br>
-![image](https://github.com/XR2Learn/.github/assets/39601536/9d6f53a0-0715-44fb-96d5-e3ba9eb51b75)<br>
+<img alt="image" src="https://github.com/user-attachments/assets/4987a616-0eff-4bb8-9324-ef2d6509bcc2"/><br>
 *Figure 4 Forum Categories*<br><br>
 The XR2Learn project features a structured online forum designed to support community interaction and collaboration. The forum includes the following key sections: <be>
 
