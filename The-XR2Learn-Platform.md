@@ -10,7 +10,7 @@ The XR2Learn platform acts as the central hub where users can have access to all
 
 - **The XR2Learn [community](https://forum.xr2learn-marketplace.eu/):** a forum for exchanging ideas and interacting with other users. 
 
-- **This XR2Learn [Wiki](https://github.com/XR2Learn/.github/wiki):** the current page where you will be able to find carefully curated instructions for navigating through the platform as well as the other services provided by the project.
+- **This XR2Learn [Wiki](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Platform):** the current page where you will be able to find carefully curated instructions for navigating through the platform as well as the other services provided by the project.
 
 In the figure below is the landing page of the XR2Learn platform upon logging in. You are greeted with a message containing information about what awaits you in the different sections of the platform. 
 
