@@ -11,7 +11,23 @@ The main features of INTERACT are summarized as follows:
  - **Natural hand interactions**: This feature allows users to manipulate 3D objects directly with their hands, providing a more natural and intuitive way to interact with the virtual environment whether using VR controllers or hand-tracking systems.
  - **Scenarization**: This module is designed for assembly training, which allows creating and editing complex assembly scenarios. This module supports gamifying scenes and creating a pedagogical scenario through a node-based graphical interface.
 
-## What can I use it for?
+## Prerequisites
+
+To use the Enabler INTERACT, you must have:
+* A VR-ready computer (appropriate graphics card: see [INTERACT FAQ](https://documentation.ls-group.fr/interact/faq/#what-is-the-recommended-hardware-and-software-configuration))
+* Latest version of SteamVR installed (minimum recommended version 2.1)
+* Unity version 2022.3 LTS (minimum and recommended) installed with a valid Unity Pro license
+
+See more details within the [INTERACT documentation](https://documentation.ls-group.fr/interact/requirements/#software).
+
+## Installation and First steps
+
+You will need to download and import the INTERACT Unity Package, then create a new INTERACT project via the INTERACT Template.
+Check [our documentation](https://documentation.ls-group.fr/interact/installation/) for more details.
+
+Once your Unity project is created and open, follow this [guide to start with INTERACT](https://documentation.ls-group.fr/interact/getting_started/).
+
+## What can I create with INTERACT?
 
 Some of its use cases are:
  - **Review**: Review CAD and point cloud in virtual reality. Visualize your digital twin at 1:1 scale using virtual reality. Navigate, measure and spot design issues earlier.
