@@ -33,7 +33,7 @@ This wiki provides practical, step-by-step guides on how to use the key features
 <!-- -->
 
 ### Beacon Applications
-- [Laser Cutting Machine](https://github.com/XR2Learn/beaconapp-laser-cutting-machine)
+- [Laser Cutting Machine](https://github.com/XR2Learn/.github/wiki/beaconapp-laser-cutting-machine)
 - [V Lab](https://github.com/XR2Learn/beaconapp-v-lab)
 - [Industry Safety](https://github.com/XR2Learn/.github/wiki/Industry-Safety-Beacon-Application)
 
