@@ -1,8 +1,8 @@
 ## What is INTERACT?
 
-[INTERACT](https://www.ls-group.fr/interact) is a Unity plugin for industrials who want to create human-centric simulations in virtual reality.
+[INTERACT](https://www.ls-group.fr/interact) is a Unity plugin for industrials who want to create human-centric simulations in virtual reality. It is one of the proposed XR2Learn Enabler.
 
-The main features are summarized as follows:
+The main features of INTERACT are summarized as follows:
  - **Embedded physics engine**: handling multi-body dynamics, collision detection, friction, and kinematics, providing realistic behavior for objects in a 3D environment.
  - **Advanced collision detection**: This feature allows accurate and efficient detection of collisions between objects, even when dealing with complex models. 
  - **Cables**: The software can simulate cables and flexible beams using finite element analysis, providing realistic representations of these elements in the 3D environment.
