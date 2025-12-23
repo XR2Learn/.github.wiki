@@ -1,4 +1,4 @@
-# Interact
+## What is Interact?
 
 [INTERACT](https://www.ls-group.fr/interact) is a Unity plugin for industrials who want to create human-centric simulations in virtual reality.
 
@@ -9,6 +9,7 @@ The main features are summarized as follows:
  - **Natural hand interactions**: This feature allows users to manipulate 3D objects directly with their hands, providing a more natural and intuitive way to interact with the virtual environment whether using VR controllers or hand-tracking systems.
  - **Scenarization**: This module is designed for assembly training, which allows creating and editing complex assembly scenarios. This module supports gamifying scenes and creating a pedagogical scenario through a node-based graphical interface.
 
+## What can I use it for?
 
 Some of its use cases are:
  - **Review**: Review CAD and point cloud in virtual reality. Visualize your digital twin at 1:1 scale using virtual reality. Navigate, measure and spot design issues earlier.
