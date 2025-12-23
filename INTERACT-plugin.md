@@ -1,3 +1,5 @@
+Target audience: XR / Software developers / Technical Educators
+
 ## What is INTERACT?
 
 [INTERACT](https://www.ls-group.fr/interact) is a Unity plugin for industrials who want to create human-centric simulations in virtual reality. It is one of the proposed XR2Learn Enabler.
