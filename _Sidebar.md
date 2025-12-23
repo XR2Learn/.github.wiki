@@ -22,7 +22,7 @@
 
   
 * __Beacon Applications__
-  * [Laser Cutting Machine](https://github.com/XR2Learn/.github/wiki/beaconapp-laser-cutting-machine)
+  * [Laser Cutting Machine](https://github.com/XR2Learn/.github/wiki/beaconapp-laser-cutting-machine)*
   * [V Lab](https://github.com/XR2Learn/beaconapp-v-lab)
   * [Industry Safety](https://github.com/XR2Learn/.github/wiki/Industry-Safety-Beacon-Application)
 * __[Educational Framework](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Educational-Framework)__
