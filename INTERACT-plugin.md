@@ -25,4 +25,4 @@ The [official documentation](https://light-and-shadows.com/documentation/interac
 
 [Live demo and webinars](https://www.youtube.com/watch?v=-OkexIullKg&list=PLInKMHFcZ9xisnuQEP5wdQZdLB6otHtk9) as well as [tutorials](https://www.youtube.com/watch?v=zLYbXp2VlI0&list=PLInKMHFcZ9xjeaUMPVlomamaee3VJ0hUU&index=10) can be found on [LS GROUP](https://www.ls-group.fr/) YouTube channel, complete with guidelines and expert insights to help you deepen your understanding of INTERACT and apply it in practical scenarios.
 
-Check out the [INTERACT Enabler GitHub repository](https://github.com/XR2Learn/enabler-interact), and our [online documentation](https://documentation.ls-group.fr/interact/faq/).
+Check out the [INTERACT Enabler GitHub repository](https://github.com/XR2Learn/enabler-interact), and our [Frequently Asked Question page](https://documentation.ls-group.fr/interact/faq/).
