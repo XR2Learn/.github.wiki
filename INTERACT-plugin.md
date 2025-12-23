@@ -19,6 +19,8 @@ Some of its use cases are:
 
 We hope that bringing INTERACT as a core Enabler for the XR2Learn community will make it easier for teachers to create complex industrial simulations, and quicker for students to experiment, fail and learn within various work scenarios where immersive training and digital twins are suitable.
 
+![Interact_cable_simulation_illustration](https://github.com/XR2Learn/.github/blob/main/assets/Interact_cable_simulation_screenshot.png)
+
 ## Sounds great! How can I start using it?
 
 The [official documentation](https://light-and-shadows.com/documentation/interact/) contains details on how to install and use the plugin, covering all its features, configurations, and best practices. It includes step-by-step guides, troubleshooting tips, code examples, and use cases to ensure you can effectively integrate and utilize the plugin in your projects.
