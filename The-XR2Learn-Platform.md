@@ -1,4 +1,4 @@
-Welcome. This wiki is intended for developers, educators, and creators using XR2Learn to build XR-based educational applications.
+Welcome to the XR2Learn platform Wiki. It is intended for developers, educators, and creators using XR2Learn in order to build XR-based educational applications.
 
 The XR2Learn platform acts as the central hub where users can have access to all the business and technical support services provided by the project. In detail the platform provides access to: 
 
