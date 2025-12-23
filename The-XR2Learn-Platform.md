@@ -14,4 +14,4 @@ The XR2Learn platform acts as the central hub where users can have access to all
 
 In the figure below is the landing page of the XR2Learn platform upon logging in. You are greeted with a message containing information about what awaits you in the different sections of the platform. 
 
-![Screenshot from 2023-12-19 15-55-07](https://github.com/XR2Learn/.github/assets/39601536/5aec7291-c3ec-4916-8312-c9053bb49aef)
+![Screenshot from 2023-12-19 15-55-07](https://github.com/XR2Learn/.github/blob/main/assets/XR2Learn_homepage_screenshot.png)
