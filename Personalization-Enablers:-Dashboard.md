@@ -1,5 +1,3 @@
-# Personalization Enablers: Dashboard
-
 Target audience: software developers
 
 ---
