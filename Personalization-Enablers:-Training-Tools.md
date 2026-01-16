@@ -4,17 +4,19 @@ Target audience: software developers
 
 -----
 
-Training tools include five tools, including pre-training and fine-tuning models used in XR2Learn. Each tool is a modularized component with an isolated environment and dependencies that can be used separately, in combination, or as an end-to-end system (together with
-the [Command-Line Interface – CLI](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Command-Line-Interface-(CLI))).
+Training tools include five tools used for pre-training and fine-tuning models in XR2Learn. Each tool is a modular component with isolated dependencies that can be used independently or as part of an end-to-end pipeline together with the [Command-Line Interface – CLI](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Command-Line-Interface-(CLI)).
 
-The components are also separated by modalities, e.g., audio (speeche) bio measurements (BM), and body tracking modalities. Each component is
-deployed using Docker to ensure easy-to-use components, reproducible development and deployment environments, and
-consistent results. Thus, the Training tools support cross-platform use, i.e., Windows, Linux and macOS.
+The components are separated by modality (audio, bio measurements, body tracking) and are deployed using Docker to ensure reproducibility and cross-platform compatibility (Windows, Linux, macOS).
 
-All enablers are implemented using industry-standard Deep Learning frameworks ([PyTorch](https://pytorch.org/), [PyTorch Lightning](https://lightning.ai/docs/pytorch/stable/)) that support accelerated computing on GPUs. It is worth mentioning that all the enables are delivered as standalone units for each modality via modern containerization tools ([Docker](https://www.docker.com/)). Such a modular architecture has been selected to facilitate and encourage open-source developers to propose and implement novel emotion recognition enablers that could be easily integrated into the proposed framework.
+All enablers are implemented using industry-standard deep learning frameworks ([PyTorch](https://pytorch.org/), [PyTorch Lightning](https://lightning.ai/docs/pytorch/stable/)) with GPU acceleration support.
 
-<img src="https://raw.githubusercontent.com/XR2Learn/Personalization-Enablers-CLI/refs/heads/master/images/training_tools_updated.png" alt="Testing" width="1200">
+This modular architecture facilitates extension by open-source developers, allowing new emotion recognition enablers to be integrated with minimal coupling.
 
+<img src="https://raw.githubusercontent.com/XR2Learn/Personalization-Enablers-CLI/refs/heads/master/images/training_tools_updated.png"
+     alt="Diagram showing the five training tool components and their data flow across preprocessing, feature extraction, SSL training, and supervised training"
+     width="1200">
+
+*Figure: Overview of the five Training Tools components and their role within the XR2Learn training pipeline.*
 
 - [**Pre-processing**](#pre-processing): Pre-process raw data into an organized time window of data and labels to be used by the other
   components.
@@ -26,14 +28,14 @@ All enablers are implemented using industry-standard Deep Learning frameworks ([
 
 Pre-trained encoder and fine-tuned emotion classification models are also available.
 
-A `configuration.json` file [Configuration File](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Configuration-File) is required to provide the components with the necessary specifications for running. An example `example.configuration.json` file is provided and can be copied and changed by the user. Alternatevely, [CLI](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Command-Line-Interface-(CLI)) comes with a `configuration.json` already in place for an easy to use setup. 
+A `configuration.json` file [Configuration File](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Configuration-File) is required to provide the components with the necessary specifications for running. An example `example.configuration.json` file is provided and can be copied and changed by the user. Alternatively, [CLI](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Command-Line-Interface-(CLI)) comes with a `configuration.json` already in place for an easy-to-use setup. 
 
 ## Modalities
-Personalization Enablers: Training Tools include by deafault three different modalities. 
+Personalization Enablers: Training Tools include, by default, three different modalities. 
 
-* **Audio (speech)**: Using the data format of an **open-source dataset (RAVDESS)**. All the five Training Tools components have an implementation for the audio ([RAVDESS](https://www.kaggle.com/datasets/uwrfkaggler/ravdess-emotional-speech-audio)) modality.
-* **Bio measurements**: Using the data format of [Magic XRoom](https://github.com/XR2Learn/magic-xroom), which include bio-signals data recorded using a Shimmer devide. For this modalities the following components have been implemented: pre-processing, self-supervised traning and supervised training. The other two modalities were not necessary for the current modality. 
-* **Boday Tracking**: Using the data format of [Magic XRoom](https://github.com/XR2Learn/magic-xroom), which include positional data recorded using VR headset and controlers. For this modalities the following components have been implemented: pre-processing, self-supervised traning and supervised training. The other two modalities were not necessary for the current modality. 
+* **Audio (speech)**: Using the data format of an **open-source dataset (RAVDESS)**. All five Training Tools components have an implementation for the audio ([RAVDESS](https://www.kaggle.com/datasets/uwrfkaggler/ravdess-emotional-speech-audio)) modality.
+* **Bio measurements**: Using the data format of [Magic XRoom](https://github.com/XR2Learn/magic-xroom), which includes bio-signals data recorded using a Shimmer device. For these modalities, the following components have been implemented: pre-processing, self-supervised training and supervised training. The other two modalities were not necessary for the current modality. 
+* **Body Tracking**: Using the data format of [Magic XRoom](https://github.com/XR2Learn/magic-xroom), which includes positional data recorded using a VR headset and controlers. For these modalities, the following components have been implemented: pre-processing, self-supervised training and supervised training. The other two modalities were not necessary for the current modality. 
 
 ## Pre-processing
 Component to pre-process raw data into an organized time window of data and labels to be used by the other components.
@@ -42,9 +44,10 @@ Component to pre-process raw data into an organized time window of data and labe
 
 Dataset Input files should be in the folder `/datasets/<DATASET_NAME>`, organized in different folders for each person in the dataset.
 
-For example, for the RAVDESS dataset, the folder structure should be:
+<details>
+<summary>For example, for the RAVDESS dataset, the folder structure should be:</summary>
 
-```
+```text
 .
 └── datasets/
     └── RAVDESS/
@@ -55,9 +58,12 @@ For example, for the RAVDESS dataset, the folder structure should be:
         ├── (...)
         └── Actor_24
 ```
+</details>
+
 **Note**: For the audio modality, the Training Tools automatically downloads the RAVDESS dataset into the correct folder structure if `RAVDESS` folder is not found inside the `datasets` folder.
 
-An additional example, for the Magic XRoom dataset, the folder structure should be:
+<details>
+<summary>An additional example, for the Magic XRoom dataset, the folder structure should be:</summary>
 
 ```
 .
@@ -72,12 +78,14 @@ An additional example, for the Magic XRoom dataset, the folder structure should 
         ├── (...)
         └── P3
 ```
+</details>
 
 ### Output: CSV files (`train.csv`, `val.csv`, and `test.csv`) and .npy files with numerical representation of each raw data input file. 
 
-Produced outputs are saved according to the following directory structure: 
+<details>
+<summary>Produced outputs are saved according to the following directory structure:</summary>
 
-```
+```text
 .
 └── outputs/
     └── <dataset>/
@@ -89,10 +97,12 @@ Produced outputs are saved according to the following directory structure:
             ├── train.csv
             └── val.csv
 ```
+</details>
 
-Example of output directory structure for the audio modality (RAVDESS dataset).
+<details>
+<summary>Example of output directory structure for the audio modality (RAVDESS dataset).</summary>
 
-```
+```text
 .
 └── outputs/
     └── RAVIDESS/
@@ -104,10 +114,12 @@ Example of output directory structure for the audio modality (RAVDESS dataset).
             ├── train.csv
             └── val.csv
 ```
+</details>
 
-Example of output directory structure for the bio-measurements modality (XRoom dataset).
+<details>
+<summary>Example of output directory structure for the bio-measurements modality (XRoom dataset).</summary>
 
-```
+```text
 .
 └── outputs/
     └── XRoom/
@@ -120,19 +132,21 @@ Example of output directory structure for the bio-measurements modality (XRoom d
             └── val.csv
             └── stats_biomeasurements.csv
 ```
+</details>
 
 ### Modalities Notes
 **Biomeasurements (shimmer) modality**: the proprocessing component also produces a CSV file with stats about the data used, including information about the participants included and the engagement states present in it. 
 
 ## Handcrafted Features Extraction
 
-### Inputs: Dataset raw files (inside folder ``dataset``) and CSV files (`train.csv`, `val.csv`, and `test.csv`)
+### Inputs: Dataset raw files (inside folder `datasets/`) and CSV files (`train.csv`, `val.csv`, and `test.csv`)
 
 ### Outputs: .npy files with numerical representation of each handcrafted feature type, separated into different folders.
 
-Example of output directory structure for the audio modality (RAVDESS dataset) using the feature eGEMAPs.
+<details>
+<summary>Example of output directory structure for the audio modality (RAVDESS dataset) using the feature `eGEMAPs`.</summary>
 
-```
+```text
 .
 └── outputs/
     └── RAVIDESS/
@@ -147,20 +161,22 @@ Example of output directory structure for the audio modality (RAVDESS dataset) u
             ├── train.csv
             └── val.csv
 ```
+</details>
 
-**Note**: Please note that all components will save their outputs to the ``/output`` directory within a subfolder with the approprieted name. 
+**Note**: Please note that all components will save their outputs to the `outputs/` directory within a subfolder with the appropriate name. 
 
 ## Self-Supervised Learning (SSL) Training
 
 ### Inputs: Preprocessed files (.npy files) and CSV files (`train.csv`, `val.csv`, and `test.csv`)
-Depending on the feature type used, e.g., eGEMAPs or standardize, defined in the ``configuration.json`` file, this component will use the appropriate input from the ``output`` folder.
+Depending on the feature type used, e.g., `eGEMAPs` or `standardize`, defined in the ``configuration.json`` file, this component will use the appropriate input from the ``output`` folder.
 
-### Outputs: The pre-trained models using SSL saved under the `outputs` directory.
+### Outputs: The pre-trained models using SSL are saved under the `outputs` directory.
 
-Example of output directory structure for the audio modality (RAVDESS dataset).
+<details>
+<summary>Example of output directory structure for the audio modality (RAVDESS dataset).
+</summary>
 
-
-```
+```text
 .
 └── outputs/
     └── RAVDESS/
@@ -178,18 +194,20 @@ Example of output directory structure for the audio modality (RAVDESS dataset).
             └── val.csv
             └── stats_biomeasurements.csv
 ```
+</details>
 
 ## Supervised Learning Training
 
 ### Inputs:  Preprocessed files (.npy files) and CSV files (`train.csv`, `val.csv`, and `test.csv`). 
-Depending on the feature type used, e.g., eGEMAPs or standardize, defined in the ``configuration.json`` file, this component will use the appropriate input from the ``output`` folder. Also, depending on what is defined in the ``configuration.json`` file, the SSL trained models can be used as input. 
+Depending on the feature type used, e.g., `eGEMAPs` or `standardize`, defined in the ``configuration.json`` file, this component will use the appropriate input from the ``output`` folder. Also, depending on what is defined in the ``configuration.json`` file, the SSL-trained models can be used as input. 
 
 ### Outputs: Trained model using supervised learning saved under the `outputs` directory.
 
-Example of output directory structure for the audio modality (RAVDESS dataset).
+<details>
+<summary>Example of output directory structure for the audio modality (RAVDESS dataset).
+</summary>
 
-
-```
+```text
 .
 └── outputs/
     └── RAVDESS/
@@ -211,5 +229,20 @@ Example of output directory structure for the audio modality (RAVDESS dataset).
             └── val.csv
             └── stats_biomeasurements.csv
 ```
+</details>
 
 Note that after running all the components from the Training Tools pipeline, all the produced outputs can be accessed in the `outputs` folder. 
+
+## Next Steps
+
+The outputs generated by the Training Tools (preprocessed data, extracted features, and trained models) are consumed by the Inference Tools for real-time emotion and state prediction. These predictions can then be integrated into XR applications via the Personalization Tool and monitored through the Personalization Dashboard.
+
+Developers can proceed by:
+- Running inference pipelines using trained models
+- Integrating trained enablers into XR scenarios
+- Extending existing training tools to support new modalities or datasets
+
+> **Note:** All file paths, folder names, and configuration files are written using backticks to reflect their exact on-disk representation.
+
+---
+[Return to Personalization Enablers overview](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers)
