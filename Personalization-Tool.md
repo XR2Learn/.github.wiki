@@ -10,7 +10,7 @@ The tool consumes predicted user emotions together with contextual information, 
 
 ![Architecture diagram showing data flow between the Personalization Tool, Redis Pub/Sub, Inference Tools, and the XR application](https://github.com/XR2Learn/.github/assets/309744/543cf75b-6e9c-459e-a85a-7e4bcae1c36c)
 
-*Figure 1 – Personalization Tool architecture overview.*
+*Figure: Personalization Tool architecture overview.*
 
 ## Communication Protocol
 
