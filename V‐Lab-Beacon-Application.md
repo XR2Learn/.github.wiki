@@ -8,7 +8,7 @@ V-Lab aims to train students in making use of the lab equipment and conducting v
 
 # Sources and documentation
 
-Documentation, guides and tutorials can be found at the [V-Lab project wiki](https://github.com/XR2Learn/beaconapp-v-lab/wikihttps://github.com/XR2Learn/beaconapp-v-lab/wiki).
+Documentation, guides and tutorials can be found at the [V-Lab project wiki](https://github.com/XR2Learn/beaconapp-v-lab/wiki).
 
 For installation and version-specific information, please refer to the project's [README](https://github.com/XR2Learn/beaconapp-v-lab/blob/main/README.md).
 
