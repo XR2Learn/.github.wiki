@@ -1,5 +1,9 @@
 # Web3 wallet
 
+Target audience: New Users, Developers, Innovators
+
+---
+
 ## Introduction
 
 ## Web3 and decentralised identities
