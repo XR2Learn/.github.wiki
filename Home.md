@@ -1,5 +1,9 @@
 # Welcome to the **XR2Learn** Wiki
 
+Target audience: New Users, Developers, Education Designers
+
+---
+
 Welcome to the **XR2Learn** Wiki, your companion to the [XR2Learn](https://xr2learn.eu/) platform! This wiki serves as a guide to help you explore, understand, and effectively use the features of **XR2Learn**, a platform designed for the collaborative creation of human-centric extended reality (XR) applications in education.
 
 For more information about the platform's goals, vision, and broader context, please visit our official website: [XR2Learn](https://xr2learn.eu/).
