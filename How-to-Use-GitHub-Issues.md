@@ -1,5 +1,9 @@
 # How to Use GitHub Issues
 
+Target audience: New Users, Education Designers, Innovators
+
+---
+
 Welcome! If you're using this project but aren't directly contributing to the code, GitHub Issues is a great way to report bugs, suggest features, and ask questions. This guide will help you understand how to effectively use GitHub Issues to interact with the project maintainers.
 
 ## Table of Contents
