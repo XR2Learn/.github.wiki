@@ -1,5 +1,9 @@
 # Industry Safety Application
 
+Target audience: Developers
+
+---
+
 ### Table of Contents
 
 1. [Synthetic Dataset Generator](#synthetic-dataset-generator)
