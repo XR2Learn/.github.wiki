@@ -1,3 +1,9 @@
+# The Learning Graph Tool
+
+Target audience: Education Designers, Developers, Content Creators
+
+---
+
 Welcome to the guide for the **Learning Graph Tool**, a core feature of the XR2Learn platform designed to streamline the creation, discovery, and deployment of structured XR-based educational programs.
 
 ## 1. What is the Learning Graph Tool?
