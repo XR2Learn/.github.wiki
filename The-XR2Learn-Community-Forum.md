@@ -1,5 +1,9 @@
 # XR2Learn Community Forum
 
+Target audience: New Users, Developers, Education Designers
+
+---
+
 ![image](https://github.com/XR2Learn/.github/assets/39601536/b6b8ae0e-3b05-467a-8aa7-b97d04f010c1)<br>
 *Figure 1 Forum Main Page*
 
