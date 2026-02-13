@@ -1,5 +1,9 @@
 # XR2Learn credentials
 
+Target audience: New Users
+
+---
+
 XR2Learn offers an authentication system based on OAuth2.0 to allow the secure access to the XR2Learn services. The current page offers guidance into creating and using an XR2Learn Account.
 
 ## Registration
