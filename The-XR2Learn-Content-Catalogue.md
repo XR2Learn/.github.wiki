@@ -1,5 +1,9 @@
 # Content Catalogue
 
+Target audience: Developers, Education Designers, Innovators
+
+---
+
 The content catalogue is the place where you can find all XR2Learn content or be able to list your own. You can find content of:
 - Software Repositories
 - Marketplace Items
