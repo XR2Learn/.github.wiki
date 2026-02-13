@@ -1,5 +1,9 @@
 # Marketplace
 
+Target audience: Developers, Education Designers, Innovators
+
+---
+
 XR2Learn is offering a marketplace for users to exchange their content and creations. It serves as a platform where XR innovators and creators can showcase and sell their work while being fairly compensated. It features: <br>
 - **The Marketplace main page:**  where users can view all the marketplace items.
 - **A Wishlist:** where users can save items they like.
