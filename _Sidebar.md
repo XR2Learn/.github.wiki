@@ -8,6 +8,7 @@
   * [Learning Graph Tool](https://github.com/XR2Learn/.github/wiki/The-Learning-Graph-Tool)
 * __Enablers__
   * [INTERACT Plugin](https://github.com/XR2Learn/.github/wiki/INTERACT-plugin)
+     * [Quick start with INTERACT](https://github.com/XR2Learn/.github/wiki/Quick-start-with-INTERACT)
   * [Personalization Enablers - Getting Started](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Getting-Started)
      * [Personalization Enablers Overview](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers-Overview)
      * [User guide: Which personalization enablers do I need?](https://github.com/XR2Learn/.github/wiki/Which-personalization-enablers-do-I-need%3F)
