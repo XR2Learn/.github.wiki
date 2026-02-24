@@ -166,7 +166,7 @@ Next step:
 - You want architectural consistency with XR2Learn
 
 Next step:  
-- See [Personalization Components Template: Training Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Components-Template)
+- See [Personalization Components Template](https://github.com/XR2Learn/.github/wiki/Personalization-Components-Template)
 
 </details>
 
