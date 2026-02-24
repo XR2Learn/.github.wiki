@@ -1,5 +1,9 @@
 # Unlocking Value in Extended Reality: How NFTs Revolutionise the XR2Learn Ecosystem
 
+Target audience: XR Developers, Educational Institutions, Instructional Designers, Digital Content Creators, Learners & Training Professionals
+
+---
+
 In the rapidly evolving world of Extended Reality (XR), innovation isn't just about immersive experiences, it's about empowering creators, educators, and learners with tools that bring tangible value. XR2Learn lies at the core of this statement, providing an extensive toolset from technical to educational resources, building a community and bringing actual value leveraging the power of blockchain.  
 
 ## Why Blockchain? 
