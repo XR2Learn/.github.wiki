@@ -50,7 +50,6 @@ This wiki provides practical, step-by-step guides on how to use the key features
 ### Guides
  - [GitHub Issues](https://github.com/XR2Learn/.github/wiki/How-to-Use-GitHub-Issues)
  - [Web3 Wallet](https://github.com/XR2Learn/.github/wiki/Web3-wallet-%E2%80%90-How%E2%80%90to)
- - [Demo Magic XRoom and Personalization Enablers](#)
 
 ---
 
