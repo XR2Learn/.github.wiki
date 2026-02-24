@@ -2,22 +2,22 @@
 
 * __[XR2Learn platform](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Platform)__
   * [Authenticating with XR2Learn](https://github.com/XR2Learn/.github/wiki/Authenticating-with-XR2Learn)
-  * [Marketplace](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Marketplace)*
-  * [Content Catalogue](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Content-Catalogue)*
+  * [Marketplace](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Marketplace)
+  * [Content Catalogue](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Content-Catalogue)
   * [Community Forum](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Community-Forum)
-  * [Learning Graph Tool](https://github.com/XR2Learn/.github/wiki/The-Learning-Graph-Tool)*
+  * [Learning Graph Tool](https://github.com/XR2Learn/.github/wiki/The-Learning-Graph-Tool)
 * __Enablers__
   * [INTERACT Plugin](https://github.com/XR2Learn/.github/wiki/INTERACT-plugin)
-  * [Personalization Enablers](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers)*
-     * [Training Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools)*
-     * [Inference Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Inference-Tools)*
-       * [Multimodal Synchronization](https://github.com/XR2Learn/.github/wiki/Multimodal-Synchronization)*
-     * [Personalization Tool](https://github.com/XR2Learn/.github/wiki/Personalization-Tool)*
-     * [Command Line Interface (CLI)](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Command-Line-Interface-(CLI))*
-     * [Personalization Dashboard](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Dashboard)*
-     * [Configuration File](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Configuration-File)*
-     * [Personalization Components Template](https://github.com/XR2Learn/.github/wiki/Personalization-Components-Template)*
-     * [Personalization Integration Template](https://github.com/XR2Learn/.github/wiki/Personalization-Integration-Template)*
+  * [Personalization Enablers](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers)
+     * [Training Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools)
+     * [Inference Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Inference-Tools)
+       * [Multimodal Synchronization](https://github.com/XR2Learn/.github/wiki/Multimodal-Synchronization)
+     * [Personalization Tool](https://github.com/XR2Learn/.github/wiki/Personalization-Tool)
+     * [Command Line Interface (CLI)](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Command-Line-Interface-(CLI))
+     * [Personalization Dashboard](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Dashboard)
+     * [Configuration File](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Configuration-File)
+     * [Personalization Components Template](https://github.com/XR2Learn/.github/wiki/Personalization-Components-Template)
+     * [Personalization Integration Template](https://github.com/XR2Learn/.github/wiki/Personalization-Integration-Template)
 
 
   
@@ -29,7 +29,6 @@
 * __Guides and How-to__
   * [Using GitHub Issues](https://github.com/XR2Learn/.github/wiki/How-to-Use-GitHub-Issues)
   * [Web3 wallet](https://github.com/XR2Learn/.github/wiki/Web3-wallet-%E2%80%90-How%E2%80%90to)
-  * [Demo Magic XRoom + Personalization Enablers](#)*
 * [Unlocking Value through NFTs](https://github.com/XR2Learn/.github/wiki/Unlocking-Value-in-Extended-Reality:-How-NFTs-Revolutionise-the-XR2Learn-Ecosystem)
 
 _\* work in progress_
