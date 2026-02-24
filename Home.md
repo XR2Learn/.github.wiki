@@ -25,6 +25,7 @@ This wiki provides practical, step-by-step guides on how to use the key features
 
 ### Enablers
 - [INTERACT plugin](https://github.com/XR2Learn/.github/wiki/INTERACT-plugin)
+    - [Quick start with INTERACT](https://github.com/XR2Learn/.github/wiki/Quick-start-with-INTERACT)
 - [Personalization Enablers](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers)
     - [Training Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools)
     - [Inference Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Inference-Tools)
