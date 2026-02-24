@@ -213,4 +213,4 @@ If you are unsure:
 
 ---
 
-← Back to [Personalization Enablers Overview](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Overview)
+← Back to [Personalization Enablers Overview](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers-Overview)
