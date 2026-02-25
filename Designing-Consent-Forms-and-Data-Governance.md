@@ -24,9 +24,9 @@ Target audience: Researchers and Educators, Product Teams and Platform Developer
 
 This page provides a practical starting point for designing participant consent workflows and data-governance processes for research studies, educational pilots, XR environments, and digital products.
 
-The structure is intentionally general-purpose so that institutions, researchers, educators, and developers can reuse it across different contexts.
+The structure is intentionally general-purpose so that institutions, researchers, educators, and developers can reuse it across different contexts while aligning with European data protection expectations such as the General Data Protection Regulation (GDPR).
 
-⚠️ This page does not constitute legal advice. Always consult your institutional Data Protection Officer (DPO) or legal team when preparing official documents.
+*⚠️ This page does not constitute legal advice. Always consult your institutional Data Protection Officer (DPO) or legal team when preparing official documents.*
 
 ---
 
@@ -34,13 +34,15 @@ The structure is intentionally general-purpose so that institutions, researchers
 
 Activities involving human participants may include the collection of:
 
-* personal identifiers
-* behavioural or interaction data
-* survey responses
-* video or audio recordings
-* biometric or motion-related information
+- personal identifiers
+- behavioural or interaction data
+- survey responses
+- video or audio recordings
+- biometric or motion-related information
 
-Clear governance improves transparency, supports ethical practice, and helps align with EU regulations such as the GDPR.
+Clear governance improves transparency, supports ethical practice, and helps align with GDPR principles.
+
+> ℹ  GDPR Article 5 establishes principles such as lawfulness, fairness, transparency, and data minimisation, which form the foundation of responsible consent design.
 
 ---
 
@@ -48,37 +50,47 @@ Clear governance improves transparency, supports ethical practice, and helps ali
 
 Clarify these elements before drafting any document.
 
+> ℹ  defining scope early supports accountability and purpose limitation requirements (Articles 5 and 24 GDPR).
+
 ### Data Types
 
 Define precisely what will be collected:
 
-* personal data (name, email, demographics)
-* interaction or telemetry data
-* media recordings
-* anonymous or pseudonymised metrics
+- personal data (name, email, demographics)
+- interaction or telemetry data
+- media recordings
+- anonymous or pseudonymised metrics
+
+> ℹ  being explicit about data categories supports transparency obligations under Articles 12–14 GDPR.
 
 ### Purpose of Processing
 
 State clearly:
 
-* research objectives
-* evaluation goals
-* operational or product-related uses
+- research objectives
+- evaluation goals
+- operational or product-related uses
+
+> ℹ  GDPR requires purposes to be specified and explicit (Article 5(1)(b)), which is why separating contexts is important.
 
 ### Roles and Responsibilities
 
 Identify:
 
-* data controller
-* data processors
-* collaborators or partners
+- data controller
+- data processors
+- collaborators or partners
+
+> ℹ  clarifying roles supports accountability and record-keeping obligations (Article 30 GDPR).
 
 ### Retention Strategy
 
 Decide in advance:
 
-* storage duration
-* anonymisation or deletion timeline
+- storage duration
+- anonymisation or deletion timeline
+
+> ℹ  defined retention aligns with the storage limitation principle (Article 5(1)(e)).
 
 ---
 
@@ -88,52 +100,64 @@ Decide in advance:
 
 Include:
 
-* study title
-* plain-language description
-* expected duration
-* contact information
+- study title
+- plain-language description
+- expected duration
+- contact information
+
+> ℹ  clear and accessible wording supports transparency requirements (Articles 12–14 GDPR).
 
 ### Data Collected
 
 List concrete categories such as:
 
-* profile information
-* interaction logs
-* questionnaires
-* recordings when applicable
+- profile information
+- interaction logs
+- questionnaires
+- recordings when applicable
+
+> ℹ  participants must understand what data is processed and why (Articles 13–14 GDPR).
 
 ### Storage and Security
 
 Describe safeguards clearly:
 
-* storage location
-* access restrictions
-* encryption or pseudonymisation
+- storage location
+- access restrictions
+- encryption or pseudonymisation
 
 A common best practice is to store consent records separately from research datasets.
+
+> ℹ  these practices reflect data protection by design and security obligations (Articles 25 and 32 GDPR).
 
 ### Data Sharing and Publication
 
 Clarify whether data will be shared with partners, used in publications, or released in anonymised form.
 
+> ℹ  transparency about recipients and transfers is required under Articles 13–14 GDPR.
+
 ### Participant Rights
 
 Participants should be informed that they may:
 
-* request access to their data
-* correct inaccuracies
-* request deletion
-* withdraw consent
+- request access to their data
+- correct inaccuracies
+- request deletion
+- withdraw consent
+
+> ℹ  these rights correspond to GDPR Articles 15–22.
 
 ### Explicit Consent Statements
 
 Use modular checkboxes rather than a single approval line.
 
+> ℹ  granular consent helps meet conditions for valid consent under Article 7 GDPR.
+
 Examples:
 
-* I agree to participate in this study
-* I allow anonymised data to be used in research outputs
-* I agree to audio or video recording when applicable
+- I agree to participate in this study
+- I allow anonymised data to be used in research outputs
+- I agree to audio or video recording when applicable
 
 ---
 
@@ -141,32 +165,36 @@ Examples:
 
 Consent forms should clearly distinguish between research activities and business or operational data use.
 
+> ℹ  GDPR’s purpose-limitation principle (Article 5(1)(b)) requires that different processing contexts are clearly defined.
+
 ### Research Purposes
 
 Typical characteristics:
 
-* academic or educational research
-* pilot studies or evaluations
-* aggregated or anonymised publications
-* possible ethics review processes
+- academic or educational research
+- pilot studies or evaluations
+- aggregated or anonymised publications
+- possible ethics review processes
 
 Considerations:
 
-* prioritise anonymisation or pseudonymisation
-* clearly communicate scientific or educational intent
+- prioritise anonymisation or pseudonymisation
+- clearly communicate scientific or educational intent
+
+> ℹ  research activities may apply safeguards described in Article 89 GDPR.
 
 ### Business or Operational Purposes
 
 Examples include:
 
-* product improvement
-* analytics supporting platform operations
-* internal reporting or commercial development
+- product improvement
+- analytics supporting platform operations
+- internal reporting or commercial development
 
 Considerations:
 
-* avoid framing operational analytics as research
-* be transparent about commercial context
+- avoid framing operational analytics as research
+- be transparent about commercial context
 
 If both purposes apply, describe them separately and explain how data flows between contexts.
 
@@ -174,11 +202,13 @@ If both purposes apply, describe them separately and explain how data flows betw
 
 ## 6. Practical Design Considerations
 
-* Keep forms readable and avoid excessive legal jargon.
-* Provide a short summary at the top.
-* Minimise identifiable data when possible.
-* Plan withdrawal workflows before data collection starts.
-* Maintain consistent terminology across documents.
+- Keep forms readable and avoid excessive legal jargon while remaining transparent.
+- Provide a short summary at the top to support informed consent.
+- Minimise identifiable data when possible.
+- Plan withdrawal workflows before data collection starts.
+- Maintain consistent terminology across documents.
+
+> ℹ  these practices reflect transparency (Articles 12–14), data minimisation (Article 5), and consent withdrawal requirements (Article 7 GDPR).
 
 ---
 
@@ -190,15 +220,26 @@ If both purposes apply, describe them separately and explain how data flows betw
 4. Store consent separately from datasets
 5. Document retention timelines
 
+> ℹ  separating consent and operational data supports privacy-by-design principles (Article 25 GDPR).
+
 ---
 
 ## 8. EU Regulations and Useful Resources
 
-* GDPR Overview: [https://gdpr.eu/](https://gdpr.eu/)
-* European Commission Data Protection Portal: [https://commission.europa.eu/law/law-topic/data-protection_en](https://commission.europa.eu/law/law-topic/data-protection_en)
-* European Data Protection Board Guidelines: [https://edpb.europa.eu/](https://edpb.europa.eu/)
+- GDPR Overview: [https://gdpr.eu/](https://gdpr.eu/)
+- European Commission Data Protection Portal: [https://commission.europa.eu/law/law-topic/data-protection\_en](https://commission.europa.eu/law/law-topic/data-protection_en)
+- European Data Protection Board Guidelines: [https://edpb.europa.eu/](https://edpb.europa.eu/)
 
-Complement these resources with institutional guidance whenever available.
+Relevant GDPR references when designing consent and governance processes include:
+
+- Article 5 – Principles of processing
+- Article 6 – Lawfulness of processing
+- Article 7 – Conditions for consent
+- Articles 12–14 – Transparency and information
+- Article 25 – Data protection by design and by default
+- Article 32 – Security of processing
+- Article 35 – Data Protection Impact Assessments
+- Article 89 – Safeguards for research purposes
 
 ---
 
@@ -235,27 +276,32 @@ Access, correction, deletion, withdrawal
 
 Below is a simplified example illustrating how a short consent section could look in practice.
 
-
-> # Participant Consent – Interactive XR Session
-> 
-> ## Study Description
+> ## Participant Consent – Interactive XR Session
+>
+> ### Study Description
+>
 > You are invited to take part in a 20-minute interactive session designed to evaluate user experience in an immersive learning environment.
-> 
-> ## Data Collected
+>
+> ### Data Collected
+>
 > - anonymised interaction logs
 > - optional questionnaire responses
 > - video recording of the session (optional)
-> 
-> ## Purpose
+>
+> ### Purpose
+>
 > Data will be used for educational research and to improve the platform’s usability.
-> 
-> ## Storage and Retention
+>
+> ### Storage and Retention
+>
 > Data is stored on EU-based institutional servers and retained for 24 months before anonymisation.
-> 
-> ## Participant Rights
+>
+> ### Participant Rights
+>
 > You may request access, correction, or deletion of your data at any time by contacting the research team.
-> 
-> ## Consent
+>
+> ### Consent
+>
 > ☐ I agree to participate<br>
 > ☐ I allow anonymised data to be used in research publications<br>
 > ☐ I agree to optional video recording
@@ -267,3 +313,4 @@ Below is a simplified example illustrating how a short consent section could loo
 This template is intended as a starting framework rather than a final legal document. Adapt wording and structure according to institutional policies, national legislation, and ethics committee requirements.
 
 A consistent governance structure helps make research safer, clearer, and more respectful for everyone involved.
+
