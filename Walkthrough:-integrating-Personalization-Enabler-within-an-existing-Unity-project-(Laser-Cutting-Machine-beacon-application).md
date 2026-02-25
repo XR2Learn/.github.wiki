@@ -1,10 +1,8 @@
-# _**Page under construction**_
-
 **Target audience**: XR / Software developers
 
 _Prerequisite: Please check beforehand how to set up the Personalization Tool on your machine [repository](https://github.com/XR2Learn/Personalization-Tool) and documentation._
 
-We describe here a step-by-step approach of integrating the Personalization Tool into an existing 2019.4.40f1 Unity application using Interact and SteamVR. As the tools don’t interfere with each other, you can also follow these steps even if you don’t have Interact in your project.
+We describe here a step-by-step approach for integrating the Personalization Tool into an existing 2019.4.40f1 Unity application using Interact and SteamVR. As the tools don’t interfere with each other, you can also follow these steps even if you don’t have Interact in your project.
 
 ## Personalization Tool Setup
 
@@ -31,7 +29,7 @@ This is needed or else Docker will mount the configuration.json file as a folder
 
 You must then, using the docker-compose.yml of the Personalization Tool Repo, compose up the “dashboard” image. (Because of its dependencies, it will construct the Redis and personalization images)
 
-Next, using the corresponding Docker command, compose up the docker-compose.yml of the Personalization Inference Tools Repo. This will allow you to compose up the rest of the docker-compose.yml of the Personalization Tool Repo. Namely, the Inference Tool.
+Then compose up the docker-compose.yml of the Personalization Inference Tools Repo. This will allow you to compose up the rest of the docker-compose.yml of the Personalization Tool Repo. Namely, the Inference Tool.
 
 Stop all containers and relaunch the personalization-tool container.
 
@@ -44,12 +42,11 @@ To setup your project, you must install the pub/sub message protocol implementat
 
 To do that, first, add the package NuGet for Unity: [https://github.com/GlitchEnzo/NuGetForUnity](https://github.com/GlitchEnzo/NuGetForUnity) 
 
-Using this package, you must install “NRedisStack”.
+Using this package, install “NRedisStack”.
 
 If after the installation, Unity is throwing errors about dlls that do not match the expected version and cannot be loaded, you must uncheck “Assembly Version Validation” In Project Settings -> Player -> Other Settings -> Configuration.
 
-Congratulations, your project is set up! Next is establishing communication!
-
+Congratulations, your project is set up!
 
 
 ## Communication Setup
@@ -58,7 +55,7 @@ Congratulations, your project is set up! Next is establishing communication!
 
 The Personalization Tool doesn’t send continuously the emotional state of the user. It works via a system of activities.
 
-An activity is started at a given level of difficulty with the player’s level of expertise. Then it is ended by the software. To get a good estimation of the user state, an activity must be of at least 10 seconds, at the bare minimum.
+An activity is started at a given level of difficulty with the player’s level of expertise. Then it is ended by the software. To get a good estimation of the user state, an activity must be at least ~10 seconds long minimum.
 
 After computation, we receive from the “Personalization Tool” at which level of difficulty the next activity should be and a recap in percentages of the user emotional state between boredom, engagement and frustration (based on the flow theory).
 
