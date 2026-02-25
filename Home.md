@@ -26,14 +26,21 @@ This wiki provides practical, step-by-step guides on how to use the key features
 ### Enablers
 - [INTERACT plugin](https://github.com/XR2Learn/.github/wiki/INTERACT-plugin)
     - [Quick start with INTERACT](https://github.com/XR2Learn/.github/wiki/Quick-start-with-INTERACT)
-- [Personalization Enablers](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers)
-    - [Training Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools)
-    - [Inference Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Inference-Tools)
-    - [Personalization Tool](https://github.com/XR2Learn/.github/wiki/Personalization-Tool)
-    - [Personalization Dashboard](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Dashboard)
-    - [Command-Line Interface](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Command-Line-Interface-(CLI))
-    - [Personalization Components Template](https://github.com/XR2Learn/.github/wiki/Personalization-Components-Template)
-    - [Personalization Integration Template](https://github.com/XR2Learn/.github/wiki/Personalization-Integration-Template)
+- [Personalization Enablers - Getting Started](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Getting-Started)
+    - [Personalization Enablers Overview](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers-Overview)
+    - [User guide: Which personalization enablers do I need?](https://github.com/XR2Learn/.github/wiki/Which-personalization-enablers-do-I-need%3F)
+    - [Personalization Enablers](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers)
+        - [Training Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools)
+        - [Inference Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Inference-Tools)
+          - [Multimodal Synchronization](https://github.com/XR2Learn/.github/wiki/Multimodal-Synchronization)*
+        - [Personalization Tool](https://github.com/XR2Learn/.github/wiki/Personalization-Tool)
+        - [Command Line Interface (CLI)](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Command-Line-Interface-(CLI))
+        - [Personalization Dashboard](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Dashboard)
+        - [Configuration File](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Configuration-File)
+        - [Personalization Components Template](https://github.com/XR2Learn/.github/wiki/Personalization-Components-Template)
+        - [Personalization Integration Template](https://github.com/XR2Learn/.github/wiki/Personalization-Integration-Template)
+    - [Data Governance and Scientific Validity](https://github.com/XR2Learn/.github/wiki/Data-Governance-and-Scientific-Validity)
+
 
 <!-- -->
 
