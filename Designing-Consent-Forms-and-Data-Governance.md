@@ -1,0 +1,269 @@
+# Designing Consent Forms and Data Governance
+
+Target audience: Researchers and Educators, Product Teams and Platform Developers, Project Managers and Coordinators
+
+---
+
+## Table of Contents
+
+1. [Introduction](https://github.com/XR2Learn/.github/wiki/_new#1-introduction)
+2. [Why Consent and Data Governance Matter](https://github.com/XR2Learn/.github/wiki/_new#2-why-consent-and-data-governance-matter)
+3. [Before Writing a Consent Form](https://github.com/XR2Learn/.github/wiki/_new#3-before-writing-a-consent-form)
+4. [Recommended Consent Form Structure](https://github.com/XR2Learn/.github/wiki/_new#4-recommended-consent-form-structure)
+5. [Research vs Business Purposes](https://github.com/XR2Learn/.github/wiki/_new#5-research-vs-business-purposes)
+6. [Practical Design Considerations](https://github.com/XR2Learn/.github/wiki/_new#6-practical-design-considerations)
+7. [Suggested Governance Workflow](https://github.com/XR2Learn/.github/wiki/_new#7-suggested-governance-workflow)
+8. [EU Regulations and Useful Resources](https://github.com/XR2Learn/.github/wiki/_new#8-eu-regulations-and-useful-resources)
+9. [Minimal Starter Template](https://github.com/XR2Learn/.github/wiki/_new#9-minimal-starter-template)
+10. [Realistic Example](https://github.com/XR2Learn/.github/wiki/_new#10-realistic-example)
+11. [Final Notes](https://github.com/XR2Learn/.github/wiki/_new#11-final-notes)
+
+---
+
+## 1. Introduction
+
+This page provides a practical starting point for designing participant consent workflows and data-governance processes for research studies, educational pilots, XR environments, and digital products.
+
+The structure is intentionally general-purpose so that institutions, researchers, educators, and developers can reuse it across different contexts.
+
+⚠️ This page does not constitute legal advice. Always consult your institutional Data Protection Officer (DPO) or legal team when preparing official documents.
+
+---
+
+## 2. Why Consent and Data Governance Matter
+
+Activities involving human participants may include the collection of:
+
+* personal identifiers
+* behavioural or interaction data
+* survey responses
+* video or audio recordings
+* biometric or motion-related information
+
+Clear governance improves transparency, supports ethical practice, and helps align with EU regulations such as the GDPR.
+
+---
+
+## 3. Before Writing a Consent Form
+
+Clarify these elements before drafting any document.
+
+### Data Types
+
+Define precisely what will be collected:
+
+* personal data (name, email, demographics)
+* interaction or telemetry data
+* media recordings
+* anonymous or pseudonymised metrics
+
+### Purpose of Processing
+
+State clearly:
+
+* research objectives
+* evaluation goals
+* operational or product-related uses
+
+### Roles and Responsibilities
+
+Identify:
+
+* data controller
+* data processors
+* collaborators or partners
+
+### Retention Strategy
+
+Decide in advance:
+
+* storage duration
+* anonymisation or deletion timeline
+
+---
+
+## 4. Recommended Consent Form Structure
+
+### Study Overview
+
+Include:
+
+* study title
+* plain-language description
+* expected duration
+* contact information
+
+### Data Collected
+
+List concrete categories such as:
+
+* profile information
+* interaction logs
+* questionnaires
+* recordings when applicable
+
+### Storage and Security
+
+Describe safeguards clearly:
+
+* storage location
+* access restrictions
+* encryption or pseudonymisation
+
+A common best practice is to store consent records separately from research datasets.
+
+### Data Sharing and Publication
+
+Clarify whether data will be shared with partners, used in publications, or released in anonymised form.
+
+### Participant Rights
+
+Participants should be informed that they may:
+
+* request access to their data
+* correct inaccuracies
+* request deletion
+* withdraw consent
+
+### Explicit Consent Statements
+
+Use modular checkboxes rather than a single approval line.
+
+Examples:
+
+* I agree to participate in this study
+* I allow anonymised data to be used in research outputs
+* I agree to audio or video recording when applicable
+
+---
+
+## 5. Research vs Business Purposes
+
+Consent forms should clearly distinguish between research activities and business or operational data use.
+
+### Research Purposes
+
+Typical characteristics:
+
+* academic or educational research
+* pilot studies or evaluations
+* aggregated or anonymised publications
+* possible ethics review processes
+
+Considerations:
+
+* prioritise anonymisation or pseudonymisation
+* clearly communicate scientific or educational intent
+
+### Business or Operational Purposes
+
+Examples include:
+
+* product improvement
+* analytics supporting platform operations
+* internal reporting or commercial development
+
+Considerations:
+
+* avoid framing operational analytics as research
+* be transparent about commercial context
+
+If both purposes apply, describe them separately and explain how data flows between contexts.
+
+---
+
+## 6. Practical Design Considerations
+
+* Keep forms readable and avoid excessive legal jargon.
+* Provide a short summary at the top.
+* Minimise identifiable data when possible.
+* Plan withdrawal workflows before data collection starts.
+* Maintain consistent terminology across documents.
+
+---
+
+## 7. Suggested Governance Workflow
+
+1. Draft consent template
+2. Validate with ethics or legal review
+3. Pilot test internally
+4. Store consent separately from datasets
+5. Document retention timelines
+
+---
+
+## 8. EU Regulations and Useful Resources
+
+* GDPR Overview: [https://gdpr.eu/](https://gdpr.eu/)
+* European Commission Data Protection Portal: [https://commission.europa.eu/law/law-topic/data-protection_en](https://commission.europa.eu/law/law-topic/data-protection_en)
+* European Data Protection Board Guidelines: [https://edpb.europa.eu/](https://edpb.europa.eu/)
+
+Complement these resources with institutional guidance whenever available.
+
+---
+
+## 9. Minimal Starter Template
+
+```
+# Participant Consent Form
+
+## Study Description
+[Short explanation]
+
+## Data Collected
+[List]
+
+## Purpose
+[Research / evaluation / operational use]
+
+## Legal Basis
+Explicit informed consent (GDPR Art. 6(1)(a))
+
+## Storage and Retention
+[Where + duration]
+
+## Participant Rights
+Access, correction, deletion, withdrawal
+
+## Consent
+[Checkbox statements]
+```
+
+---
+
+## 10. Realistic Example
+
+Below is a simplified example illustrating how a short consent section could look in practice.
+
+
+> # Participant Consent – Interactive XR Session
+> 
+> ## Study Description
+> You are invited to take part in a 20-minute interactive session designed to evaluate user experience in an immersive learning environment.
+> 
+> ## Data Collected
+> - anonymised interaction logs
+> - optional questionnaire responses
+> - video recording of the session (optional)
+> 
+> ## Purpose
+> Data will be used for educational research and to improve the platform’s usability.
+> 
+> ## Storage and Retention
+> Data is stored on EU-based institutional servers and retained for 24 months before anonymisation.
+> 
+> ## Participant Rights
+> You may request access, correction, or deletion of your data at any time by contacting the research team.
+> 
+> ## Consent
+> ☐ I agree to participate<br>
+> ☐ I allow anonymised data to be used in research publications<br>
+> ☐ I agree to optional video recording
+
+---
+
+## 11. Final Notes
+
+This template is intended as a starting framework rather than a final legal document. Adapt wording and structure according to institutional policies, national legislation, and ethics committee requirements.
+
+A consistent governance structure helps make research safer, clearer, and more respectful for everyone involved.
