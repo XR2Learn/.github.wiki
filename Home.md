@@ -39,7 +39,7 @@ This wiki provides practical, step-by-step guides on how to use the key features
         - [Configuration File](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Configuration-File)
         - [Personalization Components Template](https://github.com/XR2Learn/.github/wiki/Personalization-Components-Template)
         - [Personalization Integration Template](https://github.com/XR2Learn/.github/wiki/Personalization-Integration-Template)
-    - [Data Governance and Scientific Validity](https://github.com/XR2Learn/.github/wiki/Data-Governance-and-Scientific-Validity)
+    - [Scientific Validity](https://github.com/XR2Learn/.github/wiki/Scientific-Validity)
 
 
 <!-- -->
