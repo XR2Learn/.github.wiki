@@ -1,4 +1,4 @@
-# Data Governance and Scientific Validity
+# Scientific Validity
 
 Target audience: researchers, XR designers, developers, data scientists, project managers
 
