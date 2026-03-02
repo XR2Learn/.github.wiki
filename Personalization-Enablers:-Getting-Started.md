@@ -60,7 +60,8 @@ Then navigate to:
 - [Inference Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Inference-Tools)  
 - [Personalization Tool](https://github.com/XR2Learn/.github/wiki/Personalization-Tool)  
 - [Command Line Interface (CLI)](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Command-Line-Interface-(CLI))  
-- [Personalization Dashboard](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Dashboard)  
+- [Personalization Dashboard](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Dashboard)
+- [Integration walkthrough within an existing Unity project](https://github.com/XR2Learn/.github/wiki/Walkthrough:-integrating-Personalization-Enabler-within-an-existing-Unity-project-(Laser-Cutting-Machine-beacon-application))  
 
 ---
 
