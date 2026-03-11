@@ -279,3 +279,8 @@ The StartConfirmationCanvas was modified to add buttons so the user can input hi
 The InteractableEnv was modified to remove the display todolist and display hints buttons.
 
 <img width="508" height="573" alt="image" src="https://github.com/user-attachments/assets/ad51a986-c160-4b9c-847a-17ee293f3a09" />
+
+
+### Result in video
+
+Check the result of this integration on [our YouTube channel](https://www.youtube.com/watch?v=bxfDsLbgBHg).
