@@ -15,13 +15,16 @@ The Beacon Application "Laser Cutting Machine" is a sandbox application that dem
 Executable: the built application requires a VR-Ready PC on Windows with SteamVR installed, up-to-date drivers, and a PC VR headset.
 Unity Project: this Beacon Application project requires Unity the 3D engine, and the Enabler "INTERACT" as a plugin to Unity.
 
-### HARDWARE Prerequisites
+## HARDWARE Prerequisites
 A fairly recent VR-ready laptop or desktop computer running Windows 10/11
 A Meta Quest 2 VR headset and its Touch controllers
 (if any other SteamVR compatible headset is used, please disregard each step about Oculus / Meta specific installations)
 An Oculus Link cable (or any compatible USB-C cable with enough bandwidth).
 
-### SOFTWARE Prerequisites
+## Sources
+Sources are available at the [Laser Cutting Machine project repository](https://github.com/XR2Learn/beaconapp-laser-cutting-machine).
+
+## SOFTWARE Prerequisites
 Install SteamVR. An offline version (which doesn’t require a Steam account) is proposed.
 For Meta headsets: install the Oculus Application, and connect with your Oculus / Meta account. The same account should be used on the computer AND on the VR headset.
 ROOM SPACE : if possible have a free space of 4x4 m². Less is possible, but less comfortable.
