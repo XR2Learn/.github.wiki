@@ -1,6 +1,4 @@
-## XR2Learn Navigation
-
-### The XR2Learn Platform
+#### The XR2Learn Platform
 
 * [XR2Learn Platform Overview](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Platform)
 * [Tutorial: Authenticating with XR2Learn](https://github.com/XR2Learn/.github/wiki/Authenticating-with-XR2Learn)
@@ -9,13 +7,13 @@
 * [Community Forum](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Community-Forum)
 * [Tutorial: Learning Graph Tool](https://github.com/XR2Learn/.github/wiki/The-Learning-Graph-Tool)
 
-### Education & Research
+#### Education & Research
 
 * [Educational Framework](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Educational-Framework)
 * [Designing Consent Forms and Data Governance](https://github.com/XR2Learn/.github/wiki/Designing-Consent-Forms-and-Data-Governance)
 * [Scientific Validity](https://github.com/XR2Learn/.github/wiki/Scientific-Validity)
 
-### Technical Enablers
+#### Technical Enablers
 
 * [INTERACT Plugin](https://github.com/XR2Learn/.github/wiki/INTERACT-plugin)
 * [Tutorial: Quick start with INTERACT](https://github.com/XR2Learn/.github/wiki/Quick-start-with-INTERACT)
@@ -34,13 +32,13 @@
   * [Personalization Components Template](https://github.com/XR2Learn/.github/wiki/Personalization-Components-Template)
   * [Personalization Integration Template](https://github.com/XR2Learn/.github/wiki/Personalization-Integration-Template)
 
-### Beacon Applications (Tutorials)
+#### Beacon Applications
 
 * [Laser Cutting Machine](https://github.com/XR2Learn/.github/wiki/laser-cutting-machine)
 * [V Lab](https://github.com/XR2Learn/.github/wiki/V%E2%80%90Lab-Beacon-Application)
 * [Industry Safety](https://github.com/XR2Learn/.github/wiki/Industry-Safety-Beacon-Application)
 
-### Technical Guides & Tutorials
+#### Technical Guides & Tutorials
 
 * [Tutorial: Using GitHub Issues](https://github.com/XR2Learn/.github/wiki/How-to-Use-GitHub-Issues)
 * [Tutorial: Web3 Wallet Setup](https://github.com/XR2Learn/.github/wiki/Web3-wallet-%E2%80%90-How%E2%80%90to)
