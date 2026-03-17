@@ -133,5 +133,8 @@ Where next_activity_level is an integer value (0, 1, or 2).
 
 ---
 
+## Relevant GitHub repository
+[XR2Learn Personalization Enablers - Personalization Integration Template](https://github.com/XR2Learn/Personalization-Integration-Template)
+
 ← [Back to Personalization Enablers Overview](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers)
 
