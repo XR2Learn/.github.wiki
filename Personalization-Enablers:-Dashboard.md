@@ -80,6 +80,9 @@ By supporting multiple integration stages, the dashboard facilitates a progressi
 - [Personalization Tool](https://github.com/XR2Learn/.github/wiki/Personalization-Tool)
 - [Command Line Interface (CLI)](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Command-Line-Interface-(CLI))
 
+## Relevant GitHub repository
+[XR2Learn Personalization Enablers - Personalization Dashboard](https://github.com/XR2Learn/Personalization-Tool)
+
 ---
 
 ← [Back to Personalization Enablers Overview](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers)
