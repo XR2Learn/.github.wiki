@@ -244,5 +244,8 @@ Developers can proceed by:
 
 > **Note:** All file paths, folder names, and configuration files are written using backticks to reflect their exact on-disk representation.
 
+## Relevant GitHub repository
+[XR2Learn Personalization Enablers - Training Tools](https://github.com/XR2Learn/Personalization-Enablers-Training-Tools)
+
 ---
 [Return to Personalization Enablers overview](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers)
