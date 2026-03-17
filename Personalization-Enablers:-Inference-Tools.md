@@ -28,3 +28,6 @@ A typical usage scenario involves loading multiple pre-trained emotion recogniti
 - [Training Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools)
 - [Command Line Interface (CLI)](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Command-Line-Interface-(CLI))
 - [Personalization Dashboard](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Dashboard)
+
+## Relevant GitHub repository
+[XR2Learn Personalization Enablers - Inference Tools](https://github.com/XR2Learn/Personalization-Enablers-Inference-Tools)
