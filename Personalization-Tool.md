@@ -34,3 +34,6 @@ The XR client listens to the personalization channel and applies the received re
 - [Personalization Enablers: Training Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools)
 - [Personalization Enablers: Inference Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Inference-Tools)
 - [Personalization Enablers: Command Line Interface (CLI)](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Command-Line-Interface-(CLI))
+
+## Relevant GitHub repository
+[XR2Learn Personalization Enablers - Personalization Tools](https://github.com/XR2Learn/Personalization-Tool)
