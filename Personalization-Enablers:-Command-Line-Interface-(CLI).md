@@ -39,3 +39,6 @@ The CLI orchestrates the execution of Training Tools, Inference Tools, and the P
 - [Personalization Enablers: Inference Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Inference-Tools)
 - [Personalization Tool](https://github.com/XR2Learn/.github/wiki/Personalization-Tool)
 - [Configuration File](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Configuration-File)
+
+## Relevant GitHub repository
+[XR2Learn Personalization Enablers - Personalization Enablers CLI](https://github.com/XR2Learn/Personalization-Enablers-CLI)
