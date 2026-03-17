@@ -51,6 +51,9 @@ After completing the prompts, the template generates a fully configured enabler 
 └── README.md
 ```
 
+## Relevant GitHub repository
+[XR2Learn Personalization Enablers - Personalization Components Template](https://github.com/XR2Learn/Personalization-Components-Template)
+
 ---
 ← [Back to Personalization Enablers Overview](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers)
 
