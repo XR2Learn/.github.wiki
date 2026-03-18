@@ -53,7 +53,6 @@ Guides, tools, and enablers for developers building and personalizing human-cent
   - [Personalization Enablers](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers)
     - [Training Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools)
     - [Inference Tools](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Inference-Tools)
-      - [Multimodal Synchronization](https://github.com/XR2Learn/.github/wiki/Multimodal-Synchronization)*
     - [Personalization Tool](https://github.com/XR2Learn/.github/wiki/Personalization-Tool)
     - [Command Line Interface (CLI)](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Command-Line-Interface-(CLI))
     - [Personalization Dashboard](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Dashboard)
