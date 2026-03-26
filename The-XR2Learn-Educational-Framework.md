@@ -5,9 +5,6 @@ A framework for integrating XR (AR/VR/MR) into teaching and learning, with pract
 For educators, instructional designers, trainers, and education professionals who want to use XR effectively in education.
 
 ## 3) Download link
-Here you can download the first version of the XR2Learn Educational Framework in pdf format: 
-[TASK3.3 XR2LEARN EducationalFramework v1.0.pdf](https://github.com/user-attachments/files/18445624/TASK3.3.XR2LEARN.EducationalFramework.v1.0.pdf)
-
 > **PDF:** [TASK3.3 XR2LEARN EducationalFramework v1.0.pdf](https://github.com/user-attachments/files/18445624/TASK3.3.XR2LEARN.EducationalFramework.v1.0.pdf)
 >  
 > Framework guide for educators and instructional designers covering XR foundations, key dimensions of XR in education, the XR2Learn instructional design model, learning design, content creation, pedagogy, VLE integration, accessibility, and an example lesson; estimated read time: ~30–45 minutes.
