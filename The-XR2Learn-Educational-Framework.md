@@ -10,11 +10,12 @@ For educators, instructional designers, trainers, and education professionals wh
 > Framework guide for educators and instructional designers covering XR foundations, key dimensions of XR in education, the XR2Learn instructional design model, learning design, content creation, pedagogy, VLE integration, accessibility, and an example lesson; estimated read time: ~30–45 minutes.
 
 
-The proposed Instructional Design Model, which is an important part of the XR2Learn Educational Framework, is listed below.
 
 # Proposed Instructional Design Model (The XR2Learn-ID model)
 
-
+> **About this section**
+>
+> The next part of this wiki page presents the **Instructional Design (ID) Model**, which is described as a core component of the wider **XR2Learn Educational Framework**.
 
 
 ## Description
