@@ -5,7 +5,7 @@ A framework for integrating XR (AR/VR/MR) into teaching and learning, with pract
 For educators, instructional designers, trainers, and education professionals who want to use XR effectively in education.
 
 ## 3) Download link
-> **PDF:** [TASK3.3 XR2LEARN EducationalFramework v1.0.pdf](https://github.com/user-attachments/files/18445624/TASK3.3.XR2LEARN.EducationalFramework.v1.0.pdf)
+> **PDF:** [TASK3.3 XR2Learn Educational Framework v1.0.pdf](https://github.com/user-attachments/files/18445624/TASK3.3.XR2LEARN.EducationalFramework.v1.0.pdf)
 >  
 > Framework guide for educators and instructional designers covering XR foundations, key dimensions of XR in education, the XR2Learn instructional design model, learning design, content creation, pedagogy, VLE integration, accessibility, and an example lesson; estimated read time: ~30–45 minutes.
 
@@ -52,7 +52,7 @@ Identifying the need for the development of a **hybrid ID model** [3] and follow
 
 The model is explained step by step in the following paragraph. (See figure 1)
 
-As part of the **XR2LEARN project**, to address the unique challenges that mixed realities introduce as a tool or medium in the educational process, and to exploit the possibilities such as the immersion it offers, we propose an extended version of the ASSURE model. This version is integrated with the **TPACK** framework: a model designed to help educators effectively integrate technology into their teaching.
+As part of the **XR2Learn project**, to address the unique challenges that mixed realities introduce as a tool or medium in the educational process, and to exploit the possibilities such as the immersion it offers, we propose an extended version of the ASSURE model. This version is integrated with the **TPACK** framework: a model designed to help educators effectively integrate technology into their teaching.
 
 
 <br><br>
