@@ -8,6 +8,11 @@ For educators, instructional designers, trainers, and education professionals wh
 Here you can download the first version of the XR2Learn Educational Framework in pdf format: 
 [TASK3.3 XR2LEARN EducationalFramework v1.0.pdf](https://github.com/user-attachments/files/18445624/TASK3.3.XR2LEARN.EducationalFramework.v1.0.pdf)
 
+> **PDF:** [TASK3.3 XR2LEARN EducationalFramework v1.0.pdf](https://github.com/user-attachments/files/18445624/TASK3.3.XR2LEARN.EducationalFramework.v1.0.pdf)
+>  
+> Framework guide for educators and instructional designers covering XR foundations, key dimensions of XR in education, the XR2Learn instructional design model, learning design, content creation, pedagogy, VLE integration, accessibility, and an example lesson; estimated read time: ~30–45 minutes.
+
+
 The proposed Instructional Design Model, which is an important part of the XR2Learn Educational Framework, is listed below.
 
 # Proposed Instructional Design Model (The XR2Learn-ID model)
