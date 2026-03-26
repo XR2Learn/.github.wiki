@@ -148,7 +148,7 @@ _Figure 1: XR2Learn-ID model_
 
 ## Example of a Lesson Using the XR2Learn-ID Framework
 
-Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework, designed for a high school science lesson on **Photosynthesis** using Virtual Reality (VR) as a central tool. This lesson applies immersive technology to enhance student understanding of complex biological processes. By leveraging VR, the lesson transforms a traditionally abstract concept into a tangible, interactive learning experience. Using the TASSURE-PACK framework, the lesson ensures that technology is not just a tool but an integral part of the learning process.
+Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework, designed for a high school science lesson on **Photosynthesis** using Virtual Reality (VR) as a central tool. This lesson applies immersive technology to enhance student understanding of complex biological processes. By leveraging VR, the lesson transforms a traditionally abstract concept into a tangible, interactive learning experience. Using the ASSURE + TPACK framework, the lesson ensures that technology is not just a tool but an integral part of the learning process.
 
 ### Lesson Title: Understanding Photosynthesis through Virtual Reality  
 **Subject:** Biology  
