@@ -1,10 +1,10 @@
-# 1) Purpose / Scope
+## 1) Purpose / Scope
 A framework for integrating XR (AR/VR/MR) into teaching and learning, with practical guidance for instructional design, implementation, and use across disciplines and learning modes.
 
-# 2) Who it’s for
+## 2) Who it’s for
 For educators, instructional designers, trainers, and education professionals who want to use XR effectively in education.
 
-# 3) Download link
+## 3) Download link
 Here you can download the first version of the XR2Learn Educational Framework in pdf format: 
 [TASK3.3 XR2LEARN EducationalFramework v1.0.pdf](https://github.com/user-attachments/files/18445624/TASK3.3.XR2LEARN.EducationalFramework.v1.0.pdf)
 
