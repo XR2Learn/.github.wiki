@@ -1,4 +1,10 @@
-The XR2Learn Educational Framework describes a comprehensive approach for integrating Extended Reality (XR) technologies such as Augmented Reality (AR), Virtual Reality (VR), and Mixed Reality (MR) into educational settings to enhance teaching and learning across various disciplines and learning modes. This framework, which was developed as part of the XR2Learn project funded by the European Union, provides educators with a methodology for effectively utilizing XR tools in education.
+1) Purpose / Scope
+A framework for integrating XR (AR/VR/MR) into teaching and learning, with practical guidance for instructional design, implementation, and use across disciplines and learning modes.
+
+2) Who it’s for
+For educators, instructional designers, trainers, and education professionals who want to use XR effectively in education.
+
+3) Download link
 Here you can download the first version of the XR2Learn Educational Framework in pdf format: 
 [TASK3.3 XR2LEARN EducationalFramework v1.0.pdf](https://github.com/user-attachments/files/18445624/TASK3.3.XR2LEARN.EducationalFramework.v1.0.pdf)
 
