@@ -40,7 +40,8 @@ When it comes to (immersive) technology, the importance of instructional design 
 Identifying the need for the development of a **hybrid ID model** [3] and following a systematic literature review (analyzed in more detail in the extended version of the XR2Learn Educational Framework), the XR2Learn consortium proposes an approach that combines the **ASSURE model** and the **TPACK framework** (Technological Pedagogical Content Knowledge Framework) [5], as described below.
 
 <br><br>
-## The ASSURE Model
+##The constituent tools on which the XR2Learn-ID Framework was based
+### The ASSURE Model
 
 **ASSURE** stands for:  
 - **A** - Analyze learners  
@@ -56,7 +57,7 @@ As part of the **XR2Learn project**, to address the unique challenges that mixed
 
 
 <br><br>
-## TPACK Framework in Each Step
+### TPACK Framework in Each Step
 
 **TPACK** is a framework designed to help educators integrate technology effectively into their teaching. Developed by [5], TPACK builds on the concept of **Pedagogical Content Knowledge (PCK)** [6] by adding **Technological Knowledge (TK)** into the mix.
 
