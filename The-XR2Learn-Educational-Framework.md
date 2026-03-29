@@ -30,7 +30,6 @@ More specifically, there is a difference between **Educational Framework** and *
 
 **Instructional Design (ID)** is the process of creating educational experiences in a systematic way to make learning more efficient and effective. It involves analyzing learners' (or users') needs, defining learning goals, and developing instructional materials and activities to meet those goals. ID is a systematic process based on educational theories and principles that help create effective learning experiences. According to the literature, ID includes the careful analysis of students' needs, the design and development of appropriate instructional materials, and the implementation and evaluation of these materials to achieve specific learning outcomes.
 
-
 The **ADDIE model** (Analysis, Design, Development, Implementation, and Evaluation) is one of the most recognized ID frameworks [1]. It helps educators in general, and instructional designers in particular, in generating courses/solutions according to the needs of their learners/users. The **ASSURE model** [4] is another instructional design framework that emphasizes analyzing learners, setting objectives, and selecting appropriate media and materials to create engaging, technology-enhanced lessons. It concludes with evaluating and revising the instruction to ensure objectives are met and improve future teaching. This model provides a more specific focus on integrating media and technology into lessons, making it ideal for modern, tech-enhanced classrooms. Additionally, ASSURE’s emphasis on learner participation encourages active engagement, which can lead to improved learning outcomes. It also supports an iterative process through its final "Evaluate and Revise" step, allowing instructors to continually assess and improve their instruction based on learner outcomes and feedback. This cycle ensures that lessons are refined over time, enhancing their effectiveness with each iteration.
 
 ### The role of technology in Instructional Design
@@ -40,7 +39,7 @@ When it comes to (immersive) technology, the importance of instructional design 
 Identifying the need for the development of a **hybrid ID model** [3] and following a systematic literature review (analyzed in more detail in the extended version of the XR2Learn Educational Framework), the XR2Learn consortium proposes an approach that combines the **ASSURE model** and the **TPACK framework** (Technological Pedagogical Content Knowledge Framework) [5], as described below.
 
 ## The constituent tools on which the XR2Learn-ID Framework was based
-### The ASSURE Model
+### A. The ASSURE model
 
 **ASSURE** stands for:  
 - **A** - Analyze learners  
@@ -54,7 +53,7 @@ The model is explained step by step in the following paragraph. (See figure 1)
 
 As part of the **XR2Learn project**, to address the unique challenges that mixed realities introduce as a tool or medium in the educational process, and to exploit the possibilities such as the immersion it offers, we propose an extended version of the ASSURE model. This version is integrated with the **TPACK** framework: a model designed to help educators effectively integrate technology into their teaching.
 <br><br>
-### TPACK Framework in each step
+### B. TPACK Framework in each step
 
 **TPACK** is a framework designed to help educators integrate technology effectively into their teaching. Developed by [5], TPACK builds on the concept of **Pedagogical Content Knowledge (PCK)** [6] by adding **Technological Knowledge (TK)** into the mix.
 
@@ -92,6 +91,14 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 - **Technological Knowledge (TK):** Understand how learners interact with VR or other immersive technologies. Assess their familiarity and skill level with these technologies.
 - **Pedagogical Knowledge (PK):** Explore how immersive experiences can deepen engagement with content and promote learning strategies.
 - **Content Knowledge (CK):** Analyze how the content can be best delivered through VR to ensure relevance and alignment with learning goals.
+
+> **TPACK Lens**
+>
+> **Technological Knowledge (TK):** Understand how learners interact with VR or other immersive technologies. Assess their familiarity and skill level with these technologies.
+>
+> **Pedagogical Knowledge (PK):** Explore how immersive experiences can deepen engagement with content and promote learning strategies.
+>
+> **Content Knowledge (CK):** Analyze how the content can be best delivered through VR to ensure relevance and alignment with learning goals.
 <br>
 
 **```✔️ S - State Standards and Objectives```**<br>
