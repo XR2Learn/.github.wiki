@@ -10,28 +10,11 @@ For educators, instructional designers, trainers, and education professionals wh
 > Framework guide for educators and instructional designers covering XR foundations, key dimensions of XR in education, the XR2Learn instructional design model, learning design, content creation, pedagogy, VLE integration, accessibility, and an example lesson; estimated read time: ~3–4 hours.
 
 
-<details>
-<summary><strong>Download materials</strong></summary>
-
-<br>
-
-Here you can download a template of the lesson plan for the **XR2Learn-ID model**:
-[LESSON PLAN.pdf](https://github.com/user-attachments/files/17461694/LESSON.PLAN.pdf).
-
-You can also download an example lesson plan titled **"Getting Familiar with Microscopy through Virtual Reality"**:
-[Example.pdf](https://github.com/user-attachments/files/21023705/Example.pdf).
-
-It is designed for a biology class and integrates **Virtual Reality (VR)** to teach students about microscopy.
-
-*License: These materials are shared under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license.*
-
-</details>
 
 
 
 # Proposed Instructional Design model (The XR2Learn-ID model)
 
-> [!NOTE]
 > **About this section**
 >
 > The next part of this wiki page presents the **Instructional Design (ID) Model**, which is described as a core component of the wider **XR2Learn Educational Framework**.
@@ -104,7 +87,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 - **Technological Readiness:** Access to VR equipment, comfort with VR technology.
 
 **Objective:** Conduct a thorough learner analysis that includes both traditional factors (learner background, prior knowledge, preferences) and their interaction with immersive technology.
-> [!NOTE]
+
 > **TPACK Lens**
 >
 > **Technological Knowledge (TK):** Understand how learners interact with VR or other immersive technologies. Assess their familiarity and skill level with these technologies.
@@ -116,7 +99,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 
 **```✔️ S - State Standards and Objectives```**<br>
 **Objective:** Establish clear learning objectives that integrate technology, pedagogy, and content, ensuring the seamless inclusion of immersive technologies like VR.
-> [!NOTE]
+
 > **TPACK Lens**
 >
 > **Pedagogical Content Knowledge (PCK):** Define how specific content will be taught using immersive technology to make it more accessible and engaging.
@@ -128,7 +111,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 
 **```✔️ S - Select Media and Materials```**<br>
 **Objective:** Choose media and materials (tools and content) that align with learning objectives while leveraging technology's full potential, particularly for immersive experiences.
-> [!NOTE]
+
 > **TPACK Lens**
 >
 > **Technological Knowledge (TK):** Select appropriate VR software or tools that support the content and are easy for learners to use.
@@ -138,7 +121,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 
 **```✔️ U - Utilize Media and Materials```**<br>
 **Objective:** Implement the selected technology and resources effectively, ensuring that they are fully integrated into the learning process.
-> [!NOTE]
+
 > **TPACK Lens**
 >
 > **Technological Content Knowledge (TCK):** Ensure that immersive technology effectively communicates content, such as using VR to visualize complex systems or historical events.
@@ -148,7 +131,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 
 **```✔️ R - Require Learner Participation```**<br>
 **Objective:** Engage learners through active participation, ensuring that technology facilitates meaningful interaction with content and peers.
-> [!NOTE]
+
 > **TPACK Lens**
 >
 > **Technological Pedagogical Knowledge (TPK):** Design activities that require learners to engage deeply with the technology and content. For example, students could explore a VR environment to solve real-world problems, enhancing their understanding of the content.
@@ -158,7 +141,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 
 **```✔️ E - Evaluate and Revise```**<br>
 **Objective:** Assess both learner outcomes and the effectiveness of the technology integration. Use this evaluation to revise and improve instructional design.
-> [!NOTE]
+
 > **TPACK Lens**
 >
 > **Technological Knowledge (TK):** Evaluate how well the chosen technology supported learning objectives and whether it enhanced learners’ understanding of the content.
@@ -171,7 +154,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 
 _Figure 1: XR2Learn-ID model_
 
-> [!NOTE]
+
 > **Download materials**
 >
 > Here you can download a template of the lesson plan for the **XR2Learn-ID model**:
