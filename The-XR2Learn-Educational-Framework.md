@@ -7,7 +7,7 @@ For educators, instructional designers, trainers, and education professionals wh
 ## 3) Download link
 > **PDF:** [TASK3.3 XR2Learn Educational Framework v1.0.pdf](https://github.com/user-attachments/files/18445624/TASK3.3.XR2LEARN.EducationalFramework.v1.0.pdf)
 >  
-> Framework guide for educators and instructional designers covering XR foundations, key dimensions of XR in education, the XR2Learn instructional design model, learning design, content creation, pedagogy, VLE integration, accessibility, and an example lesson; estimated read time: ~30–45 minutes.
+> Framework guide for educators and instructional designers covering XR foundations, key dimensions of XR in education, the XR2Learn instructional design model, learning design, content creation, pedagogy, VLE integration, accessibility, and an example lesson; estimated read time: ~3–4 hours.
 
 
 
