@@ -10,6 +10,24 @@ For educators, instructional designers, trainers, and education professionals wh
 > Framework guide for educators and instructional designers covering XR foundations, key dimensions of XR in education, the XR2Learn instructional design model, learning design, content creation, pedagogy, VLE integration, accessibility, and an example lesson; estimated read time: ~3–4 hours.
 
 
+<details>
+<summary><strong>Download materials</strong></summary>
+
+<br>
+
+Here you can download a template of the lesson plan for the **XR2Learn-ID model**:
+[LESSON PLAN.pdf](https://github.com/user-attachments/files/17461694/LESSON.PLAN.pdf).
+
+You can also download an example lesson plan titled **"Getting Familiar with Microscopy through Virtual Reality"**:
+[Example.pdf](https://github.com/user-attachments/files/21023705/Example.pdf).
+
+It is designed for a biology class and integrates **Virtual Reality (VR)** to teach students about microscopy.
+
+*License: These materials are shared under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license.*
+
+</details>
+
+
 
 # Proposed Instructional Design model (The XR2Learn-ID model)
 
