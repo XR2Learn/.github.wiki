@@ -11,7 +11,7 @@ For educators, instructional designers, trainers, and education professionals wh
 
 
 
-# Proposed Instructional Design Model (The XR2Learn-ID model)
+# Proposed Instructional Design model (The XR2Learn-ID model)
 
 > **About this section**
 >
@@ -33,7 +33,7 @@ More specifically, there is a difference between **Educational Framework** and *
 
 The **ADDIE model** (Analysis, Design, Development, Implementation, and Evaluation) is one of the most recognized ID frameworks [1]. It helps educators in general, and instructional designers in particular, in generating courses/solutions according to the needs of their learners/users. The **ASSURE model** [4] is another instructional design framework that emphasizes analyzing learners, setting objectives, and selecting appropriate media and materials to create engaging, technology-enhanced lessons. It concludes with evaluating and revising the instruction to ensure objectives are met and improve future teaching. This model provides a more specific focus on integrating media and technology into lessons, making it ideal for modern, tech-enhanced classrooms. Additionally, ASSURE’s emphasis on learner participation encourages active engagement, which can lead to improved learning outcomes. It also supports an iterative process through its final "Evaluate and Revise" step, allowing instructors to continually assess and improve their instruction based on learner outcomes and feedback. This cycle ensures that lessons are refined over time, enhancing their effectiveness with each iteration.
 
-### The Role of Technology in Instructional Design
+### The role of technology in Instructional Design
 
 When it comes to (immersive) technology, the importance of instructional design becomes even more significant because it helps to ensure that technology is not only seen and used as a mere means, but as a tool to enhance the learning experience. Up to now, literature is lacking an established and validated instructional design method that values technology as just described [2]. Hence, legacy models like ADDIE and ASSURE need to be appropriately redesigned to address the new dimensions in ID introduced by technological innovations that can be exploited in the context of technology-assisted learning.
 
@@ -55,7 +55,7 @@ The model is explained step by step in the following paragraph. (See figure 1)
 
 As part of the **XR2Learn project**, to address the unique challenges that mixed realities introduce as a tool or medium in the educational process, and to exploit the possibilities such as the immersion it offers, we propose an extended version of the ASSURE model. This version is integrated with the **TPACK** framework: a model designed to help educators effectively integrate technology into their teaching.
 <br><br>
-### TPACK Framework in Each Step
+### TPACK Framework in each step
 
 **TPACK** is a framework designed to help educators integrate technology effectively into their teaching. Developed by [5], TPACK builds on the concept of **Pedagogical Content Knowledge (PCK)** [6] by adding **Technological Knowledge (TK)** into the mix.
 
@@ -155,11 +155,11 @@ _Figure 1: XR2Learn-ID model_
 
 <br>
 
-## Example of a Lesson Using the XR2Learn-ID Framework
+## Example of a lesson using the XR2Learn-ID Framework
 
 Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework, designed for a high school science lesson on **Photosynthesis** using Virtual Reality (VR) as a central tool. This lesson applies immersive technology to enhance student understanding of complex biological processes. By leveraging VR, the lesson transforms a traditionally abstract concept into a tangible, interactive learning experience. Using the ASSURE + TPACK framework, the lesson ensures that technology is not just a tool but an integral part of the learning process.
 
-### Lesson Title: Understanding Photosynthesis through Virtual Reality  
+### Lesson Title: Understanding photosynthesis through Virtual Reality  
 **Subject:** Biology  
 **Grade Level:** High School (Grades 9-10)  
 **Duration:** 60 minutes  
@@ -169,7 +169,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 - Use VR technology to visualize and explore the internal structure of a chloroplast and how energy conversion occurs during photosynthesis.
 - Collaborate in a challenge-based activity that tests understanding of photosynthesis using an immersive simulation.
 
-**Technology Used:**
+**Technology used:**
 - Virtual Reality (VR) headsets.  
 - VR simulation software focused on cellular biology (e.g., Google Expeditions, The Body VR).  
 - Interactive whiteboard or screen to guide the class.  
@@ -178,12 +178,12 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 
 **```1. Analyze Learners (A – Analysis)```**<br>
 
-**Learner Profile:**  
+**Learner profile:**  
 - Most students are familiar with basic biology concepts but may struggle to visualize abstract cellular processes.  
 - Many are novice users of VR but have access to and comfort with basic technology.  
 - **Pre-assessment:** A quick quiz on prior knowledge of photosynthesis to gauge understanding.
 
-**TPACK Consideration:**  
+**TPACK consideration:**  
 - **Technological Knowledge (TK):** Students need guidance on using VR headsets and navigating the software.  
 - **Pedagogical Knowledge (PK):** Active learning and experiential strategies will help students explore complex processes.  
 - **Content Knowledge (CK):** Understanding the stages of photosynthesis, the function of chloroplasts, and chemical reactions involved.
@@ -226,7 +226,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 - **Group Activity (15 minutes):** Small groups complete a challenge-based task where they must "repair" the photosynthesis process using VR observations.  
 - **Class Discussion (10 minutes):** Students reflect on how VR helped them understand photosynthesis, consolidating key points on the interactive whiteboard.
 
-**TPACK Consideration:**  
+**TPACK consideration:**  
 - **TK:** VR headsets enhance tactile learning.  
 - **TPK:** VR simulation integrates into the teaching strategy, making learning interactive.  
 - **TCK:** Simulation shows molecular interactions in photosynthesis.
@@ -235,39 +235,31 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 
 **```5. Require Learner Participation (R – Implementation)```**<br>
 
-**Active Participation:**  
+**Active participation:**  
 - Each student engages with the VR simulation and participates in a group challenge.
 
-**Challenge-based Activity:**  
+**Challenge-based activity:**  
 - In the VR simulation, the "photosynthesis machine" has malfunctioned. Students must identify errors and fix the process, e.g., adding water molecules to the right places or fixing the Calvin cycle.
 
-**TPACK Consideration:**  
+**TPACK consideration:**  
 - **TPK:** Ensures that learners engage with content in an immersive, active way, using technology to solve problems.
 <br>
 
 
 **```6. Evaluate and Revise (E – Evaluation)```**<br>
 
-**Evaluation Method:**  
+**Evaluation method:**  
 - **Formative Assessment:** Monitor engagement during the VR experience and ask reflective questions.  
 - **Summative Assessment:** Quiz or reflection on the photosynthesis process, focusing on how technology enhanced understanding.
 
-**Revision Plan:**  
+**Revision plan:**  
 - Based on feedback and results, revise the VR-based lesson to improve clarity and engagement. Adjust the complexity of the simulation or group activity as needed.
 
-**TPACK Consideration:**  
+**TPACK consideration:**  
 - **TK:** Evaluate the effectiveness of the VR tool in supporting learning goals.  
 - **TPK:** Determine if the VR experience improved teaching methods and student engagement.  
 - **TCK:** Assess if VR helped students visualize and understand photosynthesis better than traditional methods.
 
----
-
-Here you can download a template of the lesson plan for XR2Learn-ID model: 
-[LESSON PLAN.pdf](https://github.com/user-attachments/files/17461694/LESSON.PLAN.pdf). You can also download an example lesson plan titled "Getting Familiar with Microscopy through Virtual Reality" ([Example.pdf](https://github.com/user-attachments/files/21023705/Example.pdf)). It is designed for a biology class and integrates Virtual Reality (VR) to teach students about microscopy.
-
-
-
----
 ## See also
 
 - [Catalogue](./Catalogue) — Browse individual XR2Learn learning resources and ecosystem components in one place.
