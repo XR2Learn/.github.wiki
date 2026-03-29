@@ -168,14 +168,6 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 
 
 
-**```✔️ U - Utilize Media and Materials```**<br>
-**Objective:** Implement the selected technology and resources effectively, ensuring that they are fully integrated into the learning process.
-
-> **TPACK Lens**
->
-> **Technological Content Knowledge (TCK):** Ensure that immersive technology effectively communicates content, such as using VR to visualize complex systems or historical events.
->
-> **Technological Pedagogical Knowledge (TPK):** Align technology use with pedagogical strategies—such as facilitating collaborative learning in virtual environments or providing interactive problem-solving tasks in simulations.
 <br>
 <details>
 <summary><strong>✔️ U - Utilize Media and Materials</strong></summary>
@@ -194,14 +186,6 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 
 
 
-**```✔️ R - Require Learner Participation```**<br>
-**Objective:** Engage learners through active participation, ensuring that technology facilitates meaningful interaction with content and peers.
-
-> **TPACK Lens**
->
-> **Technological Pedagogical Knowledge (TPK):** Design activities that require learners to engage deeply with the technology and content. For example, students could explore a VR environment to solve real-world problems, enhancing their understanding of the content.
->
-> **Pedagogical Content Knowledge (PCK):** Ensure that activities involving VR or immersive technology align with learning strategies that encourage higher-order thinking, collaboration, and engagement with the subject matter.
 <br>
 <details>
 <summary><strong>✔️ R - Require Learner Participation</strong></summary>
@@ -219,16 +203,6 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 </details>
 
 
-**```✔️ E - Evaluate and Revise```**<br>
-**Objective:** Assess both learner outcomes and the effectiveness of the technology integration. Use this evaluation to revise and improve instructional design.
-
-> **TPACK Lens**
->
-> **Technological Knowledge (TK):** Evaluate how well the chosen technology supported learning objectives and whether it enhanced learners’ understanding of the content.
->
-> **Technological Pedagogical Knowledge (TPK):** Assess how technology influenced teaching methods and whether it improved student engagement and participation.
->
-> **Technological Content Knowledge (TCK):** Determine whether the technology helped clarify and transform the learning of complex content.
 
 <details>
 <summary><strong>✔️ E - Evaluate and Revise</strong></summary>
