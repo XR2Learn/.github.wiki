@@ -125,8 +125,6 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 
 
 
-<br>
-
 <details>
 <summary><strong>✔️ S - State Standards and Objectives</strong></summary>
 
@@ -149,7 +147,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 
 
 
-<br>
+
 <details>
 <summary><strong>✔️ S - Select Media and Materials</strong></summary>
 
@@ -168,7 +166,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 
 
 
-<br>
+
 <details>
 <summary><strong>✔️ U - Utilize Media and Materials</strong></summary>
 
@@ -186,7 +184,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 
 
 
-<br>
+
 <details>
 <summary><strong>✔️ R - Require Learner Participation</strong></summary>
 
