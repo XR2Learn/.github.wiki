@@ -145,6 +145,27 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 > **Technological Content Knowledge (TCK):** Ensure that the technology chosen enhances the subject matter, making abstract concepts more tangible through immersion.
 <br>
 
+<details>
+<summary><strong>✔️ S - State Standards and Objectives</strong></summary>
+
+<br>
+
+**Objective:** Establish clear learning objectives that integrate technology, pedagogy, and content, ensuring the seamless inclusion of immersive technologies like VR.
+
+> **TPACK Lens**
+>
+> **Pedagogical Content Knowledge (PCK):** Define how specific content will be taught using immersive technology to make it more accessible and engaging.
+>
+> **Technological Pedagogical Knowledge (TPK):** Set objectives that ensure technology enriches the pedagogical strategies. For example, how VR can simulate real-world environments for experiential learning.
+>
+> **Technological Content Knowledge (TCK):** Ensure that the technology chosen enhances the subject matter, making abstract concepts more tangible through immersion.
+
+</details>
+
+
+
+
+
 **```✔️ S - Select Media and Materials```**<br>
 **Objective:** Choose media and materials (tools and content) that align with learning objectives while leveraging technology's full potential, particularly for immersive experiences.
 
@@ -154,6 +175,23 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 >
 > **Technological Pedagogical Knowledge (TPK):** Ensure that chosen technology fosters active learning strategies, such as interactive simulations or virtual field trips that promote deeper understanding.
 <br>
+<details>
+<summary><strong>✔️ S - Select Media and Materials</strong></summary>
+
+<br>
+
+**Objective:** Choose media and materials (tools and content) that align with learning objectives while leveraging technology's full potential, particularly for immersive experiences.
+
+> **TPACK Lens**
+>
+> **Technological Knowledge (TK):** Select appropriate VR software or tools that support the content and are easy for learners to use.
+>
+> **Technological Pedagogical Knowledge (TPK):** Ensure that chosen technology fosters active learning strategies, such as interactive simulations or virtual field trips that promote deeper understanding.
+
+</details>
+
+
+
 
 **```✔️ U - Utilize Media and Materials```**<br>
 **Objective:** Implement the selected technology and resources effectively, ensuring that they are fully integrated into the learning process.
@@ -164,6 +202,22 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 >
 > **Technological Pedagogical Knowledge (TPK):** Align technology use with pedagogical strategies—such as facilitating collaborative learning in virtual environments or providing interactive problem-solving tasks in simulations.
 <br>
+<details>
+<summary><strong>✔️ U - Utilize Media and Materials</strong></summary>
+
+<br>
+
+**Objective:** Implement the selected technology and resources effectively, ensuring that they are fully integrated into the learning process.
+
+> **TPACK Lens**
+>
+> **Technological Content Knowledge (TCK):** Ensure that immersive technology effectively communicates content, such as using VR to visualize complex systems or historical events.
+>
+> **Technological Pedagogical Knowledge (TPK):** Align technology use with pedagogical strategies—such as facilitating collaborative learning in virtual environments or providing interactive problem-solving tasks in simulations.
+
+</details>
+
+
 
 **```✔️ R - Require Learner Participation```**<br>
 **Objective:** Engage learners through active participation, ensuring that technology facilitates meaningful interaction with content and peers.
@@ -174,6 +228,21 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 >
 > **Pedagogical Content Knowledge (PCK):** Ensure that activities involving VR or immersive technology align with learning strategies that encourage higher-order thinking, collaboration, and engagement with the subject matter.
 <br>
+<details>
+<summary><strong>✔️ R - Require Learner Participation</strong></summary>
+
+<br>
+
+**Objective:** Engage learners through active participation, ensuring that technology facilitates meaningful interaction with content and peers.
+
+> **TPACK Lens**
+>
+> **Technological Pedagogical Knowledge (TPK):** Design activities that require learners to engage deeply with the technology and content. For example, students could explore a VR environment to solve real-world problems, enhancing their understanding of the content.
+>
+> **Pedagogical Content Knowledge (PCK):** Ensure that activities involving VR or immersive technology align with learning strategies that encourage higher-order thinking, collaboration, and engagement with the subject matter.
+
+</details>
+
 
 **```✔️ E - Evaluate and Revise```**<br>
 **Objective:** Assess both learner outcomes and the effectiveness of the technology integration. Use this evaluation to revise and improve instructional design.
@@ -185,6 +254,24 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 > **Technological Pedagogical Knowledge (TPK):** Assess how technology influenced teaching methods and whether it improved student engagement and participation.
 >
 > **Technological Content Knowledge (TCK):** Determine whether the technology helped clarify and transform the learning of complex content.
+
+<details>
+<summary><strong>✔️ E - Evaluate and Revise</strong></summary>
+
+<br>
+
+**Objective:** Assess both learner outcomes and the effectiveness of the technology integration. Use this evaluation to revise and improve instructional design.
+
+> **TPACK Lens**
+>
+> **Technological Knowledge (TK):** Evaluate how well the chosen technology supported learning objectives and whether it enhanced learners’ understanding of the content.
+>
+> **Technological Pedagogical Knowledge (TPK):** Assess how technology influenced teaching methods and whether it improved student engagement and participation.
+>
+> **Technological Content Knowledge (TCK):** Determine whether the technology helped clarify and transform the learning of complex content.
+
+</details>
+
 
 ![Figure 1 - XR2Learn-ID model](https://github.com/user-attachments/assets/1cce9159-7be0-4741-9860-5ee0a55852be)
 
