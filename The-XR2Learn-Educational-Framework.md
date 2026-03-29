@@ -258,7 +258,11 @@ Here you can download a template of the lesson plan for XR2Learn-ID model:
 
 
 ---
+## See also
 
+- [Catalogue](./Catalogue) — Browse individual XR2Learn learning resources and ecosystem components in one place.
+- [Learning Graph Tool](./Learning-Graph-Tool) — While the Catalogue is our library of individual learning resources, the Learning Graph Tool is your curriculum builder. It allows you to move beyond finding single assets and empowers you to design complete, outcome-oriented learning paths.
+- [Marketplace](./Marketplace) — Discover reusable assets, tools, and practical resources that support implementation across the XR2Learn ecosystem.
 
 ## References
 
