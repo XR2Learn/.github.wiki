@@ -163,6 +163,17 @@ _Figure 1: XR2Learn-ID model_
 > [Example.pdf](https://github.com/user-attachments/files/21023705/Example.pdf).
 > It is designed for a biology class and integrates **Virtual Reality (VR)** to teach students about microscopy.
 
+> **Download materials**
+>
+> Here you can download a template of the lesson plan for the **XR2Learn-ID model**:
+> [LESSON PLAN.pdf](https://github.com/user-attachments/files/17461694/LESSON.PLAN.pdf).
+>
+> You can also download an example lesson plan titled **"Getting Familiar with Microscopy through Virtual Reality"**:
+> [Example.pdf](https://github.com/user-attachments/files/21023705/Example.pdf).
+> It is designed for a biology class and integrates **Virtual Reality (VR)** to teach students about microscopy.
+>
+> *License/Disclaimer: These materials are shared for educational and non-commercial use. Please consult the project’s official license terms (e.g. CC BY-NC or applicable project license) before reuse or adaptation.*
+
 <br>
 
 ## Example of a lesson using the XR2Learn-ID Framework
