@@ -77,6 +77,16 @@ When these three knowledge areas fully integrate, they form the comprehensive **
 The integration of the **TPACK** framework into each step of the **ASSURE** model when Virtual Reality (VR) immersive/mixed technology is used involves considering **Technological Knowledge (TK)**, **Pedagogical Knowledge (PK)**, and **Content Knowledge (CK)** strategically.
 
 ### Steps of the XR2Learn-ID Framework
+## Mapping of XR2Learn-ID (ASSURE-based) Steps to TPACK Lenses
+
+| XR2Learn-ID Step | Purpose | TPACK Lens(es) | Application in the Framework |
+|---|---|---|---|
+| **A – Analyze Learners** | Examine learner characteristics, needs, and readiness for immersive learning | **TK, PK, CK** | **TK:** identifies learners’ familiarity with VR/XR tools. **PK:** considers how immersive learning can support engagement and learning processes. **CK:** examines how the content fits learner needs and can be meaningfully delivered through XR. |
+| **S – State Standards and Objectives** | Define clear objectives that integrate content, pedagogy, and technology | **PCK, TPK, TCK** | **PCK:** aligns content with appropriate teaching strategies. **TPK:** ensures objectives reflect meaningful pedagogical uses of XR. **TCK:** ensures the selected technology enhances understanding of the subject matter. |
+| **S – Select Media and Materials** | Choose appropriate tools, resources, and immersive materials | **TK, TPK** | **TK:** supports the selection of suitable XR tools and platforms. **TPK:** ensures that selected materials promote active and pedagogically sound learning experiences. |
+| **U – Utilize Media and Materials** | Integrate XR tools and materials effectively into instruction | **TCK, TPK** | **TCK:** focuses on how XR communicates and represents content. **TPK:** ensures that technology use supports the chosen instructional methods and learning activities. |
+| **R – Require Learner Participation** | Promote active and meaningful learner engagement | **TPK, PCK** | **TPK:** supports the design of immersive, interactive tasks. **PCK:** ensures participation activities promote higher-order thinking and meaningful engagement with the content. |
+| **E – Evaluate and Revise** | Assess learning outcomes and refine the instructional design | **TK, TPK, TCK** | **TK:** evaluates the usability and effectiveness of the technology. **TPK:** examines the pedagogical value of the technology integration. **TCK:** assesses whether XR improved understanding of the content. |
 
 **```✔️ A - Analyze Learners```**<br>
 The first step of the XR2Learn-ID model involves a detailed analysis of learners. This analysis includes examining student demographics such as their age and educational level, assessing their prior knowledge, technological proficiency, and determining their learning styles (visual, auditory, etc.). In addition, students are assessed on their access to and comfort in using VR equipment. This ensures that the Instructional Design (ID) is appropriate for their needs, facilitating an effective and engaging learning experience.
