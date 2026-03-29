@@ -17,6 +17,18 @@ For educators, instructional designers, trainers, and education professionals wh
 >
 > The next part of this wiki page presents the **Instructional Design (ID) Model**, which is described as a core component of the wider **XR2Learn Educational Framework**.
 
+> [!NOTE]
+> **Download materials**
+>
+> Here you can download a template of the lesson plan for the **XR2Learn-ID model**:
+> [LESSON PLAN.pdf](https://github.com/user-attachments/files/17461694/LESSON.PLAN.pdf).
+>
+> You can also download an example lesson plan titled **"Getting Familiar with Microscopy through Virtual Reality"**:
+> [Example.pdf](https://github.com/user-attachments/files/21023705/Example.pdf).
+> It is designed for a biology class and integrates **Virtual Reality (VR)** to teach students about microscopy.
+>
+> *License: These materials are shared under the [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) license.*
+
 
 ## Description
 
