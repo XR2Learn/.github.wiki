@@ -184,7 +184,7 @@ Here’s a sample lesson plan that follows the integrated XR2Learn-ID framework,
 **```2. State Standards and Objectives (S – Design)```**<br>
 
 **Standards:**  
-- Aligns with **Next Generation Science Standards (NGSS)**: HS-LS1-5.[HS-LS1-5: Molecules to Organisms: Structures and Processes](https://www.nextgenscience.org/pe/hs-ls1-5-molecules-organisms-structures-and-processes)
+- Aligns with **Next Generation Science Standards (NGSS)**: [HS-LS1-5: Molecules to Organisms: Structures and Processes](https://www.nextgenscience.org/pe/hs-ls1-5-molecules-organisms-structures-and-processes).
 
 **Learning Objectives:**  
 - **Pedagogical Content Knowledge (PCK):** Demonstrate understanding of photosynthesis by explaining how light, water, and carbon dioxide contribute to the process.  
