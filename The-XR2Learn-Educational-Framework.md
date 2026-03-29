@@ -77,8 +77,6 @@ When these three knowledge areas fully integrate, they form the comprehensive **
 The integration of the **TPACK** framework into each step of the **ASSURE** model when Virtual Reality (VR) immersive/mixed technology is used involves considering **Technological Knowledge (TK)**, **Pedagogical Knowledge (PK)**, and **Content Knowledge (CK)** strategically.
 
 ### Steps of the XR2Learn-ID Framework
-## Mapping of XR2Learn-ID (ASSURE-based) Steps to TPACK Lenses
-
 | XR2Learn-ID Step | Purpose | TPACK Lens(es) | Application in the Framework |
 |---|---|---|---|
 | **A – Analyze Learners** | Examine learner characteristics, needs, and readiness for immersive learning | **TK, PK, CK** | **TK:** identifies learners’ familiarity with VR/XR tools. **PK:** considers how immersive learning can support engagement and learning processes. **CK:** examines how the content fits learner needs and can be meaningfully delivered through XR. |
@@ -88,23 +86,6 @@ The integration of the **TPACK** framework into each step of the **ASSURE** mode
 | **R – Require Learner Participation** | Promote active and meaningful learner engagement | **TPK, PCK** | **TPK:** supports the design of immersive, interactive tasks. **PCK:** ensures participation activities promote higher-order thinking and meaningful engagement with the content. |
 | **E – Evaluate and Revise** | Assess learning outcomes and refine the instructional design | **TK, TPK, TCK** | **TK:** evaluates the usability and effectiveness of the technology. **TPK:** examines the pedagogical value of the technology integration. **TCK:** assesses whether XR improved understanding of the content. |
 
-**```✔️ A - Analyze Learners```**<br>
-The first step of the XR2Learn-ID model involves a detailed analysis of learners. This analysis includes examining student demographics such as their age and educational level, assessing their prior knowledge, technological proficiency, and determining their learning styles (visual, auditory, etc.). In addition, students are assessed on their access to and comfort in using VR equipment. This ensures that the Instructional Design (ID) is appropriate for their needs, facilitating an effective and engaging learning experience.
-
-- **Demographics:** Age, education level, VR experience.
-- **Prior Knowledge:** Subject matter knowledge, technological proficiency.
-- **Learning Styles:** Preferences for visual, auditory, kinaesthetic learning.
-- **Technological Readiness:** Access to VR equipment, comfort with VR technology.
-
-**Objective:** Conduct a thorough learner analysis that includes both traditional factors (learner background, prior knowledge, preferences) and their interaction with immersive technology.
-
-> **TPACK Lens**
->
-> **Technological Knowledge (TK):** Understand how learners interact with VR or other immersive technologies. Assess their familiarity and skill level with these technologies.
->
-> **Pedagogical Knowledge (PK):** Explore how immersive experiences can deepen engagement with content and promote learning strategies.
->
-> **Content Knowledge (CK):** Analyze how the content can be best delivered through VR to ensure relevance and alignment with learning goals.
 <br>
 
 <details>
@@ -143,16 +124,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 
 
 
-**```✔️ S - State Standards and Objectives```**<br>
-**Objective:** Establish clear learning objectives that integrate technology, pedagogy, and content, ensuring the seamless inclusion of immersive technologies like VR.
 
-> **TPACK Lens**
->
-> **Pedagogical Content Knowledge (PCK):** Define how specific content will be taught using immersive technology to make it more accessible and engaging.
->
-> **Technological Pedagogical Knowledge (TPK):** Set objectives that ensure technology enriches the pedagogical strategies. For example, how VR can simulate real-world environments for experiential learning.
->
-> **Technological Content Knowledge (TCK):** Ensure that the technology chosen enhances the subject matter, making abstract concepts more tangible through immersion.
 <br>
 
 <details>
@@ -176,14 +148,7 @@ The first step of the XR2Learn-ID model involves a detailed analysis of learners
 
 
 
-**```✔️ S - Select Media and Materials```**<br>
-**Objective:** Choose media and materials (tools and content) that align with learning objectives while leveraging technology's full potential, particularly for immersive experiences.
 
-> **TPACK Lens**
->
-> **Technological Knowledge (TK):** Select appropriate VR software or tools that support the content and are easy for learners to use.
->
-> **Technological Pedagogical Knowledge (TPK):** Ensure that chosen technology fosters active learning strategies, such as interactive simulations or virtual field trips that promote deeper understanding.
 <br>
 <details>
 <summary><strong>✔️ S - Select Media and Materials</strong></summary>
