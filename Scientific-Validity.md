@@ -101,6 +101,8 @@ This is a minimal scientific validity requirement.
 Data validation should not be postponed until the modelling phase.  
 Where possible, these diagnostics should be applied **early during data collection**, on pilot sessions or small data batches, to detect potential issues and adjust the protocol before large-scale data acquisition.
 
+A set of reusable diagnostic tools implementing the workflow below is available in the [Personalization Enablers — Experimental Pipeline](https://github.com/XR2Learn/Personalization-Enablers-Experimental-Pipeline) repository, using the WESAD and AKTIVES datasets as use cases.
+
 An iterative validation approach is recommended:
 
 1. Preprocess signals using a reproducible pipeline  
