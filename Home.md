@@ -64,6 +64,7 @@ Guides, tools, and enablers for developers building and personalizing human-cent
 
 - [Tutorial: How to Use GitHub Issues](https://github.com/XR2Learn/.github/wiki/How-to-Use-GitHub-Issues)
 - [Tutorial: Web3 Wallet Setup](https://github.com/XR2Learn/.github/wiki/Web3-wallet-%E2%80%90-How%E2%80%90to)
+- [Template Project: Data Collection Module](https://github.com/XR2Learn/.github/wiki/Template-Project:-Data-Collection-Module)
 
 ---
 
