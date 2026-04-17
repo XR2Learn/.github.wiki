@@ -10,6 +10,7 @@
 #### Education & Research
 
 * [Educational Framework](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Educational-Framework)
+  * [The Magic Xroom: Educational Framework Application](https://github.com/XR2Learn/.github/wiki/The-Magic-Xroom:-Educational-Framework-Application)
 * [Designing Consent Forms and Data Governance](https://github.com/XR2Learn/.github/wiki/Designing-Consent-Forms-and-Data-Governance)
 * [Scientific Validity](https://github.com/XR2Learn/.github/wiki/Scientific-Validity)
 
