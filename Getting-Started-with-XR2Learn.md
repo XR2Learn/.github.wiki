@@ -1,9 +1,7 @@
-
-***
-
 > **Target audience**: Beginner users
 
-***
+---
+
 # Getting Started with XR2Learn
 
 Welcome to XR2Learn, your central hub for discovering, sharing, and monetising Extended Reality (XR) content.   
