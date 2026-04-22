@@ -1,6 +1,6 @@
 ![XR2Learn logo](https://github.com/XR2Learn/.github/blob/main/images/XR2Learn%20logo.png)
 
-Target audience: New Users, Developers, Innovators
+> **Target audience**: New Users, Developers, Innovators
 
 ---
 
