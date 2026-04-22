@@ -1,6 +1,6 @@
 # Web3 wallet
 
-Target audience: New Users, Developers, Innovators
+> **Target Audience**: New Users, Developers, Innovators
 
 ---
 
