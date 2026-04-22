@@ -145,14 +145,14 @@ In this step, you will be able to get testnet funds that are required to perform
 
 #### Step 1: Copy your wallet address
  
-To get started, you will need to copy your account address from MetaMask (i.e. your public key). Open your MetaMask wallet and copy your address as depicted in figure 7.       
+To get started, you will need to copy your account address from MetaMask (i.e. your public key). Open your MetaMask wallet and copy your Ethereum or Polygon address which can be found in the top left corner of the wallet under "Account 1" as depicted in figure 11.       
 
-![image](https://github.com/XR2Learn/.github/assets/39601536/40db0efe-af4c-44e3-a89a-c7b0d663b76f)     
-*Figure 7 - MetaMask account address displayed in the wallet*      
+<img width="758" height="411" alt="image" src="https://github.com/user-attachments/assets/a94ca57c-079e-49c4-877b-2f81979b10cc" />     
+*Figure 11 - MetaMask account address displayed in the wallet*      
 
 #### Step 2: Use a testnet faucet
 
- In Table 1 you will find a list of sites that will allow you get access to testnet assets and they are called "faucets". Visiting these sites, you can paste your Ethereum or Polygon address which can be found in the top left corner of the wallet under "Account 1" and request to get funds. Usually, these services allow you to make requests once per day. However, the amount you get should be sufficient to interact within the XR2Learn Marketplace (_see also_: [The XR2Learn Marketplace](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Marketplace)).    
+ In Table 1 you will find a list of sites that will allow you get access to testnet assets and they are called "faucets". Visiting these sites, you can paste your Ethereum or Polygon address and request to get funds. Usually, these services allow you to make requests once per day. However, the amount you get should be sufficient to interact within the XR2Learn Marketplace (_see also_: [The XR2Learn Marketplace](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Marketplace)).    
  
 
 | Amoy (Polygon Testnet)                         | Sepolia (Ethereum Testnet                                         |
