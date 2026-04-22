@@ -85,7 +85,7 @@ The purpose of the current page is to allow you to QuickStart on your journey in
     * [Tutorial: Personalization Enablers: Getting Started](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Getting-Started)    
     * [Repo: Personalization Enablers CLI](http://github.com/XR2Learn/Personalization-Enablers-CLI)    
 
-    ➡️ Interested in educational aspects? Checkout the **Learning Graph** & **Educational Framework**
+    ➡️ Interested in educational aspects? Checkout the **Learning Path** & **Educational Framework**
     * [Tutorial: The Learning Path](https://github.com/XR2Learn/.github/wiki/The-Learning-Graph-Tool)    
     * [The Magic Xroom: Educational Framework Application](https://github.com/XR2Learn/.github/wiki/The-Magic-Xroom:-Educational-Framework-Application)    
 
