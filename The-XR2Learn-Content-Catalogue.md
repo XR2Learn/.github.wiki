@@ -1,6 +1,6 @@
 # Content Catalogue
 
-Target audience: Developers, Educational Designers, Innovators
+> **Target audience**: Developers, Educational Designers, Innovators
 
 ---
 
