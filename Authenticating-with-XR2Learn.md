@@ -1,6 +1,6 @@
 # XR2Learn credentials
 
-Target audience: New Users
+> **Target audience**: New Users
 
 ---
 
