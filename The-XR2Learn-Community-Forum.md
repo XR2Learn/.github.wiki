@@ -1,6 +1,6 @@
 # XR2Learn Community Forum
 
-Target audience: New Users, Developers, Education Designers
+> **Target audience**: New Users, Developers, Education Designers
 
 ---
 
