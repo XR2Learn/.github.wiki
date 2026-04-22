@@ -4,7 +4,7 @@
 
 ## Overview
 
-The Personalization Tool exploits the outputs of the Training and Inference Tools to provide personalization of XR scenarios for users interacting with educational applications. It acts as the **runtime layer** in the XR2Learn pipeline, adapting XR experiences in real time based on user states predicted by the enablers.
+The Personalization Tool exploits the outputs of the Training and Inference Tools to provide personalization of XR scenarios for users interacting with educational applications. It acts as the **runtime layer** in the XR2Learn pipeline, adapting XR experiences in real-time based on user states predicted by the enablers.
 
 The tool consumes predicted user emotions together with contextual information, such as user proficiency and activity difficulty (challenge level). Based on these inputs, it generates personalized recommendations on the appropriate activity level to support adaptive learning in XR environments.
 
