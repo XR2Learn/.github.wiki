@@ -31,7 +31,7 @@ The purpose of the current page is to allow you to QuickStart on your journey in
     * [Tutorial: Authenticating with XR2Learn](https://github.com/XR2Learn/.github/wiki/Authenticating-with-XR2Learn)
     * [The XR2Learn Platform](https://xr2learn-marketplace.eu/)
 
-- [ ] 🗺️ **Explore the platform**
+- [ ] 🗺️ **Explore the platform**    
     Get familiar with the main features and the available content.
     - Browse the content catalogue    
     - Explore available assets (XR, educational, software and more)    
@@ -41,7 +41,7 @@ The purpose of the current page is to allow you to QuickStart on your journey in
     * [Wiki: The Content Catalogue](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Content-Catalogue)   
     * [Wiki: The Marketplace](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Marketplace)    
 
-- [ ] 🔐 **(Optional) Set up your Web3 wallet** 
+- [ ] 🔐 **(Optional) Set up your Web3 wallet**    
     Unlock the NFT capabilities provided by the XR2Learn marketplace such as ownership and monetisation.    
     - Connect or create a wallet    
     - Understand how NFTs are used in XR2Learn    
@@ -51,7 +51,7 @@ The purpose of the current page is to allow you to QuickStart on your journey in
     * [Wiki: Unlocking Value Through NFTs](https://github.com/XR2Learn/.github/wiki/Unlocking-Value-in-Extended-Reality:-How-NFTs-Revolutionise-the-XR2Learn-Ecosystem)    
     * [The XR2Learn Marketplace](https://xr2learn-marketplace.eu/marketplace)
 
-- [ ] 🌐 **Engage with the community**
+- [ ] 🌐 **Engage with the community**    
     Connect with other users and contributors    
     - Explore the XR2Learn community forum    
     - Say hi! Introduce yourself to the community
@@ -61,7 +61,7 @@ The purpose of the current page is to allow you to QuickStart on your journey in
     * [The XR2Learn Forum](https://forum.xr2learn-marketplace.eu/)    
     * [Wiki: The XR2Learn Community](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Community-Forum)
 
-- [ ] ❓ **Find help when you need it**
+- [ ] ❓ **Find help when you need it**    
     Know where to go for guidance and support    
     - Browse documentation and guides    
     - Check FAQs or support resources
@@ -72,7 +72,7 @@ The purpose of the current page is to allow you to QuickStart on your journey in
     * [XR2Learn Demo Videos](https://www.youtube.com/watch?v=olxAlag3-S4&list=PLEQ16mGm1uxedTUCGdtL-fA_wt8mcHf2J&pp=0gcJCbcEOCosWNin)    
     * [Community: Discussions on Technical Aspects](https://forum.xr2learn-marketplace.eu/c/offer-assistance-with-xr-technology-troubleshootin/11)
 
-- [ ] 🧠 **Use advanced tools**
+- [ ] 🧠 **Use advanced tools**    
     Explore additional XR2Learn capabilities    
    - Discover enablers and supporting tools    
    - Use the Learning Graph Tool    
