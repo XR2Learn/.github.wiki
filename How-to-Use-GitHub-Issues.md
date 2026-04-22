@@ -1,6 +1,6 @@
 # How to Use GitHub Issues
 
-Target audience: New Users, Education Designers, Innovators
+> **Target Audience**: New Users, Education Designers, Innovators
 
 ---
 
