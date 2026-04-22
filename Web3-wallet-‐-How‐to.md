@@ -147,7 +147,8 @@ In this step, you will be able to get testnet funds that are required to perform
  
 To get started, you will need to copy your account address from MetaMask (i.e. your public key). Open your MetaMask wallet and copy your Ethereum or Polygon address which can be found in the top left corner of the wallet under "Account 1" as depicted in figure 11.       
 
-<img width="758" height="411" alt="image" src="https://github.com/user-attachments/assets/a94ca57c-079e-49c4-877b-2f81979b10cc" />     
+<img width="758" height="411" alt="image" src="https://github.com/user-attachments/assets/a94ca57c-079e-49c4-877b-2f81979b10cc" />    
+    
 *Figure 11 - MetaMask account address displayed in the wallet*      
 
 #### Step 2: Use a testnet faucet
