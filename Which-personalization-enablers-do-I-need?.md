@@ -1,6 +1,6 @@
 # Which personalization enablers do I need?
 
-Target audience: educators, XR designers, researchers, project managers, and non-technical partners.
+> **Target audience**: educators, XR designers, researchers, project managers, and non-technical partners.
 
 ---
 
