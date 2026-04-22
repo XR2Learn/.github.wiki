@@ -1,4 +1,4 @@
-**Target Audience:** XR Educators & Trainers | Instructional Designers | Developers
+> **Target Audience**: XR Educators & Trainers,  Instructional Designers, Developers
 
 ---
 
