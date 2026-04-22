@@ -1,6 +1,6 @@
 # Personalization Enablers – Overview
 
-Target audience: technical and non-technical users
+> **Target audience**: technical and non-technical users
 
 ---
 
