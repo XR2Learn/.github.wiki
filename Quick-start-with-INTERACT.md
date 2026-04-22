@@ -1,4 +1,4 @@
-**Target audience**: XR / Software developers / Technical Educators
+> **Target audience**: XR, Software developers, Technical Educators
 
 ## Prerequisites
 
