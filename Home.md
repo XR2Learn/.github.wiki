@@ -1,6 +1,6 @@
-# Welcome to the **XR2Learn** Wiki
+ # Welcome to the **XR2Learn** Wiki
 
-**Target Audience:** New Users, Developers, Educational Designers
+> **Target Audience:** New Users, Developers, Educational Designers
 
 ---
 
@@ -8,7 +8,8 @@ Welcome to the **XR2Learn** Wiki, your companion to the [XR2Learn](https://xr2le
 
 For more information about the platform's broader context, vision, and goals, please visit our official website: [XR2Learn](https://xr2learn.eu/).
 
----
+> [!TIP]
+> For a quick overview, core concepts, and initial instructions, please refer to the [Getting Started with XR2Learn](https://github.com/XR2Learn/.github/wiki/Getting-Started-with-XR2Learn) page.
 
 ## The XR2Learn Platform
 
@@ -27,16 +28,18 @@ Start here to understand the core features of the platform and how to navigate o
 
 Resources for educational designers, researchers, and project stakeholders focused on pedagogy, ethics, and project outputs.
 
-- **Conceptual Frameworks & Guidelines**
-  - [The Educational Framework](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Educational-Framework)
-    - [The Magic Xroom: Educational Framework Application](https://github.com/XR2Learn/.github/wiki/The-Magic-Xroom:-Educational-Framework-Application)
-  - [Designing Consent Forms and Data Governance](https://github.com/XR2Learn/.github/wiki/Designing-Consent-Forms-and-Data-Governance)
-  - [Scientific Validity](https://github.com/XR2Learn/.github/wiki/Scientific-Validity)
+**Conceptual Frameworks & Guidelines**
 
-- **Project Outputs & Media**
-  - [Publications](https://xr2learn.eu/resources/)
-  - [Project Deliverables](https://xr2learn.eu/resources/)
-  - [Watch our YouTube Videos](https://www.youtube.com/@XR2Learn)
+- [The Educational Framework](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Educational-Framework)
+  - [The Magic Xroom: Educational Framework Application](https://github.com/XR2Learn/.github/wiki/The-Magic-Xroom:-Educational-Framework-Application)
+- [Designing Consent Forms and Data Governance](https://github.com/XR2Learn/.github/wiki/Designing-Consent-Forms-and-Data-Governance)
+- [Scientific Validity](https://github.com/XR2Learn/.github/wiki/Scientific-Validity)
+
+**Project Outputs & Media**
+
+- [Publications](https://xr2learn.eu/resources/)
+- [Project Deliverables](https://xr2learn.eu/resources/)
+- [Watch our YouTube Videos](https://www.youtube.com/@XR2Learn)
 
 ---
 
@@ -46,8 +49,13 @@ Guides, tools, and enablers for developers building and personalizing human-cent
 
 ### Enablers
 
+**INTERACT**
+
 - [INTERACT plugin](https://github.com/XR2Learn/.github/wiki/INTERACT-plugin)
   - [Tutorial: Quick start with INTERACT](https://github.com/XR2Learn/.github/wiki/Quick-start-with-INTERACT)
+
+**Personalization**
+
 - [Tutorial: Getting Started with Personalization Enablers](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Getting-Started)
   - [Personalization Enablers Overview](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers-Overview)
   - [User Guide & Tutorial: Which personalization enablers do I need?](https://github.com/XR2Learn/.github/wiki/Which-personalization-enablers-do-I-need%3F)
@@ -61,7 +69,7 @@ Guides, tools, and enablers for developers building and personalizing human-cent
     - [Personalization Components Template](https://github.com/XR2Learn/.github/wiki/Personalization-Components-Template)
     - [Personalization Integration Template](https://github.com/XR2Learn/.github/wiki/Personalization-Integration-Template)
 
-### Technical Guides & Tutorials
+### Additional Technical Guides & Tutorials
 
 - [Tutorial: How to Use GitHub Issues](https://github.com/XR2Learn/.github/wiki/How-to-Use-GitHub-Issues)
 - [Tutorial: Web3 Wallet Setup](https://github.com/XR2Learn/.github/wiki/Web3-wallet-%E2%80%90-How%E2%80%90to)
@@ -90,4 +98,4 @@ If you run into any issues or need assistance while working with **XR2Learn**, t
 
 ## Start Exploring
 
-To get the most out of **XR2Learn**, check out our [repositories](https://github.com/orgs/XR2Learn/repositories) and keep an eye on [our official site](https://xr2learn.eu/). Thank you for being part of the community, let's create the future of education with immersive XR technologies!
+To get the most out of **XR2Learn**, check out our [repositories](https://github.com/orgs/XR2Learn/repositories) and keep an eye on [our official site](https://xr2learn.eu/). Thank you for being part of the community, let's create the future of education with immersive XR technologies! 
