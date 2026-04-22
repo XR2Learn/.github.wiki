@@ -1,6 +1,6 @@
 # Unlocking Value in Extended Reality: How NFTs Revolutionise the XR2Learn Ecosystem
 
-Target audience: XR Developers, Educational Institutions, Instructional Designers, Digital Content Creators, Learners & Training Professionals
+> **Target Audience**: XR Developers, Educational Institutions, Instructional Designers, Digital Content Creators, Learners & Training Professionals
 
 ---
 
