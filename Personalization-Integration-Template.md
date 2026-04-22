@@ -1,8 +1,6 @@
-Target audience: software developers
-
+> **Target Audience**: software developers
 
 ---
-
 
 ## Overview
 
