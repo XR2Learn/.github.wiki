@@ -1,6 +1,6 @@
 # Personalization Enablers: Training Tools
 
-Target audience: software developers
+> **Target Audience**: software developers
 
 -----
 
