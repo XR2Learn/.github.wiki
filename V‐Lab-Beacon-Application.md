@@ -1,6 +1,6 @@
 # Introduction
 
-Target audience: Developers, Education Designers
+> **Target Audience**: Developers, Education Designers
 
 ---
 
