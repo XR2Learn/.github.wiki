@@ -205,7 +205,7 @@ This distinction prevents misattribution of failure to modelling rather than dat
 
 ## Scientific contribution
 
-XR2Learn contributes:
+XR2Learn provides:
 
 - A reproducible preprocessing and evaluation pipeline  
 - A structured diagnostic framework for label reliability  
