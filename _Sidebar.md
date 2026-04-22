@@ -1,3 +1,5 @@
+[Getting Started with XR2Learn](https://github.com/XR2Learn/.github/wiki/Getting-Started-with-XR2Learn)
+
 #### The XR2Learn Platform
 
 * [XR2Learn Platform Overview](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Platform)
