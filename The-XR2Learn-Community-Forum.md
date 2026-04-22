@@ -13,11 +13,11 @@ To join the forum and start discussions you must either create an account or log
 ## Create an account
 ![image](https://github.com/XR2Learn/.github/assets/39601536/ca6914e7-083b-4e84-87c2-c5071f699521)<br>
 *Figure 2 Sign-Up Page*<br><br>
-To sign-up, press on the sign-up button at the top right of the screen. This action should open up the relevant form where you can insert your details and create your account. Afterwards, you should receive an email to verify your account. Following the email instructions should successfully activate your account. 
+To sign-up, press on the "Sign Up" button at the top right of the screen. This action should open up the relevant form where you can insert your details and create your account. Afterwards, you should receive an email to verify your account. Following the email instructions should successfully activate your account. 
 You can login with your new credentials and start interacting with other XR2Learn members. 
 
 ## Sign in with XR2Learn
-To simplify the process, we offer the option to sign-in with your XR2Learn credentials. Pressing on the relevant option either through the "Sign-up" or "Log in" button, should redirect you to the XR2Learn Authentication System. For relevant information visit [the Authentication Wiki Page]().
+To simplify the process, we offer the option to sign-in with your XR2Learn credentials. Pressing on the relevant option either through the "Sign up" or "Log In" button, should redirect you to the XR2Learn Authentication System. For relevant information visit [the Authentication Wiki Page]().
 After successful login, you should be redirected back to the forum. 
 
 ## Discover the forum
