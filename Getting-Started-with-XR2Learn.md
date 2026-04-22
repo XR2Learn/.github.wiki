@@ -1,7 +1,7 @@
 
 ***
 
-Target audience: Beginner users
+> **Target audience**: Beginner users
 
 ***
 # Getting Started with XR2Learn
