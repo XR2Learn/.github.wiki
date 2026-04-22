@@ -55,43 +55,89 @@ For the next step open the extension to proceed with the account creation and th
 
 
 ### Configuration
-Opening the extension you should be greeted by the "Let's get started page". To proceed you should click on the checkbox to agree with the Terms of use of MetaMask and press the button "Create a new wallet".    
+Following the successful installment of the MetaMask browser extension, the following page should open automatically.    
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/d0481baa-131f-4c13-858b-d9d2fd6155b1" />      
+*Figure 3 - MetaMask greeting page*        
 
-![image](https://github.com/XR2Learn/.github/assets/39601536/f1cddc9c-f6f4-4f4d-9b5b-3a2981621dc9)   
+If you already have an existing MetaMask wallet you may go ahead and import it. However, the present tutorial focuses on creating and configuring new wallets.     
+To proceed you should click on the "Create a new wallet" button.    
 
-*Figure 3 - MetaMask "Let's get started" page*    
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/51778ded-cd44-4bf1-a4fa-db93af848ad5" />    
 
-Afterwards you are prompted to choose the level of security you prefer for your wallet. Choosing the most secure option will add an extra step in the process but it will enable you to recover your wallet through setting up a Secret Recovery Phrase that consists of a series of random words. You should save the Secret Recovery Phrase through a method of your choosing, and after verifying it you should have successfully created your wallet.     
+*Figure 4 - MetaMask registration options*    
 
-![image](https://github.com/XR2Learn/.github/assets/39601536/42a63526-76c0-411b-8e82-c1e8fba6e5fa)   
+MetaMask provides the option to register using your Google or Apple account, or using a **Secret Recovery Phrase**. You may proceed with any of the available methods. The present tutorial will present the last option, using a Secret Recovery Phrase.    
 
-*Figure 4 - Successful wallet creation*    
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/9f6f5693-d83a-40e3-8dc0-70a188ec095c" />     
+  
+*Figure 5 - MetaMask password*    
+
+Following this option you will be prompted to create a new password. 
+>[!NOTE]
+>Please note that the password you are setting will be set only for the specific device and browser you are currently using. Additionally, losing this password will mean that you are going to lose the access to this MetaMask instance. Learn more about the MetaMask passwords and safety practices at [the MetaMask website](https://support.metamask.io/configure/wallet/passwords-and-metamask/)    
+
+Completing the necessary fields, and checking the required box you may now select "Create password" to proceed to the next step of creating your wallet.    
+
+**Secret Recovery Phrase**    
+MetaMask uses the option to create a wallet using a Secret Recovery Phrase which is the path we have currently selected. A Secret Recovery Phrase, also called a seed phrase or mnemonic, is a set of words that lets you access and control your crypto wallet. The Secret Recovery Phrase gives access to your entire wallet. Anyone who know the phrase may access your funds, confirm transaction and change information. Caution is necessary to save this phrase permanently and securely.
+
+>[!CAUTION]
+>**Critical Security Notice**    
+>The Secret Recovery Phrase cannot be restored; if lost, you will lose access to your wallet and its assets forever. If stolen, anyone with the phrase will have full control over your funds. You are the sole party responsible for the secure storage and management of your Secret Recovery Phrase. Please be advised:    
+>* No Third-Party Access: Neither XR2Learn nor MetaMask has access to your phrase or the ability to reset it.
+>* Zero Liability: Under no circumstances shall XR2Learn or MetaMask be held liable for any loss of funds, unauthorized access, or accidental deletion resulting from improper phrase management.
+>* Irreversibility: Blockchain transactions are final. There is no recourse for assets lost due to a compromised or misplaced recovery phrase.    
+>
+>You alone hold the responsibility for your digital security. Store your phrase offline and never share it with anyone.
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/7bf4aacf-15c9-444b-a33c-723494ef56e7" />    
+
+*Figure 6 - Save your Secret Recovery Phrase*    
+Press "Tap to reveal" and save the secret recovery phrase in a secure way. When ready press "Continue" and then confirm the Secret Recovery Phrase as instructed by MetaMask.    
+You should see a success message confirming you have created your wallet. Pressing "Done" you will be redirected to your new and empty main wallet page.
+
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/22768145-c489-4184-940a-6d1993630aac" /> 
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/93848130-5d45-4cfb-b676-576d882a11ec" />
+   
+
+*Figure 7 - Successful wallet creation*    
     
-
-
+    
+    
 #### XR2Learn blockchain networks   
 
 XR2Learn supports two blockchain networks, [Ethereum](https://ethereum.org/en/what-is-ethereum/) and [Polygon](https://docs.polygon.technology/pos/).  Ethereum is the most decentralised blockchain network with the largest user-base, so it can be a good choice for those who want  their assets to have the biggest reach, but it is accompanied by rather large costs. Polygon on other hand, is a network based on Ethereum that improved the aspects of speed and cost, so it is more accessible cost-wise.    
 
 In XR2Learn the choice is yours according to the needs of your project. In the following subsections you will learn how to configure Ethereum and Polygon in your new wallet.     
 
-**Note:** Within the scope of the project we don't use the mainnets of these networks but chains that behave exactly like the main networks but do not relate real costs and are used to test the functionality, these are called **testnets**. Therefore, the assets you may acquire in the following section do not hold real value, but you can use them to have access to the full extend of XR2Learn's functionalities.
+>[!NOTE] 
+>Within the scope of the project we don't use the mainnets of these networks but chains that behave exactly like the main networks but do not relate real costs and are used to test the functionality, these are called **testnets**. Therefore, the assets you may acquire in the following section do not hold real value, but you can use them to have access to the full extend of XR2Learn's functionalities.
 
 ##### Setting Up   
 
-Opening MetaMask, you should see your account information. By default, the wallet is connected to the Ethereum Mainnet. For the next step, we will configure the test network of Polygon called **Amoy**. First, on the top left of the wallet, click to expand the list of networks, as pointed out in the following figure.      
+Opening MetaMask, you should see your account information. By default, the wallet provides immediate access to a series of networks including the Ethereum Mainnet and the Polygon Mainnet.    
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/aa116ee0-5fe2-419d-9d9e-ee406afb437a" />    
+   
+*Figure 8 - MetaMask Default Networks*    
 
-![image](https://github.com/XR2Learn/.github/assets/39601536/a56a47d7-e6a1-4192-b238-e5282185a59d)   
+For the next step, we will need to configure the wallet to display the test networks. Specifically, the testnet of Polygon called **Amoy** and of Ethereum called **Sepolia**. First, on the top right of the wallet, click to expand the options icon. Then, press the "Networks" option to manage the networks displayed.    
 
-_Figure 5 - Opening the networks overview in Metamask_     
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/ec1461d7-562d-44ae-98a2-b99aab05900f" /> 
+<img width="500" alt="image" src="https://github.com/user-attachments/assets/458d431a-7271-4ef7-afff-20ef23dac2f9" />     
 
-Then, toggle "Show test networks" to enable it and press on the "Add network" button.       
+_Figure 9 - Opening the networks overview in Metamask_    
 
-![image](https://github.com/XR2Learn/.github/assets/39601536/caf9fb8c-3730-40a4-aaed-526e825f97a3)   
+Scrolling down on the "Manage networks" window, at the bottom you will see the "Show test networks" toggle. You will need to enable it to see the already set-up and available test networks. Enabling it you will be able to see the "Sepolia" network in the list.    
 
-_Figure 6 - Selecting a network_
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/d0072437-0228-451e-b943-fb45debaf522" />    
+   
+*Figure 10 - MetaMask Tetsnet List*    
 
-The test networks (Sepolia and Amoy) will be automatically added to your network by creating an NFT in the XR2Learn marketplace. No further configuration steps are needed at this stage. 
+
+To configure Amoy there are two options:
+1. Press on the "Add custom network" button. And adding the details of the network as required. You may find the details [here](https://chainlist.org/chain/80002?testnets=true)
+2. Automatically add the network by creating an NFT in the XR2Learn Marketplace.      
+  
 
 ### Getting funds
 
@@ -106,10 +152,10 @@ To get started, you will need to copy your account address from MetaMask (i.e. y
 
 #### Step 2: Use a testnet faucet
 
- In Table 1 you will find a list of sites that will allow you get access to testnet assets and they are called "faucets". Visiting these sites, you can paste your account address and request to get funds. Usually, these services allow you to make requests once per day. However, the amount you get should be sufficient to interact within the XR2Learn Marketplace (_see also_: [The XR2Learn Marketplace](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Marketplace)).    
+ In Table 1 you will find a list of sites that will allow you get access to testnet assets and they are called "faucets". Visiting these sites, you can paste your Ethereum or Polygon address which can be found in the top left corner of the wallet under "Account 1" and request to get funds. Usually, these services allow you to make requests once per day. However, the amount you get should be sufficient to interact within the XR2Learn Marketplace (_see also_: [The XR2Learn Marketplace](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Marketplace)).    
  
 
-| Amoy                                           | Sepolia                                                           |
+| Amoy (Polygon Testnet)                         | Sepolia (Ethereum Testnet                                         |
 |------------------------------------------------|-------------------------------------------------------------------|
 | https://faucet.polygon.technology/             | https://cloud.google.com/application/web3/faucet/ethereum/sepolia |
 | https://faucet.stakepool.dev.br/amoy           | https://sepolia-faucet.pk910.de/                                  |
