@@ -1,6 +1,6 @@
 # The Learning Graph Tool
 
-Target audience: Education Designers, Developers, Content Creators
+> **Target audience**: Education Designers, Developers, Content Creators
 
 ---
 
