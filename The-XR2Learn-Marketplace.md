@@ -1,6 +1,6 @@
 # Marketplace
 
-Target audience: Developers, Education Designers, Innovators
+> **Target audience**: Developers, Education Designers, Innovators
 
 ---
 
