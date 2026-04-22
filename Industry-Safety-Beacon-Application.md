@@ -1,6 +1,6 @@
 # Industry Safety Application
 
-Target audience: Developers
+> **Target Audience**: Developers
 
 ---
 
