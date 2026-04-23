@@ -85,10 +85,14 @@ A new window will pop-up prompting you to fill information step-by-step and crea
 ![image](https://github.com/user-attachments/assets/cfa51fa0-e7cd-4cee-8538-242711e8b6c0) <br>
  
 2. **Distribution:** Afterwards your prompted to select the method of distribution. Either free or as an NFT by selecting the appropriate checkbox.  If you select "free" then skip directly to step 4. If you choose NFT then you will prompted to select as well the blockchain network to distribute your content (this action requires a connected Web3 wallet). The supported networks are Ethereum and Polygon. <br> <br>
-![image](https://github.com/user-attachments/assets/b8a3589d-ae84-46a5-b0c9-b347467b2ae0) <br> 
-![image](https://github.com/user-attachments/assets/bdd35b5b-0029-422e-a723-880c518f1df0) <br><br>
-_Notice:_<br>
-In case it is your first time creating an NFT in the XR2Learn marketplace, upon choosing the blockchain network you will be requested to perform an additional transaction which implies that you allow the transfering (selling) of the NFTs you create in the XR2Learn Marketplace. This transaction is requested for security reasons. Without acceptance of this transaction you will not be able to sell your NFTs in the marketplace. **This transaction is only requested once per user (Web3 account) and per network.** <br>
+![image](https://github.com/user-attachments/assets/b8a3589d-ae84-46a5-b0c9-b347467b2ae0)    
+
+![image](https://github.com/user-attachments/assets/bdd35b5b-0029-422e-a723-880c518f1df0)    
+*Figure X - Pending caption*    
+   
+
+>[!NOTE]
+>In case it is your first time creating an NFT in the XR2Learn marketplace, upon choosing the blockchain network you will be requested to perform an additional transaction which implies that you allow the transfering (selling) of the NFTs you create in the XR2Learn Marketplace. >This transaction is requested for security reasons. Without acceptance of this transaction you will not be able to sell your NFTs in the marketplace. **This transaction is only requested once per user (Web3 account) and per network.**     
 
 
 
@@ -111,4 +115,5 @@ In case it is your first time creating an NFT in the XR2Learn marketplace, upon 
 
 ## Configuring the portfolio
 
-Visit the portfolio tab from the menu bar. Underneath the default avatar picture is an edit button that opens up a form to update your information and optionally add new one.  Specifically you can edit your first and last name, add a photo, a bio and link to a personal page (e.g. Linkedin profile).
+Visit the portfolio tab from the menu bar to view your personal portfolio. There you can present yourself or your company/team and showcase your work and collection. You can configure the portfolio enriching it with important information so others can learn about you and reach out.    
+On the left side is your personal card. There you can display a profile photo, a short bio and add links to your website, GitHub or GitLab and social media accounts. Next to your name is a settings button that opens up a form to update your information and optionally add new one.  Specifically you can edit your first and last name, add a photo, a bio and link to a personal page (e.g. Linkedin profile).
