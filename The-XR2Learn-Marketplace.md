@@ -55,16 +55,21 @@ Having bought the item you can visit the item's page and unlock special content 
 
 ### Add to cart
 
-You can press the "+" button to add an item to your cart. <br>
-_Notice:_<br>
-You can only add to cart items that belong to the same network. (Eg. Only Ethereum) In case you have added NFTs from one network the marketplace will disable buying items from the other network until the purchase is completed or the cart is clear. <br>
-After adding the items, open the cart through the cart button on the top right corner of the screen and press "Complete Purchase". MetaMask pop-up will open again prompting the acceptance or rejection of the transaction. <br> <br>
-![image](https://github.com/user-attachments/assets/7151edae-b602-4d6b-9839-8be87652a664) <br>
+You can press the "+" button to add an item to your cart.    
 
+>[!NOTE]
+>You can only add to cart items that belong to the same network. (Eg. Only Ethereum) In case you have added NFTs from one network the marketplace will disable buying items from the other network until the purchase is completed or the cart is clear.    
+
+After adding the items, open the cart through the cart button on the top right corner of the screen and press "Complete Purchase". MetaMask pop-up will open again prompting the acceptance or rejection of the transaction.    
+    
+
+![image](https://github.com/user-attachments/assets/7151edae-b602-4d6b-9839-8be87652a664)    
+    
 
 ## Creating an item
 
-To create a new item, from the marketplace page, press the "plus" button the bottom right corner of the page. ![image](https://github.com/user-attachments/assets/5b4eb0d2-2bf2-4d35-8aa4-6e3f9880e43d)) <br>
+To create a new item, from the marketplace page, press the "plus" button the bottom right corner of the page.(<img src="https://github.com/user-attachments/assets/5b4eb0d2-2bf2-4d35-8aa4-6e3f9880e43d" height="25">)    
+
 A new window will pop-up prompting you to fill information step-by-step and create the item.
 
 1. **Define the content:** For the first step you will need to add your content on the platform. Start by selecting the type of content you wish to upload from the supported types. Then depending on the type of the item you will be prompted to either upload it or add a link to it, and optionally add an image that will be displayed on the marketplace to represent the item. You can find more information on the supported items on the table below:
