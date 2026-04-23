@@ -92,12 +92,12 @@ In case it is your first time creating an NFT in the XR2Learn marketplace, upon 
 
 
 
-3. **NFT details:** For this step you will be required to insert the details of your NFT. Specifically. the title, the price in either ETHER or MATIC, the license from the predefined list of license, the amount and the optional field for Royalty. The fields are explained in the table below:<br>
+3. **NFT details:** For this step you will be required to insert the details of your NFT. Specifically. the title, the price in either ETHER or POL, the license from the predefined list of license, the amount and the optional field for Royalty. The fields are explained in the table below:<br>
 
 | Field | Description                                                                                                        |
 |----------|-----------------------------------------------------------------------------------------------------------------|
 | Name | The title of the NFT                                                                                                |
-| Price | It should be >0 and defined in ETHER or MATIC depending on the network (Ethereum, Polygon)                         |
+| Price | It should be >0 and defined in ETHER or POL depending on the network (Ethereum, Polygon)                         |
 | License | You may choose the IPR license you find most appropriate from the list. In MOOC items the license is predefined. |
 | Amount |  **1**: will create an NFT, **>=2** will create a limited edition with as many copies as the number you defined   |
 | Royalty | You can optionally define a percentage (0-99%) that will be sent to your wallet from every resale of your item.  |
