@@ -116,4 +116,16 @@ A new window will pop-up prompting you to fill information step-by-step and crea
 ## Configuring the portfolio
 
 Visit the portfolio tab from the menu bar to view your personal portfolio. There you can present yourself or your company/team and showcase your work and collection. You can configure the portfolio enriching it with important information so others can learn about you and reach out.    
-On the left side is your personal card. There you can display a profile photo, a short bio and add links to your website, GitHub or GitLab and social media accounts. Next to your name is a settings button that opens up a form to update your information and optionally add new one.  Specifically you can edit your first and last name, add a photo, a bio and link to a personal page (e.g. Linkedin profile).
+
+<img width="800" alt="User Portfolio" src="https://github.com/user-attachments/assets/2089faee-a7d2-4d09-b185-abe64b4f0972" />    
+   
+*Figure X - Caption*   
+
+On the left side is your personal card. There you can display a profile photo, a short bio and add links to your website, GitHub or GitLab and social media accounts. Next to your name is a settings button that opens up a form to update your information and optionally add new one.  Specifically you can edit your first and last name, add a photo, a bio and link to a personal page (e.g. Linkedin profile). See Figure X.   
+
+<img width="500" alt="Portfolio Form" src="https://github.com/user-attachments/assets/6f718342-b56a-49a7-a301-e2054833848a" />    
+
+*Figure X - Caption*    
+
+ 
+
