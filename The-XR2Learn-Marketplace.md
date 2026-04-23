@@ -147,7 +147,8 @@ This creates a lightweight matchmaking mechanism between demand (request creator
 
 ### How it works   
 
-**1. Create a Request  ** 
+**1. Create a Request**    
+
 
 <img width="400" alt="Requests form" src="https://github.com/user-attachments/assets/0e321d09-17aa-486f-978c-cb5119ab0cf3" />   
  
@@ -160,7 +161,8 @@ Users submit a listing including:
 * Content type (e.g., dataset, software, educational material)
 * Contact information    
 
-**2. Receive Applications  **  
+**2. Receive Applications**    
+ 
 
 <img width="800" alt="Requests listing page" src="https://github.com/user-attachments/assets/8883e03b-171b-4738-b461-517cb630a75f" />    
 
@@ -168,7 +170,7 @@ Users submit a listing including:
 
 Other users can browse requests and apply if they are capable of delivering the requested content.    
 
-**3. Review Applicants    **
+**3. Review Applicants**    
 
 The request owner can review applicants and assess who best fits their needs.    
 
@@ -176,7 +178,7 @@ Share Contact Details
 
 The owner selects one or more applicants and chooses to share their contact details.    
 
-**4. Direct Connection    **
+**4. Direct Connection**    
 
 Once contact is shared:    
 
