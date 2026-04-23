@@ -127,5 +127,67 @@ On the left side is your personal card. There you can display a profile photo, a
 
 *Figure X - Caption*    
 
- 
+## Requests
 
+The Requests feature extends the XR2Learn Marketplace beyond content discovery by enabling demand-driven collaboration.    
+
+While the marketplace allows users to explore and acquire existing XR assets (e.g., software, 3D models, datasets, and educational materials), the Requests tool supports cases where the desired content is not yet available.    
+
+<img width="800"alt="Requests main page" src="https://github.com/user-attachments/assets/60d647bd-10d0-4058-bd79-06c9b2f3659b" />    
+
+### What is it?
+
+The Requests tool allows users to:    
+
+* Publish a need or requirement (e.g., a dataset, XR application, 3D asset, or course)    
+* Describe their use case and expectations    
+* Invite other users in the ecosystem to apply as potential providers    
+
+This creates a lightweight matchmaking mechanism between demand (request creators) and supply (content creators or providers).    
+
+### How it works   
+
+**1. Create a Request  ** 
+
+<img width="400" alt="Requests form" src="https://github.com/user-attachments/assets/0e321d09-17aa-486f-978c-cb5119ab0cf3" />   
+ 
+*Figure X - Caption*
+
+Users submit a listing including:    
+
+* Title
+* Description of the need
+* Content type (e.g., dataset, software, educational material)
+* Contact information    
+
+**2. Receive Applications  **  
+
+<img width="800" alt="Requests listing page" src="https://github.com/user-attachments/assets/8883e03b-171b-4738-b461-517cb630a75f" />    
+
+*Figure X - Caption*    
+
+Other users can browse requests and apply if they are capable of delivering the requested content.    
+
+**3. Review Applicants    **
+
+The request owner can review applicants and assess who best fits their needs.    
+
+Share Contact Details    
+
+The owner selects one or more applicants and chooses to share their contact details.    
+
+**4. Direct Connection    **
+
+Once contact is shared:    
+
+*The applicant receives an automated email notification
+*The two parties can connect directly and continue the collaboration outside the platform
+
+### When to use Requests   
+
+Use this feature when:   
+
+* You cannot find what you need in the marketplace
+* You want custom-built XR content
+* You are looking for collaborators or providers
+* You want to initiate a new project or idea
