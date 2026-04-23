@@ -163,7 +163,8 @@ To get started, you will need to copy your account address from MetaMask (i.e. y
 
 *Table 1 - Faucets for the XR2Learn testnets*
 
-
+>[!TIP]
+> To see the amount of testnet funds in your MetaMask wallet, open the top right corner options button > Settings > Developer tools, and enable the option "Show conversion on test networks".
 
 
 
