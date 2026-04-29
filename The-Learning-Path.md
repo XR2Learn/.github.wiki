@@ -23,6 +23,16 @@ This tool is primarily designed for:
 *   **Instructional Designers & Curriculum Developers**: Who are tasked with building effective and reusable training programs for corporate or academic settings.
 *   **Content Creators**: Who want to see how their materials can be integrated into broader educational contexts and increase their visibility within the XR2Learn ecosystem.
 
+
+## 3. How the Learning Path Works
+The Learning Path allows users to design structured educational programs by connecting **topics**, **outcomes** and **learning materials**.
+
+### 3.1 Learning Topic
+The **Learning Topic** defines the overall subject of the learning path. Example "Safety in Assembly Line Operations".
+It also includes metadata such as:
+* **Thematic Field** (e.g., Industry, Healthcare, Education)
+* **Level) (Beginner, intermediate, Advanced)
+
 ## 3. How to Create a Learning Path: A Step-by-Step Guide
 TBU
 The tool uses a simple, three-stage wizard to guide you through the creation process.
