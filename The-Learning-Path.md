@@ -100,6 +100,15 @@ This allows educators to design a progressive learning experience that gradually
 
 +++ 
 
+### Step 5: Save and Publish the Learning Path
+Once the learning path structure is complete, users can submit the form to save it.
+
+The learning path becomes available within the XR2Learn platform, where it can be:
+* Viewed
+* Edited
+* Shared with the XR2Learn community
+
+
 
 OLD ....
 ## 3. How to Create a Learning Path: A Step-by-Step Guide
