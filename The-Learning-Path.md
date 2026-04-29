@@ -21,7 +21,7 @@ This tool is primarily designed for:
 
 *   **Educators & Teachers**: Who want to create structured lesson plans or courses for their students using high-quality XR content.
 *   **Instructional Designers & Curriculum Developers**: Who are tasked with building effective and reusable training programs for corporate or academic settings.
-*   **Content Creators**: Who want to see how their materials can be integrated into broader educational contexts and gain visibility.
+*   **Content Creators**: Who want to see how their materials can be integrated into broader educational contexts and increase their visibility within the XR2Learn ecosystem.
 
 ## 3. How to Create a Learning Path: A Step-by-Step Guide
 TBU
