@@ -19,7 +19,7 @@ At its core, the tool helps you visually connect three key elements:
 
 This tool is primarily designed for:
 
-*   **Educators & Teachers**: Who want to create structured lesson plans or courses for their students using high-quality XR content.
+*   **Educators & Teachers**: Who want to create structured lesson plans or courses for their students using high-quality XR learning materials available in the XR2Learn Catalogue.
 *   **Instructional Designers & Curriculum Developers**: Who are tasked with building effective and reusable training programs for corporate or academic settings.
 *   **Content Creators**: Who want to see how their materials can be integrated into broader educational contexts and increase their visibility within the XR2Learn ecosystem.
 
