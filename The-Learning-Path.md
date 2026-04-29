@@ -1,4 +1,4 @@
-# The Learning Graph Tool
+# The Learning Path
 
 > **Target audience**: Education Designers, Developers, Content Creators
 
