@@ -33,7 +33,7 @@ It also includes metadata such as:
 * **Thematic Field** (e.g., Industry, Healthcare, Education)
 * **Level** (Beginner, intermediate, Advanced)
 
-### 3.2. Learning Outcome
+### 3.2. Learning(EDUCATIOAL) Outcome
 Learning outcomes describe specific skills or competencies that learners should achieve.
 
 Examples:
@@ -41,6 +41,11 @@ Examples:
 * Industrial Environments & Safety
 
 These outcomes help structure the learning path and ensure alignment between learning objectives and educational materials. 
+
+### 3.3. Learning Materials
+Learning materials are XR learning resources retrieved from the XR2Learn Catalogue.
+TBD
+
 
 
 ## 3. How to Create a Learning Path: A Step-by-Step Guide
