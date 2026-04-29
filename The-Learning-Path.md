@@ -6,9 +6,9 @@
 
 Welcome to the guide for the **Learning Path**, a core feature of the XR2Learn platform designed to streamline the creation, discovery, and deployment of structured XR-based educational programs.
 
-## 1. What is the Learning Graph Tool?
+## 1. What is the Learning Path?
 
-While the **Catalogue** is our **library** of individual learning resources, the **Learning Graph Tool** is your **curriculum builder**. It allows you to move beyond finding single assets and empowers you to design complete, outcome-oriented learning paths.
+While the **Catalogue** is our **library** of individual learning resources, the **Learning Path** is your **curriculum builder**. It allows you to move beyond finding single assets and empowers you to design complete, outcome-oriented learning paths.
 
 At its core, the tool helps you visually connect three key elements:
 1.  **High-Level Topics**: The overall subject of your educational program (e.g., "Safety in Assembly Line Operations").
@@ -23,8 +23,8 @@ This tool is primarily designed for:
 *   **Instructional Designers & Curriculum Developers**: Who are tasked with building effective and reusable training programs for corporate or academic settings.
 *   **Content Creators**: Who want to see how their materials can be integrated into broader educational contexts and gain visibility.
 
-## 3. How to Create a Learning Graph: A Step-by-Step Guide
-
+## 3. How to Create a Learning Path: A Step-by-Step Guide
+TBU
 The tool uses a simple, three-stage wizard to guide you through the creation process.
 
 <img width="1170" alt="Screenshot 2025-07-10 at 1 14 36 PM" src="https://github.com/user-attachments/assets/150d4190-2875-4b0f-b9e2-de093cf6b8fc" />
