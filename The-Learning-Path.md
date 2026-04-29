@@ -27,11 +27,21 @@ This tool is primarily designed for:
 ## 3. How the Learning Path Works
 The Learning Path allows users to design structured educational programs by connecting **topics**, **outcomes** and **learning materials**.
 
-### 3.1 Learning Topic
+### 3.1. Learning Topic
 The **Learning Topic** defines the overall subject of the learning path. Example "Safety in Assembly Line Operations".
 It also includes metadata such as:
 * **Thematic Field** (e.g., Industry, Healthcare, Education)
-* **Level) (Beginner, intermediate, Advanced)
+* **Level** (Beginner, intermediate, Advanced)
+
+### 3.2. Learning Outcome
+Learning outcomes describe specific skills or competencies that learners should achieve.
+
+Examples:
+* Hazard Identification & Risk Assessment
+* Industrial Environments & Safety
+
+These outcomes help structure the learning path and ensure alignment between learning objectives and educational materials. 
+
 
 ## 3. How to Create a Learning Path: A Step-by-Step Guide
 TBU
