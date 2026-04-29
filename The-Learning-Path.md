@@ -88,7 +88,7 @@ Each material includes:
 
 Educators can review available materials and select those that best support the intended learning objectives. 
 
-Step 4: Build the Learning Path
+### Step 4: Build the Learning Path
 Selected materials can then be organized into the final learning path.
 
 Users can:
