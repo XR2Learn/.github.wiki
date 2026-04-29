@@ -70,7 +70,36 @@ This helps structure learning programs according to increasing levels of cogniti
 
 ### Step 2: Select Learning Outcomes 
 Next, select the learning outcomes that define the competencies learners should achieve. 
-TBD.
+
+Users can:
+* Browse predefined learning outcomes
+* Search outcomes using the search field
+* Select one or more outcomes to structure the learning path 
+
+Once outcomes are selected, the platform automatically retrieves relevant learning materials from the Catalogue.
+
+### Step 3: Discover Learning Materials
+The platform displays learning materials associated with the selected outcomes. 
+
+Each material includes:
+* Title 
+* Associated learning outcome
+* Link to preview or access the resource
+
+Educators can review available materials and select those that best support the intended learning objectives. 
+
+Step 4: Build the Learning Path
+Selected materials can then be organized into the final learning path.
+
+Users can:
+* Add learning materials to the path
+* Remove materials if needed
+* Arrange materials in the desired instructional sequence
+
+This allows educators to design a progressive learning experience that gradually increases in complexity. 
+
++++ 
+
 
 OLD ....
 ## 3. How to Create a Learning Path: A Step-by-Step Guide
