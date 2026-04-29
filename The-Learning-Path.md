@@ -66,7 +66,11 @@ The level classification follows a simplified interpretation of Bloom's Taxonomy
 |Intermediate   | Analyze                      |
 |Advanced       | Evaluate, Create             |
 
-This helps structure learning program
+This helps structure learning programs according to increasing levels of cognitive complexity. 
+
+### Step 2: Select Learning Outcomes 
+Next, select the learning outcomes that define the competencies learners should achieve. 
+TBD.
 
 OLD ....
 ## 3. How to Create a Learning Path: A Step-by-Step Guide
