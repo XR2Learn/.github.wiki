@@ -47,7 +47,28 @@ Learning materials are XR learning resources retrieved from the XR2Learn Catalog
 TBD
 
 
+## 4. Creating a Learning Path
+XR2Learn platform provides a single page interface for creating learning paths. The design simplifies the process and allows educators to configure all elements in one view.
 
+### Step 1: Define Learning Path Metadata
+First, define the general information of the learning path. 
+
+Required fields include:
+* Learning Topic: title of the learning program. 
+* Thematic Field: domain of application(e.g. Industry)
+* Level: cognitive complexity of the learning experience
+
+The level classification follows a simplified interpretation of Bloom's Taxonomy:
+
+|XR2Learn Level | Bloom's Cognitive Processes  |
+|---------------|------------------------------| 
+|Beginner       | Understand, Apply            |
+|Intermediate   | Analyze                      |
+|Advanced       | Evaluate, Create             |
+
+This helps structure learning program
+
+OLD ....
 ## 3. How to Create a Learning Path: A Step-by-Step Guide
 TBU
 The tool uses a simple, three-stage wizard to guide you through the creation process.
