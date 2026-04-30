@@ -29,15 +29,15 @@ On the top you can see a search bar where you can search for specific topics. On
 *Figure 4 Forum Categories*<br><br>
 The XR2Learn project features a structured online forum designed to support community interaction and collaboration. The forum includes the following key sections: <be>
 
-  -  **Welcome and Introduction:** A space for new members to introduce themselves and become familiar with the community.
-  -  **Content Creation:** Focused on learning and sharing knowledge related to XR content development.
-  -  **Technical Aspects:** Provides guidance through demos, tutorials, and user assistance to support the use of XR tools and technologies.
-  - **Showcase:** Dedicated sections for projects from Open Call 1 (OC1) and Open Call 2 (OC2), highlighting their innovations and progress.
-  -  **General Discussion:** A dynamic area for conversations about extended reality (XR), including historical insights, trends, and broader topics of interest.
-  - **Announcements:** Used to share information about upcoming events, webinars, and workshops in which the community will participate or present.
-  - **Networking:** Facilitates collaboration between members and across different projects, fostering cross-disciplinary engagement.
-  -  **Cross Spaces:** A collaborative environment where members from various backgrounds and initiatives can connect and exchange ideas.
-  - **Feedback and Suggestions:** Collects input from developers, community members, and end-users to improve the platform and its offerings.
+  -  **[Welcome and Introduction](https://forum.xr2learn-marketplace.eu/c/welcome-and-introduction/5):** A space for new members to introduce themselves and become familiar with the community.
+  -  **[Content Creation](https://forum.xr2learn-marketplace.eu/c/content-creation/7):** Focused on learning and sharing knowledge related to XR content development.
+  -  **[Technical Aspects](https://forum.xr2learn-marketplace.eu/c/offer-assistance-with-xr-technology-troubleshootin/11):** Provides guidance through demos, tutorials, and user assistance to support the use of XR tools and technologies.
+  - **[Showcase](https://forum.xr2learn-marketplace.eu/c/showcase/10):** Dedicated sections for projects from Open Call 1 (OC1) and Open Call 2 (OC2), highlighting their innovations and progress.
+  -  **[General Discussion](https://forum.xr2learn-marketplace.eu/c/general/4):** A dynamic area for conversations about extended reality (XR), including historical insights, trends, and broader topics of interest.
+  - **[Announcements](https://forum.xr2learn-marketplace.eu/c/announcements/6):** Used to share information about upcoming events, webinars, and workshops in which the community will participate or present.
+  - **[Networking](https://forum.xr2learn-marketplace.eu/c/networking/8):** Facilitates collaboration between members and across different projects, fostering cross-disciplinary engagement.
+  -  **[Cross Spaces](https://forum.xr2learn-marketplace.eu/tag/collaborative):** A collaborative environment where members from various backgrounds and initiatives can connect and exchange ideas.
+  - **[Feedback and Suggestions](https://forum.xr2learn-marketplace.eu/c/feedback-and-suggestions/9):** Collects input from developers, community members, and end-users to improve the platform and its offerings.
 
 
 
