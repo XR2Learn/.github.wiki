@@ -129,5 +129,12 @@ Each entry displays:
 
 <img width="885" height="681" alt="Screenshot 2026-04-30 at 3 52 35 PM" src="https://github.com/user-attachments/assets/9979c2ba-5c68-4fe7-bead-3ab9dd7f5196" />
 
-Users can open a learning path to explore its structure and access its learning materials.
+Learners can open a learning path and navigate through the individual learning steps that compose it. Each step corresponds to a specific learning material included in the path.
+
+By clicking on a learning step, the learner is redirected to the corresponding Catalogue item, where the learning material can be accessed.
+
+After finishing a learning material, the learner can mark the step as completed and proceed to the next step in the learning path.
+
+At the bottom of the page, a progress bar displays the learner’s overall progress. The progress bar gradually increases as steps are marked as completed and reaches 100% once all learning steps in the path have been completed.
+
 
