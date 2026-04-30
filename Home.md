@@ -20,7 +20,7 @@ Start here to understand the core features of the platform and how to navigate o
   - [Marketplace](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Marketplace)
   - [Content Catalogue](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Content-Catalogue)
   - [Community Forum](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Community-Forum)
-  - [Tutorial: Learning Graph Tool](https://github.com/XR2Learn/.github/wiki/The-Learning-Graph-Tool)
+  - [Tutorial: Learning Path](https://github.com/XR2Learn/.github/wiki/The-Learning-Path)
 
 ---
 
