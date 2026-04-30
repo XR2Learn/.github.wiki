@@ -52,10 +52,9 @@ XR2Learn platform provides a single page interface for creating learning paths. 
 <img width="1005" height="671" alt="Screenshot 2026-04-30 at 3 40 48 PM" src="https://github.com/user-attachments/assets/6d47946f-b18a-4c63-bfd5-6802b271268e" />
 
 
-
-
 ### Step 1: Define Learning Path Metadata
 First, define the general information of the learning path. 
+<img width="868" height="131" alt="Screenshot 2026-04-30 at 3 43 08 PM" src="https://github.com/user-attachments/assets/e0adf32c-b5ad-4a50-b770-ad48e6f6d909" />
 
 Required fields include:
 * Learning Topic: title of the learning program. 
