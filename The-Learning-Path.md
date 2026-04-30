@@ -107,17 +107,29 @@ This allows educators to design a progressive learning experience that gradually
 
 ### Step 5: Save and Publish the Learning Path
 Once the learning path structure is complete, users can submit the form to save it.
-<img width="1250" height="836" alt="Screenshot 2026-04-30 at 3 51 22 PM" src="https://github.com/user-attachments/assets/f2b7a868-72d0-48ff-b0c7-2253236294a0" />
+<img width="817" height="566" alt="Screenshot 2026-04-30 at 3 51 22 PM" src="https://github.com/user-attachments/assets/f2b7a868-72d0-48ff-b0c7-2253236294a0" />
 
 The learning path becomes available within the XR2Learn platform, where it can be:
 * Viewed
 * Edited
 * Shared with the XR2Learn community
 
+
+## 5. Viewing Learning Paths
+Existing learning paths can be browsed from the Learning Path menu.
+<img width="817" height="566" alt="Screenshot 2026-04-30 at 3 55 36 PM" src="https://github.com/user-attachments/assets/0a9e7af8-95d5-47e9-8613-8b3eb67ef331" />
+
+Each entry displays:
+* Learning Topic
+* Thematic Field
+* Level
+* Learning Outcomes
+* Linked Learning Materials
+* Author information
+
 <img width="885" height="681" alt="Screenshot 2026-04-30 at 3 52 35 PM" src="https://github.com/user-attachments/assets/9979c2ba-5c68-4fe7-bead-3ab9dd7f5196" />
 
-
-
+Users can open a learning path to explore its structure and access its learning materials.
 OLD ....
 ## 3. How to Create a Learning Path: A Step-by-Step Guide
 TBU
