@@ -44,6 +44,7 @@ This helps users quickly identify relevant materials for their learning or devel
 
 ## Filtering Resources
 Next to the search bar, users can filter catalogue entries using the Type filter.
+
 <img width="641" height="252" alt="Screenshot 2026-04-30 at 4 45 52 PM" src="https://github.com/user-attachments/assets/07640ffd-c47f-4e5e-8920-e11d7ca17ffa" />
 
 Supported resource types include:
@@ -53,6 +54,21 @@ Supported resource types include:
 * All Types
 
 Filtering helps users narrow down the list of resources and focus on relevant content.
+
+## Catalogue Entries
+
+Each catalogue entry includes the following information: 
+
+Field | Description
+-- | --
+Title | Name of the learning material
+Description | Short explanation of the content
+Type | Resource category (MOOC, Educational Material, Software Repository, etc.)
+Learning Outcome | Skill or competency addressed by the material
+Level | Target knowledge level (Beginner, Intermediate, Advanced)
+
+</div></div>
+
 
 OLD 
 
