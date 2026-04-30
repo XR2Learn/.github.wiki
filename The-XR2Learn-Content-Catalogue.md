@@ -1,6 +1,6 @@
 # Content Catalogue
 
-> **Target audience**: Developers, Educational Designers, Content Creators, Instructional Designers
+> **Target audience**: Developers, Educational Designers, Content Creators
 
 ---
 The XR2Learn Content Catalogue is the central repository of resources, assets, and educational materials available within the XR2Learn ecosystem.
@@ -27,6 +27,21 @@ The catalogue interface allows users to:
 * Browse catalogue entries
 * View detailed information about each item
 * Add new learning materials to the catalogue
+
+
+## Searching the Catalogue
+
+The catalogue includes a search bar that allows users to quickly find resources.
+
+Users can search by:
+* Title
+* Description
+* Keywords related to XR technologies or learning topics
+
+<img width="794" height="248" alt="Screenshot 2026-04-30 at 4 43 17 PM" src="https://github.com/user-attachments/assets/450963ae-62e4-4a45-b3dc-06b6ae8507a6" />
+
+This helps users quickly identify relevant materials for their learning or development needs.
+
 
 
 OLD 
