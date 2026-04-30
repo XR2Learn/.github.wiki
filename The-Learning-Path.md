@@ -48,8 +48,9 @@ Learning materials are XR learning resources retrieved from the XR2Learn Catalog
 
 ## 4. Creating a Learning Path
 XR2Learn platform provides a single page interface for creating learning paths. The design simplifies the process and allows educators to configure all elements in one view.
+<img width="1301" height="1108" alt="Screenshot 2026-04-30 at 3 39 54 PM" src="https://github.com/user-attachments/assets/1a64165a-3585-477d-95f3-19cd4fdde1ef" />
 
-<img width="1257" height="843" alt="Screenshot 2026-04-30 at 3 38 54 PM" src="https://github.com/user-attachments/assets/3676140c-b2be-4f09-9d86-e7f9438a7fe0" />
+
 
 
 ### Step 1: Define Learning Path Metadata
