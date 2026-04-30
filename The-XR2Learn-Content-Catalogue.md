@@ -42,7 +42,17 @@ Users can search by:
 
 This helps users quickly identify relevant materials for their learning or development needs.
 
+## Filtering Resources
+Next to the search bar, users can filter catalogue entries using the Type filter.
+<img width="641" height="252" alt="Screenshot 2026-04-30 at 4 45 52 PM" src="https://github.com/user-attachments/assets/07640ffd-c47f-4e5e-8920-e11d7ca17ffa" />
 
+Supported resource types include:
+* Educational Material
+* MOOC
+* Software Repository
+* All Types
+
+Filtering helps users narrow down the list of resources and focus on relevant content.
 
 OLD 
 
