@@ -17,7 +17,7 @@ To sign-up, press on the "Sign Up" button at the top right of the screen. This a
 You can login with your new credentials and start interacting with other XR2Learn members. 
 
 ## Sign in with XR2Learn
-To simplify the process, we offer the option to sign-in with your XR2Learn credentials. Pressing on the relevant option either through the "Sign up" or "Log In" button, should redirect you to the XR2Learn Authentication System. For relevant information visit [the Authentication Wiki Page]().
+To simplify the process, we offer the option to sign-in with your XR2Learn credentials. Pressing on the relevant option either through the "Sign up" or "Log In" button, should redirect you to the XR2Learn Authentication System. For relevant information visit [the Authentication Wiki Page](https://github.com/XR2Learn/.github/wiki/Authenticating-with-XR2Learn).
 After successful login, you should be redirected back to the forum. 
 
 ## Discover the forum
