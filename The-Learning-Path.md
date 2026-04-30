@@ -73,6 +73,7 @@ This helps structure learning programs according to increasing levels of cogniti
 
 ### Step 2: Select Learning Outcomes 
 Next, select the learning outcomes that define the competencies learners should achieve. 
+<img width="291" height="547" alt="Screenshot 2026-04-30 at 3 44 48 PM" src="https://github.com/user-attachments/assets/58f3b521-aa21-4d5e-a3a9-eb40cf5ede3b" />
 
 Users can:
 * Browse predefined learning outcomes
@@ -83,6 +84,7 @@ Once outcomes are selected, the platform automatically retrieves relevant learni
 
 ### Step 3: Discover Learning Materials
 The platform displays learning materials associated with the selected outcomes. 
+<img width="817" height="566" alt="Screenshot 2026-04-30 at 3 45 53 PM" src="https://github.com/user-attachments/assets/fb300f2d-4f68-4832-9a7f-3a09ff815b0e" />
 
 Each material includes:
 * Title 
@@ -93,6 +95,7 @@ Educators can review available materials and select those that best support the 
 
 ### Step 4: Build the Learning Path
 Selected materials can then be organized into the final learning path.
+<img width="915" height="560" alt="Screenshot 2026-04-30 at 3 47 48 PM" src="https://github.com/user-attachments/assets/dda68d77-cbfd-409c-96f4-9a533786e50d" />
 
 Users can:
 * Add learning materials to the path
@@ -101,15 +104,17 @@ Users can:
 
 This allows educators to design a progressive learning experience that gradually increases in complexity. 
 
-+++ 
 
 ### Step 5: Save and Publish the Learning Path
 Once the learning path structure is complete, users can submit the form to save it.
+<img width="1250" height="836" alt="Screenshot 2026-04-30 at 3 51 22 PM" src="https://github.com/user-attachments/assets/f2b7a868-72d0-48ff-b0c7-2253236294a0" />
 
 The learning path becomes available within the XR2Learn platform, where it can be:
 * Viewed
 * Edited
 * Shared with the XR2Learn community
+
+<img width="885" height="681" alt="Screenshot 2026-04-30 at 3 52 35 PM" src="https://github.com/user-attachments/assets/9979c2ba-5c68-4fe7-bead-3ab9dd7f5196" />
 
 
 
