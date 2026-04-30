@@ -33,7 +33,7 @@ It also includes metadata such as:
 * **Thematic Field** (e.g., Industry, Healthcare, Education)
 * **Level** (Beginner, intermediate, Advanced)
 
-### 3.2. Learning(EDUCATIOAL) Outcome
+### 3.2. Learning Outcome
 Learning outcomes describe specific skills or competencies that learners should achieve.
 
 Examples:
