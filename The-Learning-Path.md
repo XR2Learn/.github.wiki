@@ -40,11 +40,10 @@ Examples:
 * Hazard Identification & Risk Assessment
 * Industrial Environments & Safety
 
-These outcomes help structure the learning path and ensure alignment between learning objectives and educational materials. 
+These outcomes help structure the learning path and ensure alignment between learning objectives and learning materials. 
 
 ### 3.3. Learning Materials
-Learning materials are XR learning resources retrieved from the XR2Learn Catalogue.
-TBD
+Learning materials are XR learning resources retrieved from the XR2Learn Catalogue. Catalogue items can be tagged with predefined learning outcomes, allowing them to be automatically discovered and linked to relevant learning paths.![alt](url)
 
 
 ## 4. Creating a Learning Path
