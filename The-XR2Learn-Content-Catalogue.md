@@ -67,7 +67,8 @@ You can find an explanation of the fields in the following table:
 | Description | A short description of your content for users to get basic information about your contribution.                                                                                                            |
 | Type        | The type of content, from a predefined list. It can be either: "Software Repository", "Marketplace Asset", "MOOC" (educational material).                                                                           |
 | Source      | A link where other users can get access to your content. It can be a link within XR2Learn, for example a link to a marketplace item, or it can be an external link, for example a GitHub repository. |
-| Learning Outcome | Skill or competency addressed by the material |
+| Learning Outcome | <code> Skill or competency addressed by the material 
+</br> test<code> |
 | Level | Target knowledge level (Beginner, Intermediate, Advanced) |
 
 _NOTE: Learning Outcome allows the platform to organize resources and support its integration into Learning Paths._  
