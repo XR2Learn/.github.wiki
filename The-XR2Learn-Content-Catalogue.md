@@ -60,11 +60,11 @@ Filtering helps users narrow down the list of resources and focus on relevant co
 
 
 You can find an explanation of the fields in the following table:
-**Title**: A name that represents your content. This may be used by other users to search for your content.
-**Description**: A short description of your content for users to get basic information about your contribution.
-**Type**: The type of content, from a predefined list. It can be either: "Software Repository", "Marketplace Asset", "MOOC" (educational material).  
-**Source**: A link where other users can get access to your content. It can be a link within XR2Learn, for example a link to a marketplace item, or it can be an external link, for example a GitHub repository. 
-**Learning Outcome**: Skill or competency addressed by the material 
+### **Title**: A name that represents your content. This may be used by other users to search for your content.
+### **Description**: A short description of your content for users to get basic information about your contribution.
+### **Type**: The type of content, from a predefined list. It can be either: "Software Repository", "Marketplace Asset", "MOOC" (educational material).  
+### **Source**: A link where other users can get access to your content. It can be a link within XR2Learn, for example a link to a marketplace item, or it can be an external link, for example a GitHub repository. 
+### **Learning Outcome**: Skill or competency addressed by the material 
 These learning outcomes describe the specific competencies that a learner should acquire when using the material.
 Examples:
 * Apply XR accessibility principles
@@ -72,7 +72,7 @@ Examples:
 * Build cross-platform XR applications
 
 This outcome-based classification allows catalogue items to be automatically linked to Learning Paths, helping educators design structured learning experiences.
-**Level**: Target knowledge level (Beginner, Intermediate, Advanced)  
+### **Level**: Target knowledge level (Beginner, Intermediate, Advanced)  
 Each catalogue item is associated with a target knowledge level
 The XR2Learn platform uses a simplified interpretation of Bloom's Taxonomy
 
@@ -82,8 +82,7 @@ Beginner | Introduces basic concepts and foundational knowledge
 Intermediate | Focuses on applying and analysing knowledge
 Advanced | Encourages evaluation, critical thinking, and creation
 
-</div></div>
-<p data-start="4456" data-end="4527">This helps educators identify materials appropriate for their learners.</p>
+ 
 
 
 _NOTE: Learning Outcome allows the platform to organize resources and support its integration into Learning Paths._  
