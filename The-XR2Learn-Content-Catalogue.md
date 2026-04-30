@@ -18,7 +18,7 @@ These resources form the building blocks of XR-based learning experiences within
 
 # Catalogue Interface
 
-<img width="1130" height="871" alt="Screenshot 2026-04-30 at 4 38 39 PM" src="https://github.com/user-attachments/assets/62a1dcfe-9a3c-45e6-8caa-75a2a07050ee" />
+<img width="904" height="697" alt="Screenshot 2026-04-30 at 4 38 39 PM" src="https://github.com/user-attachments/assets/62a1dcfe-9a3c-45e6-8caa-75a2a07050ee" />
 
 The catalogue interface allows users to:
 
