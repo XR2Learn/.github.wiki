@@ -135,6 +135,9 @@ By clicking on a learning step, the learner is redirected to the corresponding C
 
 After finishing a learning material, the learner can mark the step as completed and proceed to the next step in the learning path.
 
+<img width="883" height="675" alt="Screenshot 2026-04-30 at 4 10 25 PM" src="https://github.com/user-attachments/assets/8752ba01-51f6-4141-9754-ad38689975e3" />
+
+
 At the bottom of the page, a progress bar displays the learner’s overall progress. The progress bar gradually increases as steps are marked as completed and reaches 100% once all learning steps in the path have been completed.
 
 
