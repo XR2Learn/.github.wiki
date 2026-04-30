@@ -58,6 +58,7 @@ Filtering helps users narrow down the list of resources and focus on relevant co
 ## Catalogue Entries
 
 Each catalogue entry includes the following information: 
+<img width="868" height="248" alt="Screenshot 2026-04-30 at 4 55 10 PM" src="https://github.com/user-attachments/assets/5665f04f-4f06-4947-8f74-a4907c2dc546" />
 
 Field | Description
 -- | --
@@ -67,7 +68,7 @@ Type | Resource category (MOOC, Educational Material, Software Repository, etc.)
 Learning Outcome | Skill or competency addressed by the material
 Level | Target knowledge level (Beginner, Intermediate, Advanced)
 
-</div></div>
+_NOTE: Learning Outcome allows the platform to organize resources and support its integration into Learning Paths._  
 
 
 OLD 
