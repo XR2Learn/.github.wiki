@@ -130,19 +130,4 @@ Each entry displays:
 <img width="885" height="681" alt="Screenshot 2026-04-30 at 3 52 35 PM" src="https://github.com/user-attachments/assets/9979c2ba-5c68-4fe7-bead-3ab9dd7f5196" />
 
 Users can open a learning path to explore its structure and access its learning materials.
-OLD ....
-## 3. How to Create a Learning Path: A Step-by-Step Guide
-TBU
-The tool uses a simple, three-stage wizard to guide you through the creation process.
 
-<img width="1170" alt="Screenshot 2025-07-10 at 1 14 36 PM" src="https://github.com/user-attachments/assets/150d4190-2875-4b0f-b9e2-de093cf6b8fc" />
-
-<img width="850" alt="Screenshot 2025-07-10 at 1 19 39 PM" src="https://github.com/user-attachments/assets/7c3e9dc4-3746-426e-8a84-5fdfd64f421e" />
-
-<img width="746" height="595" alt="Screenshot 2025-07-10 at 1 21 08 PM" src="https://github.com/user-attachments/assets/a35f4c5f-7ace-4f33-a5b8-5d933b9fb41c" />
-
-<img width="753" height="550" alt="Screenshot 2025-07-10 at 1 22 32 PM" src="https://github.com/user-attachments/assets/d7d138f5-9c74-409e-a929-fbd9d7440473" />
-
-<img width="966" height="540" alt="Screenshot 2025-07-10 at 1 23 26 PM" src="https://github.com/user-attachments/assets/0d1ce64e-10ea-4489-a3d2-33330d42e5b3" />
-
-<img width="647" height="571" alt="Screenshot 2025-07-10 at 1 24 14 PM" src="https://github.com/user-attachments/assets/25f528c8-7fd4-4e64-ab8f-bba315ae697e" />
