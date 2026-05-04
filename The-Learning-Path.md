@@ -140,4 +140,4 @@ After finishing a learning material, the learner can mark the step as completed 
 
 At the bottom of the page, a progress bar displays the learner’s overall progress. The progress bar gradually increases as steps are marked as completed and reaches 100% once all learning steps in the path have been completed.
 
-
+## See also [Content Catalogue](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Content-Catalogue)
