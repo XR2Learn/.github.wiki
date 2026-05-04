@@ -65,16 +65,13 @@ Field | Description
 Title | Name of the learning material
 Description | Short explanation of the content
 Type | Resource category (MOOC, Educational Material, Software Repository, etc.) 
-Learning Outcome | Skill or competency addressed by the material 
-
-
-  <ul><li>list item 1</li><li>list item 2</li></ul>               
+Learning Outcome | Skill or competency addressed by the material        
 
 These learning outcomes describe the specific competencies that a learner should acquire when using the material.
 Examples:
-* Apply XR accessibility principles
-* Develop collaborative VR environments
-* Build cross-platform XR applications
+<ul><li>Apply XR accessibility principles</li>
+<li>Develop collaborative VR environments</li>
+<li>Build cross-platform XR applications</li></ul>
 
 This outcome-based classification allows catalogue items to be automatically linked to Learning Paths, helping educators design structured learning experiences.
 ### **Level**: Target knowledge level (Beginner, Intermediate, Advanced)  
