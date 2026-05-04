@@ -8,7 +8,7 @@ Welcome to the guide for the **Learning Path**, a core feature of the XR2Learn p
 
 ## 1. What is the Learning Path?
 
-While the **Catalogue** is our **library** of individual learning resources, the **Learning Path** is your **curriculum builder**. It allows you to move beyond finding single assets and empowers you to design complete, outcome-oriented learning paths.
+While the [**Catalogue**](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Content-Catalogue) is our **library** of individual learning resources, the **Learning Path** is your **curriculum builder**. It allows you to move beyond finding single assets and empowers you to design complete, outcome-oriented learning paths.
 
 At its core, the tool helps you visually connect three key elements:
 1.  **High-Level Topics**: The overall subject of your educational program (e.g., "Safety in Assembly Line Operations").
