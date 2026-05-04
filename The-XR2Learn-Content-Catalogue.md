@@ -18,7 +18,7 @@ These resources form the building blocks of XR-based learning experiences within
 
 # Catalogue Interface
 
-<img width="904" height="697" alt="Screenshot 2026-04-30 at 4 38 39 PM" src="https://github.com/user-attachments/assets/62a1dcfe-9a3c-45e6-8caa-75a2a07050ee" />
+<img width="904" height="697" alt="The XR2Learn Catalogue interface showing searchable learning materials with metadata such as type, learning outcome, and knowledge level." src="https://github.com/user-attachments/assets/62a1dcfe-9a3c-45e6-8caa-75a2a07050ee" />
 
 The catalogue interface allows users to:
 
@@ -38,14 +38,14 @@ Users can search by:
 * Description
 * Keywords related to XR technologies or learning topics
 
-<img width="794" height="248" alt="Screenshot 2026-04-30 at 4 43 17 PM" src="https://github.com/user-attachments/assets/450963ae-62e4-4a45-b3dc-06b6ae8507a6" />
+<img width="794" height="248" alt="The catalogue includes a search bar that allows users to quickly find resources" src="https://github.com/user-attachments/assets/450963ae-62e4-4a45-b3dc-06b6ae8507a6" />
 
 This helps users quickly identify relevant materials for their learning or development needs.
 
 ## 2. Filtering Resources
 Next to the search bar, users can filter catalogue entries using the Type filter.
 
-<img width="641" height="252" alt="Screenshot 2026-04-30 at 4 45 52 PM" src="https://github.com/user-attachments/assets/07640ffd-c47f-4e5e-8920-e11d7ca17ffa" />
+<img width="641" height="252" alt="Filtering Resources" src="https://github.com/user-attachments/assets/07640ffd-c47f-4e5e-8920-e11d7ca17ffa" />
 
 Supported resource types include:
 * Educational Material
@@ -56,7 +56,7 @@ Supported resource types include:
 Filtering helps users narrow down the list of resources and focus on relevant content.
 
 ## 3. Browse Catalogue Entries
-<img width="868" height="248" alt="Screenshot 2026-04-30 at 4 55 10 PM" src="https://github.com/user-attachments/assets/5665f04f-4f06-4947-8f74-a4907c2dc546" />
+<img width="868" height="248" alt="Browse Catalogue Entries" src="https://github.com/user-attachments/assets/5665f04f-4f06-4947-8f74-a4907c2dc546" />
 
 Each catalogue entry includes the following information: 
 
@@ -71,7 +71,7 @@ Level| <div>Target knowledge level (Beginner, Intermediate, Advanced). Each cata
 ## 4. Viewing Catalogue Items
 Users can open a catalogue item to see more detailed information.
  
-<img width="808" height="848" alt="Screenshot 2026-05-04 at 10 26 58 AM" src="https://github.com/user-attachments/assets/75d0acdd-000e-49c2-976b-90921e89cc8d" />
+<img width="808" height="848" alt="Example of a catalogue item displaying detailed information about a learning resource." src="https://github.com/user-attachments/assets/75d0acdd-000e-49c2-976b-90921e89cc8d" />
 
 The item details include:
 * Title of the resource
@@ -90,7 +90,7 @@ Users with the appropriate permissions can add new entries to the catalogue.
 To add an item:
 Click Add Item in the top-right corner of the catalogue page.
 
-<img width="208" height="118" alt="Screenshot 2026-05-04 at 10 28 12 AM" src="https://github.com/user-attachments/assets/2eb94624-575e-4f76-a08c-365a547850b1" />
+<img width="208" height="118" alt="Adding a New Catalogue Item" src="https://github.com/user-attachments/assets/2eb94624-575e-4f76-a08c-365a547850b1" />
 
 Fill in the required information:
 * Title
@@ -101,7 +101,7 @@ Fill in the required information:
 * Source link
 * Submit the form to publish the item.
 
-<img width="1044" height="839" alt="Screenshot 2026-05-04 at 10 28 54 AM" src="https://github.com/user-attachments/assets/44503246-ee1f-450e-8741-9149cc8be9d7" />
+<img width="1044" height="839" alt="Adding all information to new Catalogue Item" src="https://github.com/user-attachments/assets/44503246-ee1f-450e-8741-9149cc8be9d7" />
 
 Once added, the resource becomes available to the XR2Learn community.
  
