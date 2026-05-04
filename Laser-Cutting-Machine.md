@@ -1,5 +1,3 @@
-# Beacon Application "Laser Cutting Machine"
-
 > **Target audience**: Educators, Instructional Designers, Software developers, XR enthusiastic
 
 ---
