@@ -3,14 +3,14 @@
 ---
 
 ## Introduction
-The Beacon Application "Laser Cutting Machine" is a sandbox application that demonstrates the creation of a virtual reality training scenario (maintenance tasks of a machine) through the use of the Enabler "INTERACT". With the application, the user is taught how to clean an industrial laser cutting machine in a step by step process and also validated with a score in the end. The application also illustrates the numerous possibilities such as creating interaction with objects, ease of configuring a scenario, visual effects to the machine etc 
+The Beacon Application "Laser Cutting Machine" is a sandbox application that demonstrates the creation of a virtual reality training scenario (maintenance tasks of a machine) through the use of the Enabler "[INTERACT](https://github.com/XR2Learn/.github/wiki/INTERACT-plugin)". With the application, the user is taught how to clean an industrial laser cutting machine in a step by step process and also validated with a score in the end. The application also illustrates the numerous possibilities such as creating interaction with objects, ease of configuring a scenario, visual effects to the machine etc 
 
 ![BA1_illustration](https://github.com/XR2Learn/beaconapp-laser-cutting-machine/blob/e28b29e664576d233e54c322d9c728c72e25dad2/Images/BeaconApp1Overview.png)
 
 ![BA1_tasks](https://github.com/XR2Learn/beaconapp-laser-cutting-machine/blob/e28b29e664576d233e54c322d9c728c72e25dad2/Images/BeaconApp1Tasks.png)
 
 ## Prerequisites
-Executable: the built application requires a VR-Ready PC on Windows with SteamVR installed, up-to-date drivers, and a PC VR headset.
+Executable: the built application requires a VR-Ready PC on Windows with [SteamVR](https://store.steampowered.com/app/250820/SteamVR/) installed, up-to-date drivers, and a PC VR headset.
 Unity Project: this Beacon Application project requires Unity the 3D engine, and the Enabler "INTERACT" as a plugin to Unity.
 
 ## HARDWARE Prerequisites
