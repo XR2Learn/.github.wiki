@@ -65,17 +65,11 @@ Field | Description
 Title | Name of the learning material
 Description | Short explanation of the content
 Type | Resource category (MOOC, Educational Material, Software Repository, etc.) 
-Learning Outcome | <div>Skill or competency addressed by the material <br> These learning outcomes describe the specific competencies that a learner should acquire when using the material.<br> Examples:<ul><li>Apply XR accessibility principles</li><li>Develop collaborative VR environments</li><li>Build cross-platform XR applications</li></ul> <br>This outcome-based classification allows catalogue items to be automatically linked to Learning Paths, helping educators design structured learning experiences.</div>
-### **Level**: <div>Target knowledge level (Beginner, Intermediate, Advanced)<br>Each catalogue item is associated with a target knowledge level.<br>The XR2Learn platform uses a simplified interpretation of Bloom's Taxonomy<br>
-Level | Description
--- | --
-Beginner | Introduces basic concepts and foundational knowledge
-Intermediate | Focuses on applying and analysing knowledge
-Advanced | Encourages evaluation, critical thinking, and creation
-
- 
-
-
+Learning Outcome | <div>Skill or competency addressed by the material <br> These learning outcomes describe the specific competencies that a learner should acquire when using the material.<br> Examples:<br><ul><li>Apply XR accessibility principles</li><li>Develop collaborative VR environments</li><li>Build cross-platform XR applications</li></ul>This outcome-based classification allows catalogue items to be automatically linked to Learning Paths, helping educators design structured learning experiences.</div>
+### **Level**: <div>Target knowledge level (Beginner, Intermediate, Advanced)<br>Each catalogue item is associated with a target knowledge level.<br>The XR2Learn platform uses a simplified interpretation of Bloom's Taxonomy<br><table><tr><th>Level</th><th>Description</th></tr><tr><td>Beginner</td><td>Introduces basic concepts and foundational knowledge</td></tr>
+<tr><td><Intermediate/td><td>Focuses on applying and analysing knowledge</td></tr>
+<tr><td>Advanced</td><td>Encourages evaluation, critical thinking, and creation</td></tr>
+</div>
 _NOTE: Learning Outcome allows the platform to organize resources and support its integration into Learning Paths._  
 
 
