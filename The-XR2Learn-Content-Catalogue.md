@@ -105,3 +105,4 @@ Fill in the required information:
 
 Once added, the resource becomes available to the XR2Learn community.
  
+## See also [Marketplace](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Marketplace) & [Learning Path](https://github.com/XR2Learn/.github/wiki/The-Learning-Path)
