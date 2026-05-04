@@ -29,7 +29,7 @@ The catalogue interface allows users to:
 * Add new learning materials to the catalogue
 
 
-## Searching the Catalogue
+##1. Searching the Catalogue
 
 The catalogue includes a search bar that allows users to quickly find resources.
 
@@ -42,7 +42,7 @@ Users can search by:
 
 This helps users quickly identify relevant materials for their learning or development needs.
 
-## Filtering Resources
+##2. Filtering Resources
 Next to the search bar, users can filter catalogue entries using the Type filter.
 
 <img width="641" height="252" alt="Screenshot 2026-04-30 at 4 45 52 PM" src="https://github.com/user-attachments/assets/07640ffd-c47f-4e5e-8920-e11d7ca17ffa" />
