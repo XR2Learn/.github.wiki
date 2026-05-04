@@ -68,32 +68,40 @@ Type | Resource category (MOOC, Educational Material, Software Repository, etc.)
 Learning Outcome | <div>Skill or competency addressed by the material. These learning outcomes describe the specific competencies that a learner should acquire when using the material.<br> Examples:<br><ul><li>Apply XR accessibility principles</li><li>Develop collaborative VR environments</li><li>Build cross-platform XR applications</li></ul>This outcome-based classification allows catalogue items to be automatically linked to Learning Paths, helping educators design structured learning experiences.</div>
 Level| <div>Target knowledge level (Beginner, Intermediate, Advanced). Each catalogue item is associated with a target knowledge level. The XR2Learn platform uses a simplified interpretation of Bloom's Taxonomy:<br><table><tr><th>Level</th><th>Description</th></tr><tr><td>Beginner</td><td>Introduces basic concepts and foundational knowledge</td></tr><tr><td>Intermediate</td><td>Focuses on applying and analysing knowledge</td></tr> <tr><td>Advanced</td><td>Encourages evaluation, critical thinking, and creation</td></tr></table></div>
 
-_NOTE: Learning Outcome allows the platform to organize resources and support its integration into Learning Paths._  
+## 4. Viewing Catalogue Items
+Users can open a catalogue item to see more detailed information.
+ 
+<img width="808" height="848" alt="Screenshot 2026-05-04 at 10 26 58 AM" src="https://github.com/user-attachments/assets/75d0acdd-000e-49c2-976b-90921e89cc8d" />
 
+The item details include:
+* Title of the resource
+* Author or contributor
+* Description of the material
+* Source link to access the resource
+* Associated learning outcome
+* Target knowledge level
 
-OLD 
+This information helps users determine whether the material is suitable for their needs.
 
-The Content Catalogue is the place where you can find all XR2Learn content or be able to list your own. You can find:
-- Software Repositories
-- Marketplace Items
-- Educational Materials
+## 5. Adding a New Catalogue Item
 
-<br>
+Users with the appropriate permissions can add new entries to the catalogue.
 
-![image](https://github.com/XR2Learn/.github/assets/39601536/130a90b3-b654-4d86-9a74-8899093962b9)<br>
+To add an item:
+Click Add Item in the top-right corner of the catalogue page.
 
-The catalogue enables 3 basic functionalities:
-1. **Searching for content**: You can search for content by name using the search bar.
-2. **Filtering**: Apply filters based on the type of content you're looking for.
-![image](https://github.com/XR2Learn/.github/assets/39601536/75149846-a87c-440f-a680-434c1dc8fcb4)<br>
-3. **Adding items**: Press the button "Add an Item" on the top left to open a form and register your own items.
-![image](https://github.com/XR2Learn/.github/assets/39601536/8899c3b9-7c43-43b7-874b-5e055f44ff08)<br>
+<img width="208" height="118" alt="Screenshot 2026-05-04 at 10 28 12 AM" src="https://github.com/user-attachments/assets/2eb94624-575e-4f76-a08c-365a547850b1" />
 
-You can find an explanation of the fields in the following table:
+Fill in the required information:
+* Title
+* Description
+* Resource type
+* Learning outcome
+* Target knowledge level
+* Source link
+* Submit the form to publish the item.
 
-| Field       | Description                                                                                                                                                                                          |
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Title       | A name that represents your content. This may be used by other users to search for your content.                                                                                                     |
-| Description | A short description of your content for users to get basic information about your contribution.                                                                                                            |
-| Type        | The type of content, from a predefined list. It can be either: "Software Repository", "Marketplace Asset", "MOOC" (educational material).                                                                           |
-| Source      | A link where other users can get access to your content. It can be a link within XR2Learn, for example a link to a marketplace item, or it can be an external link, for example a GitHub repository. |
+<img width="1044" height="839" alt="Screenshot 2026-05-04 at 10 28 54 AM" src="https://github.com/user-attachments/assets/44503246-ee1f-450e-8741-9149cc8be9d7" />
+
+Once added, the resource becomes available to the XR2Learn community.
+ 
