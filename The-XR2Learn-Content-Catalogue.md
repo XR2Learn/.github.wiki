@@ -65,11 +65,8 @@ Field | Description
 Title | Name of the learning material
 Description | Short explanation of the content
 Type | Resource category (MOOC, Educational Material, Software Repository, etc.) 
-Learning Outcome | <div>Skill or competency addressed by the material <br> These learning outcomes describe the specific competencies that a learner should acquire when using the material.<br> Examples:<br> <ul><li>Apply XR accessibility principles</li><li>Develop collaborative VR environments</li><li>Build cross-platform XR applications</li></ul> <br>This outcome-based classification allows catalogue items to be automatically linked to Learning Paths, helping educators design structured learning experiences.</div>
-### **Level**: Target knowledge level (Beginner, Intermediate, Advanced)  
-Each catalogue item is associated with a target knowledge level
-The XR2Learn platform uses a simplified interpretation of Bloom's Taxonomy
-
+Learning Outcome | <div>Skill or competency addressed by the material <br> These learning outcomes describe the specific competencies that a learner should acquire when using the material.<br> Examples:<ul><li>Apply XR accessibility principles</li><li>Develop collaborative VR environments</li><li>Build cross-platform XR applications</li></ul> <br>This outcome-based classification allows catalogue items to be automatically linked to Learning Paths, helping educators design structured learning experiences.</div>
+### **Level**: <div>Target knowledge level (Beginner, Intermediate, Advanced)<br>Each catalogue item is associated with a target knowledge level.<br>The XR2Learn platform uses a simplified interpretation of Bloom's Taxonomy<br>
 Level | Description
 -- | --
 Beginner | Introduces basic concepts and foundational knowledge
