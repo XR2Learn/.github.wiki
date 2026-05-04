@@ -58,13 +58,18 @@ Filtering helps users narrow down the list of resources and focus on relevant co
 ## 3. Browse Catalogue Entries
 <img width="868" height="248" alt="Screenshot 2026-04-30 at 4 55 10 PM" src="https://github.com/user-attachments/assets/5665f04f-4f06-4947-8f74-a4907c2dc546" />
 
+Each catalogue entry includes the following information: 
 
-You can find an explanation of the fields in the following table:
-### **Title**: A name that represents your content. This may be used by other users to search for your content.
-### **Description**: A short description of your content for users to get basic information about your contribution.
-### **Type**: The type of content, from a predefined list. It can be either: "Software Repository", "Marketplace Asset", "MOOC" (educational material).  
-### **Source**: A link where other users can get access to your content. It can be a link within XR2Learn, for example a link to a marketplace item, or it can be an external link, for example a GitHub repository. 
-### **Learning Outcome**: Skill or competency addressed by the material 
+Field | Description
+-- | --
+Title | Name of the learning material
+Description | Short explanation of the content
+Type | Resource category (MOOC, Educational Material, Software Repository, etc.) 
+Learning Outcome | Skill or competency addressed by the material 
+
+
+  <ul><li>list item 1</li><li>list item 2</li></ul>               
+
 These learning outcomes describe the specific competencies that a learner should acquire when using the material.
 Examples:
 * Apply XR accessibility principles
