@@ -49,12 +49,12 @@ Learning materials are XR learning resources retrieved from the XR2Learn Catalog
 ## 4. Creating a Learning Path
 XR2Learn platform provides a single page interface for creating learning paths. The design simplifies the process and allows educators to configure all elements in one view.
  
-<img width="1005" height="671" alt="Screenshot 2026-04-30 at 3 40 48 PM" src="https://github.com/user-attachments/assets/6d47946f-b18a-4c63-bfd5-6802b271268e" />
+<img width="1005" height="671" alt="Interface for creating Learning Paths" src="https://github.com/user-attachments/assets/6d47946f-b18a-4c63-bfd5-6802b271268e" />
 
 
 ### Step 1: Define Learning Path Metadata
 First, define the general information of the learning path. 
-<img width="868" height="131" alt="Screenshot 2026-04-30 at 3 43 08 PM" src="https://github.com/user-attachments/assets/e0adf32c-b5ad-4a50-b770-ad48e6f6d909" />
+<img width="868" height="131" alt="Learning Path metadata" src="https://github.com/user-attachments/assets/e0adf32c-b5ad-4a50-b770-ad48e6f6d909" />
 
 Required fields include:
 * Learning Topic: title of the learning program. 
@@ -73,7 +73,7 @@ This helps structure learning programs according to increasing levels of cogniti
 
 ### Step 2: Select Learning Outcomes 
 Next, select the learning outcomes that define the competencies learners should achieve. 
-<img width="291" height="547" alt="Screenshot 2026-04-30 at 3 44 48 PM" src="https://github.com/user-attachments/assets/58f3b521-aa21-4d5e-a3a9-eb40cf5ede3b" />
+<img width="291" height="547" alt="Learning outcomes definition" src="https://github.com/user-attachments/assets/58f3b521-aa21-4d5e-a3a9-eb40cf5ede3b" />
 
 Users can:
 * Browse predefined learning outcomes
@@ -84,7 +84,7 @@ Once outcomes are selected, the platform automatically retrieves relevant learni
 
 ### Step 3: Discover Learning Materials
 The platform displays learning materials associated with the selected outcomes. 
-<img width="817" height="566" alt="Screenshot 2026-04-30 at 3 45 53 PM" src="https://github.com/user-attachments/assets/fb300f2d-4f68-4832-9a7f-3a09ff815b0e" />
+<img width="817" height="566" alt="Displays learning materials associated with the selected outcomes" src="https://github.com/user-attachments/assets/fb300f2d-4f68-4832-9a7f-3a09ff815b0e" />
 
 Each material includes:
 * Title 
@@ -95,7 +95,7 @@ Educators can review available materials and select those that best support the 
 
 ### Step 4: Build the Learning Path
 Selected materials can then be organized into the final learning path.
-<img width="915" height="560" alt="Screenshot 2026-04-30 at 3 47 48 PM" src="https://github.com/user-attachments/assets/dda68d77-cbfd-409c-96f4-9a533786e50d" />
+<img width="915" height="560" alt="Create Learning Path" src="https://github.com/user-attachments/assets/dda68d77-cbfd-409c-96f4-9a533786e50d" />
 
 Users can:
 * Add learning materials to the path
@@ -107,7 +107,7 @@ This allows educators to design a progressive learning experience that gradually
 
 ### Step 5: Save and Publish the Learning Path
 Once the learning path structure is complete, users can submit the form to save it.
-<img width="817" height="566" alt="Screenshot 2026-04-30 at 3 51 22 PM" src="https://github.com/user-attachments/assets/f2b7a868-72d0-48ff-b0c7-2253236294a0" />
+<img width="817" height="566" alt="Complete creation of Learning Path" src="https://github.com/user-attachments/assets/f2b7a868-72d0-48ff-b0c7-2253236294a0" />
 
 The learning path becomes available within the XR2Learn platform, where it can be:
 * Viewed
@@ -117,7 +117,7 @@ The learning path becomes available within the XR2Learn platform, where it can b
 
 ## 5. Viewing Learning Paths
 Existing learning paths can be browsed from the Learning Path menu.
-<img width="817" height="566" alt="Screenshot 2026-04-30 at 3 55 36 PM" src="https://github.com/user-attachments/assets/0a9e7af8-95d5-47e9-8613-8b3eb67ef331" />
+<img width="817" height="566" alt="Viewing Learning Paths" src="https://github.com/user-attachments/assets/0a9e7af8-95d5-47e9-8613-8b3eb67ef331" />
 
 Each entry displays:
 * Learning Topic
@@ -127,7 +127,7 @@ Each entry displays:
 * Linked Learning Materials
 * Author information
 
-<img width="885" height="681" alt="Screenshot 2026-04-30 at 3 52 35 PM" src="https://github.com/user-attachments/assets/9979c2ba-5c68-4fe7-bead-3ab9dd7f5196" />
+<img width="885" height="681" alt="Viewing Learning Paths details" src="https://github.com/user-attachments/assets/9979c2ba-5c68-4fe7-bead-3ab9dd7f5196" />
 
 Learners can open a learning path and navigate through the individual learning steps that compose it. Each step corresponds to a specific learning material included in the path.
 
@@ -135,7 +135,7 @@ By clicking on a learning step, the learner is redirected to the corresponding C
 
 After finishing a learning material, the learner can mark the step as completed and proceed to the next step in the learning path.
 
-<img width="883" height="675" alt="Screenshot 2026-04-30 at 4 10 25 PM" src="https://github.com/user-attachments/assets/8752ba01-51f6-4141-9754-ad38689975e3" />
+<img width="883" height="675" alt="Mark the step as completed" src="https://github.com/user-attachments/assets/8752ba01-51f6-4141-9754-ad38689975e3" />
 
 
 At the bottom of the page, a progress bar displays the learner’s overall progress. The progress bar gradually increases as steps are marked as completed and reaches 100% once all learning steps in the path have been completed.
