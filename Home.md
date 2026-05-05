@@ -82,7 +82,7 @@ Guides, tools, and enablers for developers building and personalizing human-cent
 Explore real-world applications built within the XR2Learn ecosystem:
 
 - [Laser Cutting Machine](https://github.com/XR2Learn/.github/wiki/laser-cutting-machine)
-- [V Lab](https://github.com/XR2Learn/.github/wiki/V%E2%80%90Lab-Beacon-Application)
+- [V-Lab - Microscopy Virtual Lab](https://github.com/XR2Learn/.github/wiki/V%E2%80%90Lab-Beacon-Application)
 - [Industry Safety](https://github.com/XR2Learn/.github/wiki/Industry-Safety-Beacon-Application)
 
 ---
