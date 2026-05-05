@@ -8,6 +8,8 @@ V-Lab is a VR educational software developed by Hellenic Open University (HOU) w
 
 V-Lab aims to train students in making use of the lab equipment and conducting virtual experiments remotely before they use the on-site lab. The goal is to offer a safe environment for the trainees to learn by trial and error and exploration of various possibilities, without the risk of equipment damages and accidents, and therefore reduce the overall cost of the lab training process.
 
+The experimental procedure currently simulated in V-Lab is the microscoping of a blood cell sample with the use of a photonic microscope. The user needs to set up the microscope, which involves turning on the switch, adjusting the light intensity of the lamp, opening the iris diaphragm, putting the microscopy specimen on the microscope stage, etc. Then, the user microscopes the specimen with all objective lenses (4X, 10X, 40X and 100X). Finally, the user removes the specimen from the stage and sets the microscope to its initial state by switching it off, closing the iris diaphragm, etc., thus having performed the entire training sequence in a safe, virtual setting.
+
 ![Screenshot0](https://github.com/XR2Learn/beaconapp-v-lab/assets/48084736/aca854bc-5142-42ab-80f6-95a29d3b491e)
 
 # Sources and documentation
