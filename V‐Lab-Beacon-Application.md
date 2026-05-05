@@ -16,8 +16,8 @@ Documentation, guides and tutorials can be found at the [V-Lab project wiki](htt
 * [General information](https://github.com/XR2Learn/beaconapp-v-lab/wiki) on V-Lab
 * [Theoretical background](https://github.com/XR2Learn/beaconapp-v-lab/wiki/Background) and the need for virtual labs
 * [Microscopy case study](https://github.com/XR2Learn/beaconapp-v-lab/wiki/Microscopy-case-study) description and walkthrough
-* [Evaluation](https://github.com/XR2Learn/beaconapp-v-lab/wiki/Evaluation) results
 * [V-Lab SDK basic](https://github.com/XR2Learn/beaconapp-v-lab/wiki/Development-example-(basic)) and [advanced](https://github.com/XR2Learn/beaconapp-v-lab/wiki/Development-example-(advanced)) tutorials for developing virtual instrument applications
+* [Evaluation](https://github.com/XR2Learn/beaconapp-v-lab/wiki/Evaluation) results
 
 For installation and version-specific information, please refer to the project's [README](https://github.com/XR2Learn/beaconapp-v-lab/blob/main/README.md).
 
