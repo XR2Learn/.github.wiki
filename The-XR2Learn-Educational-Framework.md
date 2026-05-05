@@ -1,7 +1,3 @@
-
-
----
-
 ## 1) Purpose / Scope
 A framework for integrating XR (AR/VR/MR) into teaching and learning, with practical guidance for instructional design, implementation, and use across disciplines and learning modes.
 
