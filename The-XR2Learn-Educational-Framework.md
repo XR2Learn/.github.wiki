@@ -1,4 +1,4 @@
-> **Target Audience**: Educators, Instructional Designers, Trainers, Education Professionals
+
 
 ---
 
