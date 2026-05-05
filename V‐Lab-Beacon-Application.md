@@ -23,7 +23,7 @@ For installation and version-specific information, please refer to the project's
 
 Sources are available at the [V-Lab project repository](https://github.com/XR2Learn/beaconapp-v-lab).
 
-Development assets are available at the [XR2Learn Platform Marketplace](https://xr2learn-marketplace.eu/marketplace).
+Development assets are available at the [XR2Learn Platform Marketplace](https://xr2learn-marketplace.eu/marketplace/27).
 
 Technical support is available via the [XR2Learn Platform Forum](https://forum.xr2learn-marketplace.eu/categories) and the [V-Lab project issues](https://github.com/XR2Learn/beaconapp-v-lab/issues) pages.
 
