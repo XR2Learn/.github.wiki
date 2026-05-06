@@ -313,3 +313,17 @@ This template is intended as a starting framework rather than a final legal docu
 
 A consistent governance structure helps make research safer, clearer, and more respectful for everyone involved.
 
+---
+
+## Related content
+
+### Wiki articles
+
+- [Scientific Validity](https://github.com/XR2Learn/.github/wiki/Scientific-Validity)
+- [The Educational Framework](https://github.com/XR2Learn/.github/wiki/The-XR2Learn-Educational-Framework)
+
+### XR2Learn resources
+
+- [Community Forum](https://forum.xr2learn-marketplace.eu/)
+- [XR2Learn Platform](https://xr2learn.eu/)
+
