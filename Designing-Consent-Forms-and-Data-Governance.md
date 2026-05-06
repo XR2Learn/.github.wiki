@@ -24,7 +24,8 @@ This page provides a practical starting point for designing participant consent 
 
 The structure is intentionally general-purpose so that institutions, researchers, educators, and developers can reuse it across different contexts while aligning with European data protection expectations such as the General Data Protection Regulation (GDPR).
 
-*⚠️ This page does not constitute legal advice. Always consult your institutional Data Protection Officer (DPO) or legal team when preparing official documents.*
+> [!WARNING]
+> This page does not constitute legal advice. Always consult your institutional Data Protection Officer (DPO) or legal team when preparing official documents.*
 
 ---
 
