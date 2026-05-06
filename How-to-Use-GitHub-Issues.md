@@ -1,5 +1,3 @@
-# How to Use GitHub Issues
-
 > **Target Audience**: New Users, Education Designers, Innovators
 
 ---
