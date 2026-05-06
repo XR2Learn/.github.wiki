@@ -4,21 +4,21 @@
 
 ## Table of Contents
 
-1. [Introduction](https://github.com/XR2Learn/.github/wiki/_new#1-introduction)
-2. [Why Consent and Data Governance Matter](https://github.com/XR2Learn/.github/wiki/_new#2-why-consent-and-data-governance-matter)
-3. [Before Writing a Consent Form](https://github.com/XR2Learn/.github/wiki/_new#3-before-writing-a-consent-form)
-4. [Recommended Consent Form Structure](https://github.com/XR2Learn/.github/wiki/_new#4-recommended-consent-form-structure)
-5. [Research vs Business Purposes](https://github.com/XR2Learn/.github/wiki/_new#5-research-vs-business-purposes)
-6. [Practical Design Considerations](https://github.com/XR2Learn/.github/wiki/_new#6-practical-design-considerations)
-7. [Suggested Governance Workflow](https://github.com/XR2Learn/.github/wiki/_new#7-suggested-governance-workflow)
-8. [EU Regulations and Useful Resources](https://github.com/XR2Learn/.github/wiki/_new#8-eu-regulations-and-useful-resources)
-9. [Minimal Starter Template](https://github.com/XR2Learn/.github/wiki/_new#9-minimal-starter-template)
-10. [Realistic Example](https://github.com/XR2Learn/.github/wiki/_new#10-realistic-example)
-11. [Final Notes](https://github.com/XR2Learn/.github/wiki/_new#11-final-notes)
+- [Introduction](https://github.com/XR2Learn/.github/wiki/_new#1-introduction)
+- [Why Consent and Data Governance Matter](https://github.com/XR2Learn/.github/wiki/_new#2-why-consent-and-data-governance-matter)
+- [Before Writing a Consent Form](https://github.com/XR2Learn/.github/wiki/_new#3-before-writing-a-consent-form)
+- [Recommended Consent Form Structure](https://github.com/XR2Learn/.github/wiki/_new#4-recommended-consent-form-structure)
+- [Research vs Business Purposes](https://github.com/XR2Learn/.github/wiki/_new#5-research-vs-business-purposes)
+- [Practical Design Considerations](https://github.com/XR2Learn/.github/wiki/_new#6-practical-design-considerations)
+- [Suggested Governance Workflow](https://github.com/XR2Learn/.github/wiki/_new#7-suggested-governance-workflow)
+- [EU Regulations and Useful Resources](https://github.com/XR2Learn/.github/wiki/_new#8-eu-regulations-and-useful-resources)
+- [Minimal Starter Template](https://github.com/XR2Learn/.github/wiki/_new#9-minimal-starter-template)
+- [Realistic Example](https://github.com/XR2Learn/.github/wiki/_new#10-realistic-example)
+- [Final Notes](https://github.com/XR2Learn/.github/wiki/_new#11-final-notes)
 
 ---
 
-## 1. Introduction
+## Introduction
 
 This page provides a practical starting point for designing participant consent workflows and data-governance processes for research studies, educational pilots, XR environments, and digital products.
 
@@ -29,7 +29,7 @@ The structure is intentionally general-purpose so that institutions, researchers
 
 ---
 
-## 2. Why Consent and Data Governance Matter
+## Why Consent and Data Governance Matter
 
 Activities involving human participants may include the collection of:
 
@@ -45,7 +45,7 @@ Clear governance improves transparency, supports ethical practice, and helps ali
 
 ---
 
-## 3. Before Writing a Consent Form
+## Before Writing a Consent Form
 
 Clarify these elements before drafting any document.
 
@@ -93,7 +93,7 @@ Decide in advance:
 
 ---
 
-## 4. Recommended Consent Form Structure
+## Recommended Consent Form Structure
 
 ### Study Overview
 
@@ -160,7 +160,7 @@ Examples:
 
 ---
 
-## 5. Research vs Business Purposes
+## Research vs Business Purposes
 
 Consent forms should clearly distinguish between research activities and business or operational data use.
 
@@ -199,7 +199,7 @@ If both purposes apply, describe them separately and explain how data flows betw
 
 ---
 
-## 6. Practical Design Considerations
+## Practical Design Considerations
 
 - Keep forms readable and avoid excessive legal jargon while remaining transparent.
 - Provide a short summary at the top to support informed consent.
@@ -211,7 +211,7 @@ If both purposes apply, describe them separately and explain how data flows betw
 
 ---
 
-## 7. Suggested Governance Workflow
+## Suggested Governance Workflow
 
 1. Draft consent template
 2. Validate with ethics or legal review
@@ -223,7 +223,7 @@ If both purposes apply, describe them separately and explain how data flows betw
 
 ---
 
-## 8. EU Regulations and Useful Resources
+## EU Regulations and Useful Resources
 
 - GDPR Overview: [https://gdpr.eu/](https://gdpr.eu/)
 - European Commission Data Protection Portal: [https://commission.europa.eu/law/law-topic/data-protection\_en](https://commission.europa.eu/law/law-topic/data-protection_en)
@@ -242,7 +242,7 @@ Relevant GDPR references when designing consent and governance processes include
 
 ---
 
-## 9. Minimal Starter Template
+## Minimal Starter Template
 
 ```
 # Participant Consent Form
@@ -271,7 +271,7 @@ Access, correction, deletion, withdrawal
 
 ---
 
-## 10. Realistic Example
+## Realistic Example
 
 Below is a simplified example illustrating how a short consent section could look in practice.
 
@@ -307,7 +307,7 @@ Below is a simplified example illustrating how a short consent section could loo
 
 ---
 
-## 11. Final Notes
+## Final Notes
 
 This template is intended as a starting framework rather than a final legal document. Adapt wording and structure according to institutional policies, national legislation, and ethics committee requirements.
 
