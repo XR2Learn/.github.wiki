@@ -1,5 +1,3 @@
-# Designing Consent Forms and Data Governance
-
 > **Target audience**: Researchers and Educators, Product Teams and Platform Developers, Project Managers and Coordinators
 
 ---
