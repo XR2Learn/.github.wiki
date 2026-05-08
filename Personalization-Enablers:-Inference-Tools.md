@@ -1,6 +1,4 @@
-# Personalization Enablers: Inference Tools
-
-> **Target Audience**: software developers
+> **Target Audience**: Software Developers
 
 -----
 
