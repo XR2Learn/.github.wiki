@@ -1,6 +1,4 @@
-# Scientific Validity
-
-> **Target audience**: researchers, XR designers, developers, data scientists, project managers
+> **Target audience**: Researchers, XR Designers, Developers, Data Scientists, Project Managers
 
 ---
 
