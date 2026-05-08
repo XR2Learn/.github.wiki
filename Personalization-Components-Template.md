@@ -1,12 +1,18 @@
-> **Target Audience**: software developers
+> **Target Audience**: Software Developers
 
 -----
+# Overview
 
-The Personalization Enablers software system architecture consists of multiple components working together. This intricate architecture can present challenges for developers when tasked with creating new enablers. To address this, we designed an additional enabler that serves as a template, making it easier to create new enabler components and facilitate the development process. This template aligns new enablers with the overall XR2Learn Personalization architecture, ensuring compatibility with existing Training, Inference, and Personalization components.
+## Purpose
+The Personalization Enablers software system architecture consists of multiple components working together. This intricate architecture can present challenges for developers when tasked with creating new enablers. To address this, we designed an additional enabler that serves as a template, making it easier to create new enabler components and facilitate the development process. This template aligns new enablers with the overall XR2Learn Personalization architecture, ensuring compatibility with existing [Training](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Training-Tools), [Inference](https://github.com/XR2Learn/.github/wiki/Personalization-Enablers:-Inference-Tools), and [Personalization](https://github.com/XR2Learn/.github/wiki/Personalization-Tool) components.
 
+## How to access
 The Personalization Components Template is available as an open-source project on GitHub. Developers can use a single command to create a placeholder skeleton for a new enabler, which comes pre-configured to communicate with the other Personalization Enablers. This setup includes files and folder structure, Docker configuration, unit tests, versioning, and documentation. 
 
+## Key benefits
 By utilizing the Personalization Components Template, developers can generate the entire structure of a new enabler with a single command and focus exclusively on implementing the core functionality. This template helps ensure architectural consistency and significantly reduces development time for new enablers within the XR2Learn ecosystem.
+
+# Technical information
 
 ## Prerequisite Installation 
 
