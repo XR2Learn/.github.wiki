@@ -1,4 +1,4 @@
-> **Target Audience**: software developers
+> **Target Audience**: Software Developers
 
 ----
 
