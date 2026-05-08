@@ -1,4 +1,4 @@
-> **Target Audience**: software developers
+> **Target Audience**: Mid-level Developers
 
 ---
 
@@ -8,7 +8,11 @@ The XR2Learn Unity App Personalization Integration Template demonstrates how a U
 
 This template shows how predicted user states and personalization decisions produced by the Personalization Enablers can be exchanged with a Unity application using a Publisher/Subscriber communication model. It serves as a reference implementation for developers who want to connect XR applications to the XR2Learn personalization ecosystem.
 
-This integration relies on Redis as a message broker to enable asynchronous communication between Unity applications and the Personalization Enablers.
+This integration relies on [Redis](https://redis.io/) as a message broker to enable asynchronous communication between Unity applications and the Personalization Enablers.
+
+*Note:* For more information about Redis and the Pub/Sub protocol, the following resources are recommended:
+- [Redis Pub/Sub Documentation](https://redis.io/docs/interact/pubsub/)
+- [Redis Pub/Sub Explained](https://redis.com/blog/what-to-choose-for-your-synchronous-and-asynchronous-communication-needs-redis-streams-redis-pub-sub-kafka-etc-best-approaches-synchronous-asynchronous-communication/)
 
 ## Communication Architecture
 
@@ -109,7 +113,7 @@ A compiled build is provided to allow developers to test the example without bui
 }
 ```
 
-###Unity as Subscriber
+### Unity as Subscriber
 
 **Channel:** `next_activity_level`
 
