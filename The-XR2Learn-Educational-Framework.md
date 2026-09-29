@@ -5,7 +5,7 @@ A framework for integrating XR (AR/VR/MR) into teaching and learning, with pract
 For educators, instructional designers, trainers, and education professionals who want to use XR effectively in education.
 
 ## 3) Download link
-> **PDF:**[TASK3_3_XR2LEARN_EducationalFramework.pdf](https://github.com/user-attachments/files/32819015/TASK3_3_XR2LEARN_EducationalFramework.pdf)
+> **PDF:** [TASK3_3_XR2LEARN_EducationalFramework.pdf](https://github.com/user-attachments/files/32819015/TASK3_3_XR2LEARN_EducationalFramework.pdf)
 
 
 >  
